@@ -1,0 +1,422 @@
+[
+  {
+    "id": "in-the-middle-of-nowhere-file2",
+    "index": 0,
+    "source": "ff2d93a8edaf6f2d4dbb800deda94e0d619485869c9b963a2211c84d2a532c74",
+    "size": 1568984,
+    "order": [
+      "V2",
+      "V32"
+    ],
+    "V2": {
+      "bytes": 1361705,
+      "archive": "abf2025ae8ec0c6ee5de14113b83d4a39ab6507395732c11906d6c40f7f6b295",
+      "restored": "ff2d93a8edaf6f2d4dbb800deda94e0d619485869c9b963a2211c84d2a532c74",
+      "length": 1568984,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 12.161819,
+        "cpu": 12.122338
+      },
+      "decode": {
+        "wall": 12.697155,
+        "cpu": 12.694803
+      }
+    },
+    "V32": {
+      "bytes": 1336224,
+      "archive": "9557eec5d14dff35c9e80f19ac03a83385f6a1dba4a4cbb45b25c11108bbc675",
+      "restored": "ff2d93a8edaf6f2d4dbb800deda94e0d619485869c9b963a2211c84d2a532c74",
+      "length": 1568984,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 28.035666,
+        "cpu": 28.035446
+      },
+      "decode": {
+        "wall": 26.684133,
+        "cpu": 26.68157
+      }
+    }
+  },
+  {
+    "id": "8bit-action-ending",
+    "index": 1,
+    "source": "6a2fafdd121b3d478e435fb29c3a0c6c2bad8882580ee5dc61cf0373243ae6e9",
+    "size": 2402345,
+    "order": [
+      "V32",
+      "V2"
+    ],
+    "V32": {
+      "bytes": 1836082,
+      "archive": "3a074e5f8bfadff8228ce14f48ad155d6f2f8b6a02838793c1757692b0f8e0dc",
+      "restored": "6a2fafdd121b3d478e435fb29c3a0c6c2bad8882580ee5dc61cf0373243ae6e9",
+      "length": 2402345,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 33.991516,
+        "cpu": 33.848989
+      },
+      "decode": {
+        "wall": 31.843406,
+        "cpu": 31.752248
+      }
+    },
+    "V2": {
+      "bytes": 1853825,
+      "archive": "765e0fef0db85097b2a9f8ac30bc50aa521c527af03ea759819e619c6a14a429",
+      "restored": "6a2fafdd121b3d478e435fb29c3a0c6c2bad8882580ee5dc61cf0373243ae6e9",
+      "length": 2402345,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 16.738078,
+        "cpu": 16.632305
+      },
+      "decode": {
+        "wall": 14.720938,
+        "cpu": 14.644669
+      }
+    }
+  },
+  {
+    "id": "dark-rooms-and-scary-things",
+    "index": 2,
+    "source": "115ab246e473b4cd484d56f5d8e54a079781b8791e52feb7aee6670511a1af84",
+    "size": 2524564,
+    "order": [
+      "V2",
+      "V32"
+    ],
+    "V2": {
+      "bytes": 1970957,
+      "archive": "50d81e1ab0698ec183f7ce892601dc029cf887a5616b4d719f56e7f349c7cd43",
+      "restored": "115ab246e473b4cd484d56f5d8e54a079781b8791e52feb7aee6670511a1af84",
+      "length": 2524564,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 16.885186,
+        "cpu": 16.775477
+      },
+      "decode": {
+        "wall": 18.314848,
+        "cpu": 18.167413
+      }
+    },
+    "V32": {
+      "bytes": 1928634,
+      "archive": "e62596c2f3430d8be6b70c80a8d3a09938bf10625d56ebbc3bf6f31c048646cf",
+      "restored": "115ab246e473b4cd484d56f5d8e54a079781b8791e52feb7aee6670511a1af84",
+      "length": 2524564,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 50.110467,
+        "cpu": 49.890066
+      },
+      "decode": {
+        "wall": 47.768731,
+        "cpu": 47.51049
+      }
+    }
+  },
+  {
+    "id": "treasure-hunter",
+    "index": 3,
+    "source": "379f3f2c6f967afaf4f2bd95027cf123cf6770b8d1f35acea0eb32fbeb6798c2",
+    "size": 2086369,
+    "order": [
+      "V32",
+      "V2"
+    ],
+    "V32": {
+      "bytes": 1664448,
+      "archive": "9b80ec2c2a76a5dcb0cd45788e8157ca83b1194c039082329081dc036375028e",
+      "restored": "379f3f2c6f967afaf4f2bd95027cf123cf6770b8d1f35acea0eb32fbeb6798c2",
+      "length": 2086369,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 39.430655,
+        "cpu": 39.250137
+      },
+      "decode": {
+        "wall": 40.039992,
+        "cpu": 39.863971
+      }
+    },
+    "V2": {
+      "bytes": 1685261,
+      "archive": "d14fe75a971828e06bd65ed97dc8994e975d7a7aecf537496269e88d752445bb",
+      "restored": "379f3f2c6f967afaf4f2bd95027cf123cf6770b8d1f35acea0eb32fbeb6798c2",
+      "length": 2086369,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 15.867814,
+        "cpu": 15.849234
+      },
+      "decode": {
+        "wall": 14.37136,
+        "cpu": 14.273921
+      }
+    }
+  },
+  {
+    "id": "the-familiar-city",
+    "index": 4,
+    "source": "1a45211c74bc8d7bad2a32e908e45735cb58ad27be4e5599f3175829bc7a7ab9",
+    "size": 2788291,
+    "order": [
+      "V2",
+      "V32"
+    ],
+    "V2": {
+      "bytes": 2032337,
+      "archive": "de9ad0ddaa3dc4a050c566ecdf745ae4533d3b8424017dca7fef408242889e38",
+      "restored": "1a45211c74bc8d7bad2a32e908e45735cb58ad27be4e5599f3175829bc7a7ab9",
+      "length": 2788291,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 22.612754,
+        "cpu": 22.528355
+      },
+      "decode": {
+        "wall": 25.705755,
+        "cpu": 25.63265
+      }
+    },
+    "V32": {
+      "bytes": 2002963,
+      "archive": "630ac98c018e676e4d829ad3c175b0d4ebd1b4234def57a8f8ec566d7e45db2c",
+      "restored": "1a45211c74bc8d7bad2a32e908e45735cb58ad27be4e5599f3175829bc7a7ab9",
+      "length": 2788291,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 59.895638,
+        "cpu": 59.373327
+      },
+      "decode": {
+        "wall": 47.27618,
+        "cpu": 47.111199
+      }
+    }
+  },
+  {
+    "id": "with-me-0",
+    "index": 5,
+    "source": "327e9ee9fb0c32a510d65f78855ee2d7b4652cdeb130bcf0e5e1a37ad991cf72",
+    "size": 1753696,
+    "order": [
+      "V32",
+      "V2"
+    ],
+    "V32": {
+      "bytes": 1323253,
+      "archive": "f7a440e864a3723a2fd7dcefcbf6a5c1c0db54dfa32e4fd3525a72fda8d655a9",
+      "restored": "327e9ee9fb0c32a510d65f78855ee2d7b4652cdeb130bcf0e5e1a37ad991cf72",
+      "length": 1753696,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 37.599176,
+        "cpu": 37.401824
+      },
+      "decode": {
+        "wall": 41.282306,
+        "cpu": 40.972492
+      }
+    },
+    "V2": {
+      "bytes": 1400560,
+      "archive": "a9f0f05367e1f0ff033d47bc0a3c3feb67cc4b8313d3788db8959dd24a377261",
+      "restored": "327e9ee9fb0c32a510d65f78855ee2d7b4652cdeb130bcf0e5e1a37ad991cf72",
+      "length": 1753696,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 15.730522,
+        "cpu": 15.601427
+      },
+      "decode": {
+        "wall": 11.742717,
+        "cpu": 11.690265
+      }
+    }
+  },
+  {
+    "id": "perces",
+    "index": 6,
+    "source": "0006fbb59dbc82b61e2be60f8c7cc97c73e5665ffe26712a9acee9ee68e9356b",
+    "size": 2743972,
+    "order": [
+      "V2",
+      "V32"
+    ],
+    "V2": {
+      "bytes": 2273307,
+      "archive": "3b3b419f924f4f79b350a74f98819a83b2c033912c66438fe07c6098b7b04015",
+      "restored": "0006fbb59dbc82b61e2be60f8c7cc97c73e5665ffe26712a9acee9ee68e9356b",
+      "length": 2743972,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 22.502317,
+        "cpu": 22.386523
+      },
+      "decode": {
+        "wall": 22.723713,
+        "cpu": 22.633325
+      }
+    },
+    "V32": {
+      "bytes": 2173044,
+      "archive": "5868ff8e0095f5657e7a9a02778924bbce13a638553cdb1a8a127d3eef3841db",
+      "restored": "0006fbb59dbc82b61e2be60f8c7cc97c73e5665ffe26712a9acee9ee68e9356b",
+      "length": 2743972,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 56.335927,
+        "cpu": 56.133041
+      },
+      "decode": {
+        "wall": 45.273523,
+        "cpu": 45.183198
+      }
+    }
+  },
+  {
+    "id": "its-not-undertale",
+    "index": 7,
+    "source": "b279c254b146e056d2e45f51ea80a4a50444ab4130f0424192fbe0af2f5adc97",
+    "size": 2493404,
+    "order": [
+      "V32",
+      "V2"
+    ],
+    "V32": {
+      "bytes": 1876760,
+      "archive": "2995cbdbbfd1048ba9baaf2258ef38f458c0f271d3688f8b336765a3e85993ae",
+      "restored": "b279c254b146e056d2e45f51ea80a4a50444ab4130f0424192fbe0af2f5adc97",
+      "length": 2493404,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 47.713008,
+        "cpu": 47.412687
+      },
+      "decode": {
+        "wall": 50.935883,
+        "cpu": 50.706836
+      }
+    },
+    "V2": {
+      "bytes": 1990121,
+      "archive": "c7a2b445f77ca585caa7400f1a268e1cfc076651fd46248154976723276ba272",
+      "restored": "b279c254b146e056d2e45f51ea80a4a50444ab4130f0424192fbe0af2f5adc97",
+      "length": 2493404,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 17.96704,
+        "cpu": 17.821006
+      },
+      "decode": {
+        "wall": 17.555019,
+        "cpu": 17.557276
+      }
+    }
+  },
+  {
+    "id": "calm-music",
+    "index": 8,
+    "source": "4960c5b054e8b9fa9d8d7d1d825afff607c97a94161f6c0aa1ee1944fa8dad14",
+    "size": 1680892,
+    "order": [
+      "V2",
+      "V32"
+    ],
+    "V2": {
+      "bytes": 1398237,
+      "archive": "8f49aaf474366b0995f1a314225358dd2a22eb994cd14bb998d43d9bce661837",
+      "restored": "4960c5b054e8b9fa9d8d7d1d825afff607c97a94161f6c0aa1ee1944fa8dad14",
+      "length": 1680892,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 13.168452,
+        "cpu": 13.071522
+      },
+      "decode": {
+        "wall": 10.975053,
+        "cpu": 10.925076
+      }
+    },
+    "V32": {
+      "bytes": 1374626,
+      "archive": "e028293f640dc30ef74c54e74577635ae503b293ad2ff3b2cb2737ead4022f62",
+      "restored": "4960c5b054e8b9fa9d8d7d1d825afff607c97a94161f6c0aa1ee1944fa8dad14",
+      "length": 1680892,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 31.857994,
+        "cpu": 31.672525
+      },
+      "decode": {
+        "wall": 33.028423,
+        "cpu": 32.8972
+      }
+    }
+  },
+  {
+    "id": "lust",
+    "index": 9,
+    "source": "a90b6ce6585ccb3490499833e8796f18f02229edf717b3e3f5529a4d9d10236e",
+    "size": 2785767,
+    "order": [
+      "V32",
+      "V2"
+    ],
+    "V32": {
+      "bytes": 2271569,
+      "archive": "94cc7dae8a8c1fb9cbdfea7cf39fb660e416a69d2a25ba3b168c507f009bf013",
+      "restored": "a90b6ce6585ccb3490499833e8796f18f02229edf717b3e3f5529a4d9d10236e",
+      "length": 2785767,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 57.01122,
+        "cpu": 56.59423
+      },
+      "decode": {
+        "wall": 55.787388,
+        "cpu": 55.63973
+      }
+    },
+    "V2": {
+      "bytes": 2281134,
+      "archive": "68385d3caebd5ef120042dd1020f35a5c46f57dc80135eeb6c04c27f9c40f666",
+      "restored": "a90b6ce6585ccb3490499833e8796f18f02229edf717b3e3f5529a4d9d10236e",
+      "length": 2785767,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 21.985924,
+        "cpu": 21.958493
+      },
+      "decode": {
+        "wall": 20.773432,
+        "cpu": 20.756954
+      }
+    }
+  }
+]

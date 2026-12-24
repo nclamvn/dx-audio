@@ -1,0 +1,252 @@
+[
+  {
+    "id": "in-the-middle-of-nowhere-file2",
+    "index": 0,
+    "source": "ff2d93a8edaf6f2d4dbb800deda94e0d619485869c9b963a2211c84d2a532c74",
+    "size": 1568984,
+    "order": [
+      "raw38"
+    ],
+    "raw38": {
+      "bytes": 1337226,
+      "archive": "fb161f595f2cfecfa7cd43886a14a46985e1529e05b4da7df66a563228b7a5e1",
+      "restored": "ff2d93a8edaf6f2d4dbb800deda94e0d619485869c9b963a2211c84d2a532c74",
+      "length": 1568984,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 28.304686,
+        "cpu": 28.259242
+      },
+      "decode": {
+        "wall": 29.840679,
+        "cpu": 29.753899
+      }
+    }
+  },
+  {
+    "id": "8bit-action-ending",
+    "index": 1,
+    "source": "6a2fafdd121b3d478e435fb29c3a0c6c2bad8882580ee5dc61cf0373243ae6e9",
+    "size": 2402345,
+    "order": [
+      "raw38"
+    ],
+    "raw38": {
+      "bytes": 1835632,
+      "archive": "58060654ee1f33c4f51dc772570053475353df5bad8ba027b6dff55552fa8a20",
+      "restored": "6a2fafdd121b3d478e435fb29c3a0c6c2bad8882580ee5dc61cf0373243ae6e9",
+      "length": 2402345,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 34.290371,
+        "cpu": 34.218611
+      },
+      "decode": {
+        "wall": 34.434016,
+        "cpu": 34.259943
+      }
+    }
+  },
+  {
+    "id": "dark-rooms-and-scary-things",
+    "index": 2,
+    "source": "115ab246e473b4cd484d56f5d8e54a079781b8791e52feb7aee6670511a1af84",
+    "size": 2524564,
+    "order": [
+      "raw38"
+    ],
+    "raw38": {
+      "bytes": 1929055,
+      "archive": "4f651efff644270228c5a562546587fe7e07bee508e25abc51d1d95e04533ed5",
+      "restored": "115ab246e473b4cd484d56f5d8e54a079781b8791e52feb7aee6670511a1af84",
+      "length": 2524564,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 42.16409,
+        "cpu": 41.992882
+      },
+      "decode": {
+        "wall": 41.797419,
+        "cpu": 41.615537
+      }
+    }
+  },
+  {
+    "id": "treasure-hunter",
+    "index": 3,
+    "source": "379f3f2c6f967afaf4f2bd95027cf123cf6770b8d1f35acea0eb32fbeb6798c2",
+    "size": 2086369,
+    "order": [
+      "raw38"
+    ],
+    "raw38": {
+      "bytes": 1665165,
+      "archive": "10e1549958f2508d54db3a3942a26791a3eef2cc2bbdae0e2219a0b732e7afca",
+      "restored": "379f3f2c6f967afaf4f2bd95027cf123cf6770b8d1f35acea0eb32fbeb6798c2",
+      "length": 2086369,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 33.915177,
+        "cpu": 33.802101
+      },
+      "decode": {
+        "wall": 38.15944,
+        "cpu": 37.933828
+      }
+    }
+  },
+  {
+    "id": "the-familiar-city",
+    "index": 4,
+    "source": "1a45211c74bc8d7bad2a32e908e45735cb58ad27be4e5599f3175829bc7a7ab9",
+    "size": 2788291,
+    "order": [
+      "raw38"
+    ],
+    "raw38": {
+      "bytes": 2003275,
+      "archive": "e9a5705d60d2520f5a0019ecb9ea94739c579eaf4b090127623b3a922dd5e189",
+      "restored": "1a45211c74bc8d7bad2a32e908e45735cb58ad27be4e5599f3175829bc7a7ab9",
+      "length": 2788291,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 45.494978,
+        "cpu": 45.315598
+      },
+      "decode": {
+        "wall": 45.943731,
+        "cpu": 45.798095
+      }
+    }
+  },
+  {
+    "id": "with-me-0",
+    "index": 5,
+    "source": "327e9ee9fb0c32a510d65f78855ee2d7b4652cdeb130bcf0e5e1a37ad991cf72",
+    "size": 1753696,
+    "order": [
+      "raw38"
+    ],
+    "raw38": {
+      "bytes": 1324293,
+      "archive": "7fcae1d95752bb0620bfe6a93a40316952cd33bee75cdccada41c3fcf12f3ba8",
+      "restored": "327e9ee9fb0c32a510d65f78855ee2d7b4652cdeb130bcf0e5e1a37ad991cf72",
+      "length": 1753696,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 34.265869,
+        "cpu": 34.135515
+      },
+      "decode": {
+        "wall": 36.025372,
+        "cpu": 35.805807
+      }
+    }
+  },
+  {
+    "id": "perces",
+    "index": 6,
+    "source": "0006fbb59dbc82b61e2be60f8c7cc97c73e5665ffe26712a9acee9ee68e9356b",
+    "size": 2743972,
+    "order": [
+      "raw38"
+    ],
+    "raw38": {
+      "bytes": 2173538,
+      "archive": "c99b8f9f70adb38d84262ba3b440fad889fb281645008c9501a3ce23983b9a45",
+      "restored": "0006fbb59dbc82b61e2be60f8c7cc97c73e5665ffe26712a9acee9ee68e9356b",
+      "length": 2743972,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 43.798519,
+        "cpu": 43.607912
+      },
+      "decode": {
+        "wall": 46.938158,
+        "cpu": 46.692845
+      }
+    }
+  },
+  {
+    "id": "its-not-undertale",
+    "index": 7,
+    "source": "b279c254b146e056d2e45f51ea80a4a50444ab4130f0424192fbe0af2f5adc97",
+    "size": 2493404,
+    "order": [
+      "raw38"
+    ],
+    "raw38": {
+      "bytes": 1878117,
+      "archive": "aeca8518b3b186fc15e5399b52cfa1f0c2bf25546509c3abe660b5cfda520608",
+      "restored": "b279c254b146e056d2e45f51ea80a4a50444ab4130f0424192fbe0af2f5adc97",
+      "length": 2493404,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 41.624153,
+        "cpu": 41.470699
+      },
+      "decode": {
+        "wall": 45.916201,
+        "cpu": 45.588226
+      }
+    }
+  },
+  {
+    "id": "calm-music",
+    "index": 8,
+    "source": "4960c5b054e8b9fa9d8d7d1d825afff607c97a94161f6c0aa1ee1944fa8dad14",
+    "size": 1680892,
+    "order": [
+      "raw38"
+    ],
+    "raw38": {
+      "bytes": 1374888,
+      "archive": "024e537beaa2ffb9849519f2f648ad2ed6121f625c2facfaae939c4c75f09e8d",
+      "restored": "4960c5b054e8b9fa9d8d7d1d825afff607c97a94161f6c0aa1ee1944fa8dad14",
+      "length": 1680892,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 28.464696,
+        "cpu": 28.42573
+      },
+      "decode": {
+        "wall": 27.316867,
+        "cpu": 27.256608
+      }
+    }
+  },
+  {
+    "id": "lust",
+    "index": 9,
+    "source": "a90b6ce6585ccb3490499833e8796f18f02229edf717b3e3f5529a4d9d10236e",
+    "size": 2785767,
+    "order": [
+      "raw38"
+    ],
+    "raw38": {
+      "bytes": 2271647,
+      "archive": "84ade1c57b95f7ff64be46c05a5f1dde4e58896a8945277b9fb2584801fa2417",
+      "restored": "a90b6ce6585ccb3490499833e8796f18f02229edf717b3e3f5529a4d9d10236e",
+      "length": 2785767,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 44.944561,
+        "cpu": 44.730277
+      },
+      "decode": {
+        "wall": 45.679157,
+        "cpu": 45.450727
+      }
+    }
+  }
+]

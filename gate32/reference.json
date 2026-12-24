@@ -1,0 +1,252 @@
+[
+  {
+    "id": "in-the-middle-of-nowhere-file2",
+    "index": 0,
+    "source": "ff2d93a8edaf6f2d4dbb800deda94e0d619485869c9b963a2211c84d2a532c74",
+    "size": 1568984,
+    "order": [
+      "E"
+    ],
+    "E": {
+      "bytes": 1338546,
+      "archive": "029f568a253da382e98894db40dfd0d87c8bdf99e843f9711fda416ec4f68a92",
+      "restored": "ff2d93a8edaf6f2d4dbb800deda94e0d619485869c9b963a2211c84d2a532c74",
+      "length": 1568984,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 36.589455,
+        "cpu": 36.430225
+      },
+      "decode": {
+        "wall": 38.231165,
+        "cpu": 38.026615
+      }
+    }
+  },
+  {
+    "id": "8bit-action-ending",
+    "index": 1,
+    "source": "6a2fafdd121b3d478e435fb29c3a0c6c2bad8882580ee5dc61cf0373243ae6e9",
+    "size": 2402345,
+    "order": [
+      "E"
+    ],
+    "E": {
+      "bytes": 1837282,
+      "archive": "16a3febd56b6a5053dd34c16942573caec9814f459c86446397771debda0b3cd",
+      "restored": "6a2fafdd121b3d478e435fb29c3a0c6c2bad8882580ee5dc61cf0373243ae6e9",
+      "length": 2402345,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 47.289838,
+        "cpu": 47.106899
+      },
+      "decode": {
+        "wall": 44.030071,
+        "cpu": 43.697452
+      }
+    }
+  },
+  {
+    "id": "dark-rooms-and-scary-things",
+    "index": 2,
+    "source": "115ab246e473b4cd484d56f5d8e54a079781b8791e52feb7aee6670511a1af84",
+    "size": 2524564,
+    "order": [
+      "E"
+    ],
+    "E": {
+      "bytes": 1930554,
+      "archive": "5b4ca01999a066d240cc258cb98d46b9994cea81f5f0b85db7bf3c7ff3dc25b3",
+      "restored": "115ab246e473b4cd484d56f5d8e54a079781b8791e52feb7aee6670511a1af84",
+      "length": 2524564,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 49.312228,
+        "cpu": 49.136434
+      },
+      "decode": {
+        "wall": 50.006518,
+        "cpu": 49.870654
+      }
+    }
+  },
+  {
+    "id": "treasure-hunter",
+    "index": 3,
+    "source": "379f3f2c6f967afaf4f2bd95027cf123cf6770b8d1f35acea0eb32fbeb6798c2",
+    "size": 2086369,
+    "order": [
+      "E"
+    ],
+    "E": {
+      "bytes": 1665413,
+      "archive": "30ac694c8cf34cd87a7eb3a786db3f83e3ed3d4eec866be57b88ffea480729e8",
+      "restored": "379f3f2c6f967afaf4f2bd95027cf123cf6770b8d1f35acea0eb32fbeb6798c2",
+      "length": 2086369,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 40.622593,
+        "cpu": 40.492979
+      },
+      "decode": {
+        "wall": 44.645391,
+        "cpu": 44.431195
+      }
+    }
+  },
+  {
+    "id": "the-familiar-city",
+    "index": 4,
+    "source": "1a45211c74bc8d7bad2a32e908e45735cb58ad27be4e5599f3175829bc7a7ab9",
+    "size": 2788291,
+    "order": [
+      "E"
+    ],
+    "E": {
+      "bytes": 2004268,
+      "archive": "fab0c6aa2277afdd5a5ca19679bf50a4904dbb992d26fdfe0bc6fa91b9d63acf",
+      "restored": "1a45211c74bc8d7bad2a32e908e45735cb58ad27be4e5599f3175829bc7a7ab9",
+      "length": 2788291,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 57.700495,
+        "cpu": 57.535526
+      },
+      "decode": {
+        "wall": 56.516241,
+        "cpu": 56.244378
+      }
+    }
+  },
+  {
+    "id": "with-me-0",
+    "index": 5,
+    "source": "327e9ee9fb0c32a510d65f78855ee2d7b4652cdeb130bcf0e5e1a37ad991cf72",
+    "size": 1753696,
+    "order": [
+      "E"
+    ],
+    "E": {
+      "bytes": 1326654,
+      "archive": "92747568e434e478b3c8bf9d29bcc3f7f5ff2ebd34eea728c2a79f281b8886f5",
+      "restored": "327e9ee9fb0c32a510d65f78855ee2d7b4652cdeb130bcf0e5e1a37ad991cf72",
+      "length": 1753696,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 42.884631,
+        "cpu": 42.65495
+      },
+      "decode": {
+        "wall": 45.774537,
+        "cpu": 45.62956
+      }
+    }
+  },
+  {
+    "id": "perces",
+    "index": 6,
+    "source": "0006fbb59dbc82b61e2be60f8c7cc97c73e5665ffe26712a9acee9ee68e9356b",
+    "size": 2743972,
+    "order": [
+      "E"
+    ],
+    "E": {
+      "bytes": 2177484,
+      "archive": "03cc800c2f7b9e2204eba7422a69a3f00168fb50562be935d16514e50428515f",
+      "restored": "0006fbb59dbc82b61e2be60f8c7cc97c73e5665ffe26712a9acee9ee68e9356b",
+      "length": 2743972,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 57.501955,
+        "cpu": 57.167566
+      },
+      "decode": {
+        "wall": 54.856051,
+        "cpu": 54.6776
+      }
+    }
+  },
+  {
+    "id": "its-not-undertale",
+    "index": 7,
+    "source": "b279c254b146e056d2e45f51ea80a4a50444ab4130f0424192fbe0af2f5adc97",
+    "size": 2493404,
+    "order": [
+      "E"
+    ],
+    "E": {
+      "bytes": 1882928,
+      "archive": "7174735be10368756dffaa50e66abefcaead8ecbeab15ab0a6b78fa47f9b8836",
+      "restored": "b279c254b146e056d2e45f51ea80a4a50444ab4130f0424192fbe0af2f5adc97",
+      "length": 2493404,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 53.95684,
+        "cpu": 53.764562
+      },
+      "decode": {
+        "wall": 61.746641,
+        "cpu": 61.446127
+      }
+    }
+  },
+  {
+    "id": "calm-music",
+    "index": 8,
+    "source": "4960c5b054e8b9fa9d8d7d1d825afff607c97a94161f6c0aa1ee1944fa8dad14",
+    "size": 1680892,
+    "order": [
+      "E"
+    ],
+    "E": {
+      "bytes": 1375559,
+      "archive": "ada7e42f9aae463d035f758fd49965d29fd8f6ebe6b4d53701f56219dffd3007",
+      "restored": "4960c5b054e8b9fa9d8d7d1d825afff607c97a94161f6c0aa1ee1944fa8dad14",
+      "length": 1680892,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 36.544713,
+        "cpu": 36.387456
+      },
+      "decode": {
+        "wall": 38.291213,
+        "cpu": 37.98755
+      }
+    }
+  },
+  {
+    "id": "lust",
+    "index": 9,
+    "source": "a90b6ce6585ccb3490499833e8796f18f02229edf717b3e3f5529a4d9d10236e",
+    "size": 2785767,
+    "order": [
+      "E"
+    ],
+    "E": {
+      "bytes": 2271827,
+      "archive": "54c40b5c424fb4262a4a72c2b68582996a15a69eb9e7b17b71cfc3d9904fe4c6",
+      "restored": "a90b6ce6585ccb3490499833e8796f18f02229edf717b3e3f5529a4d9d10236e",
+      "length": 2785767,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 60.572039,
+        "cpu": 60.333618
+      },
+      "decode": {
+        "wall": 57.172461,
+        "cpu": 56.979653
+      }
+    }
+  }
+]
