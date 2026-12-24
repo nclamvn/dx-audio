@@ -1,0 +1,618 @@
+[
+  {
+    "id": "dream-ambience",
+    "archive": "5096258318b80b658222287254ca1e11f3bc4249031b57be0db5babf849cb936",
+    "ledger": {
+      "nonzero": {
+        "events": 7651422,
+        "bits": 5765136.87342321
+      },
+      "threshold": {
+        "events": 7153376,
+        "bits": 5104873.36271837
+      },
+      "sign": {
+        "events": 3839612,
+        "bits": 3684135.83006832
+      },
+      "extension": {
+        "events": 806,
+        "bits": 810.58549775
+      }
+    }
+  },
+  {
+    "id": "chill-lofi-inspired",
+    "archive": "0d17f14dc940e48b40c81c026ecfea6b4dc975587a8e73fa21e079f43e4a3cf3",
+    "ledger": {
+      "nonzero": {
+        "events": 7727312,
+        "bits": 5247570.61515671
+      },
+      "threshold": {
+        "events": 9440293,
+        "bits": 6355292.56772919
+      },
+      "sign": {
+        "events": 4345242,
+        "bits": 4196628.64235324
+      },
+      "extension": {
+        "events": 174265,
+        "bits": 135343.25589975
+      }
+    }
+  },
+  {
+    "id": "town-theme-1-file3",
+    "archive": "d16b3f222c9f8f6ffb3393457669166754de39264b76593f0d1e9786590cbe0a",
+    "ledger": {
+      "nonzero": {
+        "events": 2718772,
+        "bits": 1307566.97240701
+      },
+      "threshold": {
+        "events": 7110440,
+        "bits": 4524207.86642153
+      },
+      "sign": {
+        "events": 2092561,
+        "bits": 1771267.29605395
+      },
+      "extension": {
+        "events": 884575,
+        "bits": 635375.21446377
+      }
+    }
+  },
+  {
+    "id": "covert-operations",
+    "archive": "abf69c23839e4666192a839a90ddafc5047b540699c892f2514c1a489212ff1b",
+    "ledger": {
+      "nonzero": {
+        "events": 6020008,
+        "bits": 3887149.21481378
+      },
+      "threshold": {
+        "events": 9277978,
+        "bits": 6325921.3505709
+      },
+      "sign": {
+        "events": 3738005,
+        "bits": 3641442.12567398
+      },
+      "extension": {
+        "events": 40365,
+        "bits": 35242.78295664
+      }
+    }
+  },
+  {
+    "id": "auld-L1",
+    "archive": "01450c520278f00295b9f93d957613fd40d0237ff1b59033ed9ea8a5da1a11aa",
+    "ledger": {
+      "nonzero": {
+        "events": 1161742,
+        "bits": 666248.67618768
+      },
+      "threshold": {
+        "events": 1937353,
+        "bits": 1237031.40214664
+      },
+      "sign": {
+        "events": 654554,
+        "bits": 647123.14334013
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "canon-S2",
+    "archive": "62f3dcf933708cbc8209cd0be46e31985ffd6e8ecc62fd35adbf13490b9a38c5",
+    "ledger": {
+      "nonzero": {
+        "events": 1507172,
+        "bits": 790180.15734553
+      },
+      "threshold": {
+        "events": 1818827,
+        "bits": 1292261.76541009
+      },
+      "sign": {
+        "events": 681968,
+        "bits": 670885.35705225
+      },
+      "extension": {
+        "events": 44861,
+        "bits": 42519.20928598
+      }
+    }
+  },
+  {
+    "id": "magnificat-S1",
+    "archive": "1a9a4b53ad20e99fc0d1b6c14d2bea8761a70144c86500442c3386b226880b88",
+    "ledger": {
+      "nonzero": {
+        "events": 1038872,
+        "bits": 428763.71061198
+      },
+      "threshold": {
+        "events": 2237028,
+        "bits": 1406352.38539489
+      },
+      "sign": {
+        "events": 625809,
+        "bits": 622968.24684607
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "nunc-L2",
+    "archive": "89d6236e71125de162b76b9f21bd402c97d3affc2ca7596868afa4e4a966a658",
+    "ledger": {
+      "nonzero": {
+        "events": 1455546,
+        "bits": 823768.31826076
+      },
+      "threshold": {
+        "events": 1731243,
+        "bits": 1221045.05330758
+      },
+      "sign": {
+        "events": 674734,
+        "bits": 666815.50512949
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "andante-L1",
+    "archive": "76292455cb96d47640f49d88087ed0abf69df2402f983cbe3e3bfe05b049e3ed",
+    "ledger": {
+      "nonzero": {
+        "events": 992212,
+        "bits": 617672.16607194
+      },
+      "threshold": {
+        "events": 2113532,
+        "bits": 1611984.66741423
+      },
+      "sign": {
+        "events": 771774,
+        "bits": 766056.51069524
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "rondo-S2",
+    "archive": "dbad902bfb4ae8ab274d12d7ddbb2fc9964fa1215127b5cacc448335f2297e08",
+    "ledger": {
+      "nonzero": {
+        "events": 2009200,
+        "bits": 979544.57598041
+      },
+      "threshold": {
+        "events": 1366970,
+        "bits": 903341.78081694
+      },
+      "sign": {
+        "events": 646087,
+        "bits": 523371.91006046
+      },
+      "extension": {
+        "events": 67976,
+        "bits": 63310.05190804
+      }
+    }
+  },
+  {
+    "id": "auld-L2",
+    "archive": "2f2f767d3f2adf9c145b6e51ecafdf0a48961eeaab5a520158b96f87da402f65",
+    "ledger": {
+      "nonzero": {
+        "events": 1647158,
+        "bits": 1160982.43074656
+      },
+      "threshold": {
+        "events": 1383812,
+        "bits": 1031150.41939656
+      },
+      "sign": {
+        "events": 721916,
+        "bits": 704241.85678775
+      },
+      "extension": {
+        "events": 506,
+        "bits": 503.71886649
+      }
+    }
+  },
+  {
+    "id": "auld-S1",
+    "archive": "70a56806b2932f8726215bddd5e64f3cc85e19d278c2bc59d90241bd561d27b2",
+    "ledger": {
+      "nonzero": {
+        "events": 1243034,
+        "bits": 528511.40464749
+      },
+      "threshold": {
+        "events": 1915376,
+        "bits": 1130873.5895127
+      },
+      "sign": {
+        "events": 570684,
+        "bits": 562907.97853286
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "auld-S2",
+    "archive": "155bf10ecec2917d035f16b2fcf645bbc63fbf1a7f8bbdcbcad4e9f337a56612",
+    "ledger": {
+      "nonzero": {
+        "events": 2142908,
+        "bits": 683312.30545223
+      },
+      "threshold": {
+        "events": 1740731,
+        "bits": 1210925.75331034
+      },
+      "sign": {
+        "events": 580503,
+        "bits": 546705.00434202
+      },
+      "extension": {
+        "events": 61413,
+        "bits": 56924.12071647
+      }
+    }
+  },
+  {
+    "id": "canon-L1",
+    "archive": "02d5a36c5997c4dce146804cd35e4884e5d30e2d83f77f1d986b2dadfeeac1d3",
+    "ledger": {
+      "nonzero": {
+        "events": 962384,
+        "bits": 545767.16313243
+      },
+      "threshold": {
+        "events": 2137982,
+        "bits": 1440291.55491655
+      },
+      "sign": {
+        "events": 678382,
+        "bits": 676833.96358675
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "canon-L2",
+    "archive": "e086fe8d33215452587bd7375c4b0a77604bdf5df0756a4374a893897f1dbac1",
+    "ledger": {
+      "nonzero": {
+        "events": 1669929,
+        "bits": 1240341.05786447
+      },
+      "threshold": {
+        "events": 1304500,
+        "bits": 966136.19991452
+      },
+      "sign": {
+        "events": 745696,
+        "bits": 736857.63976527
+      },
+      "extension": {
+        "events": 591,
+        "bits": 598.42507633
+      }
+    }
+  },
+  {
+    "id": "canon-S1",
+    "archive": "112e90b645a3f4c8a60cc4cde4cd88549d6d4f55ce51c48e9f115decfad87f4b",
+    "ledger": {
+      "nonzero": {
+        "events": 1101302,
+        "bits": 411704.36818851
+      },
+      "threshold": {
+        "events": 2221916,
+        "bits": 1411972.89748893
+      },
+      "sign": {
+        "events": 615404,
+        "bits": 613783.42984763
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "magnificat-L1",
+    "archive": "98dd70aeaa232cb44053e56b59002c6473364049197986a0fbb0890426ad8d8a",
+    "ledger": {
+      "nonzero": {
+        "events": 885008,
+        "bits": 481557.22080391
+      },
+      "threshold": {
+        "events": 2237337,
+        "bits": 1490990.2839465
+      },
+      "sign": {
+        "events": 671558,
+        "bits": 668822.11253855
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "magnificat-L2",
+    "archive": "3dbb83a7c66a48f8c17de753b7aac8737fc49a62c4b29b12222e4f218d8fd2c9",
+    "ledger": {
+      "nonzero": {
+        "events": 1534731,
+        "bits": 875821.70412219
+      },
+      "threshold": {
+        "events": 1691122,
+        "bits": 1251418.70955215
+      },
+      "sign": {
+        "events": 686859,
+        "bits": 680674.86547938
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "magnificat-S2",
+    "archive": "7ed56ef6f5869183eb0d209714880be8ab8d5bfb9e4d765b5869b30e754352a2",
+    "ledger": {
+      "nonzero": {
+        "events": 1514516,
+        "bits": 478294.38623614
+      },
+      "threshold": {
+        "events": 1897832,
+        "bits": 847980.639903
+      },
+      "sign": {
+        "events": 682579,
+        "bits": 365395.8716024
+      },
+      "extension": {
+        "events": 59460,
+        "bits": 13415.63366762
+      }
+    }
+  },
+  {
+    "id": "nunc-L1",
+    "archive": "b9f2300c08a63f24dcfbfa9afaf100fbf8d9004dc99b8306b3ed50a53c903406",
+    "ledger": {
+      "nonzero": {
+        "events": 845608,
+        "bits": 426247.14682652
+      },
+      "threshold": {
+        "events": 2220847,
+        "bits": 1450513.28363603
+      },
+      "sign": {
+        "events": 644657,
+        "bits": 640251.71405616
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "nunc-S1",
+    "archive": "ec5e5c89aa0f1f9541ef5eced45f21af1508e14f97577c1395867c2377f8a6d6",
+    "ledger": {
+      "nonzero": {
+        "events": 932954,
+        "bits": 390126.02412489
+      },
+      "threshold": {
+        "events": 2218761,
+        "bits": 1377759.30668232
+      },
+      "sign": {
+        "events": 615294,
+        "bits": 610838.65538412
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "nunc-S2",
+    "archive": "3a613f6865f7adb7f48b776e860dfd5ad007aa3d5059280126d826e0dcff6d79",
+    "ledger": {
+      "nonzero": {
+        "events": 1544658,
+        "bits": 531652.78728239
+      },
+      "threshold": {
+        "events": 1802000,
+        "bits": 779290.22056068
+      },
+      "sign": {
+        "events": 662466,
+        "bits": 366155.6082428
+      },
+      "extension": {
+        "events": 135476,
+        "bits": 35862.74051824
+      }
+    }
+  },
+  {
+    "id": "andante-L2",
+    "archive": "0f60bd6f9e214203d0aedc37759352f60556b081b96fce9f613ee24cc0b23a8a",
+    "ledger": {
+      "nonzero": {
+        "events": 1819090,
+        "bits": 1067654.5868996
+      },
+      "threshold": {
+        "events": 1252446,
+        "bits": 969454.49451343
+      },
+      "sign": {
+        "events": 666108,
+        "bits": 599864.42503892
+      },
+      "extension": {
+        "events": 2798,
+        "bits": 2809.25158386
+      }
+    }
+  },
+  {
+    "id": "andante-S1",
+    "archive": "ba6173fc8be3988e2ebeec88e6abb7ea9f1f39260d9ac100d539e4859e352ad2",
+    "ledger": {
+      "nonzero": {
+        "events": 1090912,
+        "bits": 669186.62704811
+      },
+      "threshold": {
+        "events": 1993751,
+        "bits": 1376319.8659958
+      },
+      "sign": {
+        "events": 738997,
+        "bits": 733108.9221635
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "andante-S2",
+    "archive": "915ceeb0d01da04e7da71910a7223e1df3eb41bed05e8f336994afa72c8c6171",
+    "ledger": {
+      "nonzero": {
+        "events": 2109904,
+        "bits": 1141471.26553972
+      },
+      "threshold": {
+        "events": 1115349,
+        "bits": 756306.03087559
+      },
+      "sign": {
+        "events": 635847,
+        "bits": 557501.73777718
+      },
+      "extension": {
+        "events": 27991,
+        "bits": 26812.26816319
+      }
+    }
+  },
+  {
+    "id": "rondo-L1",
+    "archive": "93801b336256273a21d60c013725191014a8ad2d459601d9ffc9b2d54c8776a6",
+    "ledger": {
+      "nonzero": {
+        "events": 961524,
+        "bits": 589179.54286292
+      },
+      "threshold": {
+        "events": 2147195,
+        "bits": 1556382.60156535
+      },
+      "sign": {
+        "events": 780761,
+        "bits": 774776.79392145
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  },
+  {
+    "id": "rondo-L2",
+    "archive": "f7e55f7fc81e08d67e5d1a45e3aa226cb5fff955b9bdd92c7dfd17aa2f9762f8",
+    "ledger": {
+      "nonzero": {
+        "events": 1580708,
+        "bits": 1118526.70651484
+      },
+      "threshold": {
+        "events": 1372937,
+        "bits": 977770.36506243
+      },
+      "sign": {
+        "events": 739255,
+        "bits": 677975.22075272
+      },
+      "extension": {
+        "events": 963,
+        "bits": 963.55533371
+      }
+    }
+  },
+  {
+    "id": "rondo-S1",
+    "archive": "c52cdf9a955f5017a59f8831415167292115fd6aae16bd9faa1531a1551caf79",
+    "ledger": {
+      "nonzero": {
+        "events": 1076930,
+        "bits": 668690.73412607
+      },
+      "threshold": {
+        "events": 1992134,
+        "bits": 1250398.77096201
+      },
+      "sign": {
+        "events": 729418,
+        "bits": 723058.5149171
+      },
+      "extension": {
+        "events": 0,
+        "bits": 0.0
+      }
+    }
+  }
+]
