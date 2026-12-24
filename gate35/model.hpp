@@ -20,7 +20,7 @@ inline void require(bool x,const char* m){if(!x)throw runtime_error(m);}
 constexpr int E=7;
 using Vec=array<double,E>;
 using Shape=array<int,32>;
-using Line=array<int,576>;
+using Line=array<int,578>;
 constexpr double INF=numeric_limits<double>::infinity();
 constexpr double mix[]={1./4096,1./256,1./16,1./4,1./2,15./16};
 constexpr int M=sizeof(mix)/sizeof(double);
@@ -39,7 +39,7 @@ struct Coef {
     void read(const Word*& cur,const Word* end){
         require(cur<end && cur->tag==254,"position");
         int t=cur->y;pos=cur->f;++cur;
-        require(pos<576 && t<=33,"header");
+        require(pos<578 && t<=33,"header");
         int lo=0,hi=t>=32?1:t<2?1:t<4?2:t<=6?3:t<=9?5:t<=12?7:15;
         auto get=[&](int tag){
             require(cur<end && cur->tag==tag && cur->y<=1 && cur->f>0 && n<8,"decision");

@@ -1,0 +1,3 @@
+# Reader correction before the first completed panel
+
+The first invocation stopped at the format guard on electronic. No scores were written. A V3.3 count1 group may start at position 574 and hold four decisions. Its decoder allocates 578 slots. There are 1,331 lines with bound 578 on three primary recordings (1,324 electronic, 6 upbeat, 1 zoned). Increase only the two position guards and history storage from 576 to 578. Keep all encoded positions including the two possible excess positions. No change to the experts, contexts, costs, ranking, widths or criteria. Restart both panels from scratch.

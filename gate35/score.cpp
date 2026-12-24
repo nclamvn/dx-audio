@@ -24,7 +24,7 @@ int main(int argc,char**argv)try{
         int fmt=cur->y,lim=cur->f;
         ++cur;++lines;
         int ch=fmt&1,b=(fmt>>1)&1;
-        require(lim<=576 && fmt<=11,"format");
+        require(lim<=578 && fmt<=11,"format");
         y.clear();
         int pre=lim;
         Line now{};
