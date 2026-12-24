@@ -1,0 +1,1654 @@
+[
+  {
+    "id": "dream-ambience",
+    "index": 0,
+    "source": "e2dbd95fa7e4bcc9e31b861ee1471b64f2dfa2a1d6facc458ab634f952ca567e",
+    "size": 2474911,
+    "forecast": {
+      "sha256": "e2dbd95fa7e4bcc9e31b861ee1471b64f2dfa2a1d6facc458ab634f952ca567e",
+      "mask": 44,
+      "input_bytes": 2474911,
+      "model_bits": 15592478.053280642,
+      "ledger": {
+        "nonzero": {
+          "events": 7651422,
+          "fallback": 1776764,
+          "partial": 933538,
+          "full": 4941120,
+          "base": 5646186.71906064,
+          "fixed": 5642692.22148939,
+          "mixed": 5642497.78439994
+        },
+        "threshold": {
+          "events": 7153376,
+          "fallback": 2775668,
+          "partial": 713048,
+          "full": 3664660,
+          "base": 4927068.69207612,
+          "fixed": 4925172.30443937,
+          "mixed": 4923266.2722988
+        },
+        "sign": {
+          "events": 3839612,
+          "fallback": 435638,
+          "partial": 266837,
+          "full": 3137137,
+          "base": 3433883.99192884,
+          "fixed": 3426521.33885401,
+          "mixed": 3426600.31144177
+        },
+        "extension": {
+          "events": 806,
+          "fallback": 806,
+          "partial": 0,
+          "full": 0,
+          "base": 810.58549775,
+          "fixed": 810.58549775,
+          "mixed": 810.58549775
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 3285.8787092515977,
+      "predicted_bytes": 1949231,
+      "ceiling_bytes": 1949561,
+      "elapsed_s": 50.71337
+    },
+    "cost": {
+      "wall": 50.713415,
+      "cpu": 50.313848
+    }
+  },
+  {
+    "id": "chill-lofi-inspired",
+    "index": 1,
+    "source": "1796a480e3db0c02d5e58059b2ae7cfbeab344f95e0443496790da022cbe91b5",
+    "size": 2717205,
+    "forecast": {
+      "sha256": "1796a480e3db0c02d5e58059b2ae7cfbeab344f95e0443496790da022cbe91b5",
+      "mask": 44,
+      "input_bytes": 2717205,
+      "model_bits": 18316724.720856108,
+      "ledger": {
+        "nonzero": {
+          "events": 7727312,
+          "fallback": 4228790,
+          "partial": 1039882,
+          "full": 2458640,
+          "base": 5218287.14310223,
+          "fixed": 5217952.55559277,
+          "mixed": 5216764.71996462
+        },
+        "threshold": {
+          "events": 9440293,
+          "fallback": 5654157,
+          "partial": 927351,
+          "full": 2858785,
+          "base": 6260500.6321631,
+          "fixed": 6264568.85916696,
+          "mixed": 6257763.03132346
+        },
+        "sign": {
+          "events": 4345242,
+          "fallback": 1595933,
+          "partial": 204439,
+          "full": 2544870,
+          "base": 4027220.8688291,
+          "fixed": 4020604.17746177,
+          "mixed": 4019847.69205498
+        },
+        "extension": {
+          "events": 174265,
+          "fallback": 174265,
+          "partial": 0,
+          "full": 0,
+          "base": 135343.25589975,
+          "fixed": 135343.25589975,
+          "mixed": 135343.25589975
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 3822.4880959382263,
+      "predicted_bytes": 2289775,
+      "ceiling_bytes": 2290159,
+      "elapsed_s": 58.78464
+    },
+    "cost": {
+      "wall": 58.784682,
+      "cpu": 58.373494
+    }
+  },
+  {
+    "id": "town-theme-1-file3",
+    "index": 2,
+    "source": "55a9d2d9470f6a0632828be8b1bf52cc0f56e3f99d56194369f7d353e830442d",
+    "size": 1600782,
+    "forecast": {
+      "sha256": "55a9d2d9470f6a0632828be8b1bf52cc0f56e3f99d56194369f7d353e830442d",
+      "mask": 44,
+      "input_bytes": 1600782,
+      "model_bits": 9827954.027103063,
+      "ledger": {
+        "nonzero": {
+          "events": 2718772,
+          "fallback": 1442452,
+          "partial": 311023,
+          "full": 965297,
+          "base": 1297733.43036654,
+          "fixed": 1297929.93799774,
+          "mixed": 1297074.13159096
+        },
+        "threshold": {
+          "events": 7110440,
+          "fallback": 4954455,
+          "partial": 574057,
+          "full": 1581928,
+          "base": 4475897.02783381,
+          "fixed": 4482379.19643884,
+          "mixed": 4475022.84610692
+        },
+        "sign": {
+          "events": 2092561,
+          "fallback": 523964,
+          "partial": 55897,
+          "full": 1512700,
+          "base": 1706394.22535311,
+          "fixed": 1701891.80381769,
+          "mixed": 1701567.2239697
+        },
+        "extension": {
+          "events": 884575,
+          "fallback": 884575,
+          "partial": 0,
+          "full": 0,
+          "base": 635375.09328066,
+          "fixed": 635375.09328066,
+          "mixed": 635375.09328066
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 2258.1052095229606,
+      "predicted_bytes": 1228640,
+      "ceiling_bytes": 1228867,
+      "elapsed_s": 31.10793
+    },
+    "cost": {
+      "wall": 31.107975,
+      "cpu": 30.822909
+    }
+  },
+  {
+    "id": "covert-operations",
+    "index": 3,
+    "source": "535c023b09f25fd32abcc7ec75d5e64f45d3c3f2393c295c8465ad686899e0c2",
+    "size": 2400883,
+    "forecast": {
+      "sha256": "535c023b09f25fd32abcc7ec75d5e64f45d3c3f2393c295c8465ad686899e0c2",
+      "mask": 44,
+      "input_bytes": 2400883,
+      "model_bits": 15703270.81453841,
+      "ledger": {
+        "nonzero": {
+          "events": 6020008,
+          "fallback": 2653664,
+          "partial": 784297,
+          "full": 2582047,
+          "base": 3856726.01548958,
+          "fixed": 3855810.36592262,
+          "mixed": 3855052.86542506
+        },
+        "threshold": {
+          "events": 9277978,
+          "fallback": 7697765,
+          "partial": 525797,
+          "full": 1054416,
+          "base": 6267287.83271768,
+          "fixed": 6278721.48384053,
+          "mixed": 6266783.40191877
+        },
+        "sign": {
+          "events": 3738005,
+          "fallback": 1900976,
+          "partial": 270078,
+          "full": 1566951,
+          "base": 3568423.28170927,
+          "fixed": 3566624.31596602,
+          "mixed": 3565597.3289125
+        },
+        "extension": {
+          "events": 40365,
+          "fallback": 40365,
+          "partial": 0,
+          "full": 0,
+          "base": 35242.78295664,
+          "fixed": 35242.78295664,
+          "mixed": 35242.78295664
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 3362.8999084510515,
+      "predicted_bytes": 1963082,
+      "ceiling_bytes": 1963420,
+      "elapsed_s": 49.28921
+    },
+    "cost": {
+      "wall": 49.289253,
+      "cpu": 48.995408
+    }
+  },
+  {
+    "id": "auld-L1",
+    "index": 4,
+    "source": "a57d2da89f203e19fbe6717d6947a8872094d22d04e55a4f92a2bb7f86028a56",
+    "size": 481114,
+    "forecast": {
+      "sha256": "a57d2da89f203e19fbe6717d6947a8872094d22d04e55a4f92a2bb7f86028a56",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3152422.401318814,
+      "ledger": {
+        "nonzero": {
+          "events": 1161742,
+          "fallback": 692878,
+          "partial": 184800,
+          "full": 284064,
+          "base": 660792.36610904,
+          "fixed": 660893.69960455,
+          "mixed": 660716.41203717
+        },
+        "threshold": {
+          "events": 1937353,
+          "fallback": 1577748,
+          "partial": 117655,
+          "full": 241950,
+          "base": 1227042.06628647,
+          "fixed": 1229283.60631089,
+          "mixed": 1226846.60812518
+        },
+        "sign": {
+          "events": 654554,
+          "fallback": 525265,
+          "partial": 15497,
+          "full": 113792,
+          "base": 619131.63074928,
+          "fixed": 619401.97267833,
+          "mixed": 618906.55442701
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 100,
+      "allowance_bits": 661.9897364883673,
+      "predicted_bytes": 394169,
+      "ceiling_bytes": 394237,
+      "elapsed_s": 10.37254
+    },
+    "cost": {
+      "wall": 10.372585,
+      "cpu": 10.301428
+    }
+  },
+  {
+    "id": "canon-S2",
+    "index": 5,
+    "source": "9523c67127373d20c1b6b56a843171ac7308408b5b62600549b94d768c34e3f4",
+    "size": 480697,
+    "forecast": {
+      "sha256": "9523c67127373d20c1b6b56a843171ac7308408b5b62600549b94d768c34e3f4",
+      "mask": 44,
+      "input_bytes": 480697,
+      "model_bits": 2941892.9109936375,
+      "ledger": {
+        "nonzero": {
+          "events": 1507172,
+          "fallback": 567928,
+          "partial": 372624,
+          "full": 566620,
+          "base": 780813.1021978,
+          "fixed": 780752.0740634,
+          "mixed": 780532.06977245
+        },
+        "threshold": {
+          "events": 1818827,
+          "fallback": 1249873,
+          "partial": 201003,
+          "full": 367951,
+          "base": 1269084.88511051,
+          "fixed": 1271130.13191273,
+          "mixed": 1269112.48766745
+        },
+        "sign": {
+          "events": 681968,
+          "fallback": 201461,
+          "partial": 48221,
+          "full": 432286,
+          "base": 646418.06847284,
+          "fixed": 645404.38868975,
+          "mixed": 645365.85722506
+        },
+        "extension": {
+          "events": 44861,
+          "fallback": 44861,
+          "partial": 0,
+          "full": 0,
+          "base": 42519.20928598,
+          "fixed": 42519.20928598,
+          "mixed": 42519.20928598
+        }
+      },
+      "overhead_bytes": 108,
+      "allowance_bits": 714.0599648063836,
+      "predicted_bytes": 367862,
+      "ceiling_bytes": 367936,
+      "elapsed_s": 12.53346
+    },
+    "cost": {
+      "wall": 12.53347,
+      "cpu": 12.363925
+    }
+  },
+  {
+    "id": "magnificat-S1",
+    "index": 6,
+    "source": "dd29dfee4afa92a2cb3724f6d4c0ee321bab30d88eefb4a619a6e2eede9508b9",
+    "size": 480697,
+    "forecast": {
+      "sha256": "dd29dfee4afa92a2cb3724f6d4c0ee321bab30d88eefb4a619a6e2eede9508b9",
+      "mask": 44,
+      "input_bytes": 480697,
+      "model_bits": 3037179.1797186127,
+      "ledger": {
+        "nonzero": {
+          "events": 1038872,
+          "fallback": 663577,
+          "partial": 165668,
+          "full": 209627,
+          "base": 427701.59105391,
+          "fixed": 427871.31675416,
+          "mixed": 427622.68548379
+        },
+        "threshold": {
+          "events": 2237028,
+          "fallback": 2004671,
+          "partial": 123548,
+          "full": 108809,
+          "base": 1400919.3418137,
+          "fixed": 1404002.46991896,
+          "mixed": 1400991.93280764
+        },
+        "sign": {
+          "events": 625809,
+          "fallback": 601610,
+          "partial": 9832,
+          "full": 14367,
+          "base": 608657.73645047,
+          "fixed": 609670.15594588,
+          "mixed": 608680.49438712
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 100,
+      "allowance_bits": 688.1037593779458,
+      "predicted_bytes": 379765,
+      "ceiling_bytes": 379835,
+      "elapsed_s": 7.54991
+    },
+    "cost": {
+      "wall": 7.549923,
+      "cpu": 7.46627
+    }
+  },
+  {
+    "id": "nunc-L2",
+    "index": 7,
+    "source": "d1325133e6deb6fabe778760a2a0511e8d0285c577d36402ac7900f0512693cb",
+    "size": 481114,
+    "forecast": {
+      "sha256": "d1325133e6deb6fabe778760a2a0511e8d0285c577d36402ac7900f0512693cb",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3174198.1546446863,
+      "ledger": {
+        "nonzero": {
+          "events": 1455546,
+          "fallback": 940385,
+          "partial": 168195,
+          "full": 346966,
+          "base": 814078.14869912,
+          "fixed": 814227.123746,
+          "mixed": 813927.99888628
+        },
+        "threshold": {
+          "events": 1731243,
+          "fallback": 1224596,
+          "partial": 149243,
+          "full": 357404,
+          "base": 1207670.8613637,
+          "fixed": 1209277.07460888,
+          "mixed": 1207423.36743669
+        },
+        "sign": {
+          "events": 674734,
+          "fallback": 479478,
+          "partial": 22347,
+          "full": 172909,
+          "base": 645400.52695461,
+          "fixed": 645607.56519617,
+          "mixed": 645116.75600788
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 680.6081468352356,
+      "predicted_bytes": 396881,
+      "ceiling_bytes": 396951,
+      "elapsed_s": 10.54428
+    },
+    "cost": {
+      "wall": 10.544323,
+      "cpu": 10.464377
+    }
+  },
+  {
+    "id": "andante-L1",
+    "index": 8,
+    "source": "f08bcb69bfe45bc3d1672cc49baaf46b3f81b86a32ac98b7e3625abb3ce80291",
+    "size": 481114,
+    "forecast": {
+      "sha256": "f08bcb69bfe45bc3d1672cc49baaf46b3f81b86a32ac98b7e3625abb3ce80291",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3272906.5417059157,
+      "ledger": {
+        "nonzero": {
+          "events": 992212,
+          "fallback": 780920,
+          "partial": 92452,
+          "full": 118840,
+          "base": 612997.94826943,
+          "fixed": 613359.4423012,
+          "mixed": 612977.02625703
+        },
+        "threshold": {
+          "events": 2113532,
+          "fallback": 1655074,
+          "partial": 165713,
+          "full": 292745,
+          "base": 1600576.85440897,
+          "fixed": 1602579.35632197,
+          "mixed": 1600548.88755868
+        },
+        "sign": {
+          "events": 771774,
+          "fallback": 666409,
+          "partial": 21810,
+          "full": 83555,
+          "base": 745050.01265521,
+          "fixed": 745476.41474135,
+          "mixed": 744817.16769794
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 100,
+      "allowance_bits": 683.3078009472251,
+      "predicted_bytes": 409230,
+      "ceiling_bytes": 409300,
+      "elapsed_s": 8.74794
+    },
+    "cost": {
+      "wall": 8.747983,
+      "cpu": 8.722566
+    }
+  },
+  {
+    "id": "rondo-S2",
+    "index": 9,
+    "source": "f0deeaee149e2d5b650e83edfc8c51738c0976b49b1c4139e58880f0b8e1d88c",
+    "size": 480697,
+    "forecast": {
+      "sha256": "f0deeaee149e2d5b650e83edfc8c51738c0976b49b1c4139e58880f0b8e1d88c",
+      "mask": 44,
+      "input_bytes": 480697,
+      "model_bits": 2633639.1366581195,
+      "ledger": {
+        "nonzero": {
+          "events": 2009200,
+          "fallback": 1289616,
+          "partial": 180306,
+          "full": 539278,
+          "base": 972439.56768436,
+          "fixed": 972528.34252785,
+          "mixed": 972125.4486591
+        },
+        "threshold": {
+          "events": 1366970,
+          "fallback": 780484,
+          "partial": 167547,
+          "full": 418939,
+          "base": 882271.56377507,
+          "fixed": 882836.57881467,
+          "mixed": 882028.78767316
+        },
+        "sign": {
+          "events": 646087,
+          "fallback": 167764,
+          "partial": 58796,
+          "full": 419527,
+          "base": 499156.99319687,
+          "fixed": 498170.13239008,
+          "mixed": 498162.94257921
+        },
+        "extension": {
+          "events": 67976,
+          "fallback": 67976,
+          "partial": 0,
+          "full": 0,
+          "base": 63310.14202567,
+          "fixed": 63310.14202567,
+          "mixed": 63310.14202567
+        }
+      },
+      "overhead_bytes": 108,
+      "allowance_bits": 720.8140817675272,
+      "predicted_bytes": 329331,
+      "ceiling_bytes": 329405,
+      "elapsed_s": 11.1103
+    },
+    "cost": {
+      "wall": 11.110315,
+      "cpu": 11.054037
+    }
+  },
+  {
+    "id": "auld-L2",
+    "index": 10,
+    "source": "0b13baab093d322a701e198a4259d67f31495d26c516a951700206b9ccc7a27d",
+    "size": 481114,
+    "forecast": {
+      "sha256": "0b13baab093d322a701e198a4259d67f31495d26c516a951700206b9ccc7a27d",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3184885.671652726,
+      "ledger": {
+        "nonzero": {
+          "events": 1647158,
+          "fallback": 616574,
+          "partial": 250299,
+          "full": 780285,
+          "base": 1143731.35195659,
+          "fixed": 1143252.18397666,
+          "mixed": 1143161.73154184
+        },
+        "threshold": {
+          "events": 1383812,
+          "fallback": 641595,
+          "partial": 184821,
+          "full": 557396,
+          "base": 1009703.30651446,
+          "fixed": 1010039.63481765,
+          "mixed": 1009283.43406321
+        },
+        "sign": {
+          "events": 721916,
+          "fallback": 55982,
+          "partial": 49404,
+          "full": 616530,
+          "base": 654359.3405946,
+          "fixed": 653394.14140161,
+          "mixed": 653430.1499168
+        },
+        "extension": {
+          "events": 506,
+          "fallback": 506,
+          "partial": 0,
+          "full": 0,
+          "base": 503.71886649,
+          "fixed": 503.71886649,
+          "mixed": 503.71886649
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 661.2650563515659,
+      "predicted_bytes": 398216,
+      "ceiling_bytes": 398284,
+      "elapsed_s": 12.12216
+    },
+    "cost": {
+      "wall": 12.122206,
+      "cpu": 12.044965
+    }
+  },
+  {
+    "id": "auld-S1",
+    "index": 11,
+    "source": "430f678233782ba390d882b081966cd4b075173c83cdafb8a44e2731cd004769",
+    "size": 480697,
+    "forecast": {
+      "sha256": "430f678233782ba390d882b081966cd4b075173c83cdafb8a44e2731cd004769",
+      "mask": 44,
+      "input_bytes": 480697,
+      "model_bits": 2801948.5291872052,
+      "ledger": {
+        "nonzero": {
+          "events": 1243034,
+          "fallback": 549685,
+          "partial": 160661,
+          "full": 532688,
+          "base": 523853.5263831,
+          "fixed": 523758.19282157,
+          "mixed": 523645.05522904
+        },
+        "threshold": {
+          "events": 1915376,
+          "fallback": 1538675,
+          "partial": 141749,
+          "full": 234952,
+          "base": 1119921.69227216,
+          "fixed": 1121765.52692183,
+          "mixed": 1119786.59514658
+        },
+        "sign": {
+          "events": 570684,
+          "fallback": 469146,
+          "partial": 23130,
+          "full": 78408,
+          "base": 531949.77335189,
+          "fixed": 532224.84626981,
+          "mixed": 531863.27283531
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 100,
+      "allowance_bits": 657.7825494506396,
+      "predicted_bytes": 350360,
+      "ceiling_bytes": 350428,
+      "elapsed_s": 7.99231
+    },
+    "cost": {
+      "wall": 7.992329,
+      "cpu": 7.900488
+    }
+  },
+  {
+    "id": "auld-S2",
+    "index": 12,
+    "source": "539846801e474caf52bdbb9ac427c2bc29ecea1f7e620b989ebe6213f3012fab",
+    "size": 480697,
+    "forecast": {
+      "sha256": "539846801e474caf52bdbb9ac427c2bc29ecea1f7e620b989ebe6213f3012fab",
+      "mask": 44,
+      "input_bytes": 480697,
+      "model_bits": 2610567.3307584007,
+      "ledger": {
+        "nonzero": {
+          "events": 2142908,
+          "fallback": 652634,
+          "partial": 541014,
+          "full": 949260,
+          "base": 670055.64201366,
+          "fixed": 669510.24541745,
+          "mixed": 669422.62212649
+        },
+        "threshold": {
+          "events": 1740731,
+          "fallback": 1042071,
+          "partial": 202803,
+          "full": 495857,
+          "base": 1167827.12087906,
+          "fixed": 1168732.61363161,
+          "mixed": 1167414.74075482
+        },
+        "sign": {
+          "events": 580503,
+          "fallback": 52223,
+          "partial": 26113,
+          "full": 502167,
+          "base": 475222.27951421,
+          "fixed": 473688.21002164,
+          "mixed": 473711.83589566
+        },
+        "extension": {
+          "events": 61413,
+          "fallback": 61413,
+          "partial": 0,
+          "full": 0,
+          "base": 56924.12071647,
+          "fixed": 56924.12071647,
+          "mixed": 56924.12071647
+        }
+      },
+      "overhead_bytes": 108,
+      "allowance_bits": 797.4767549276144,
+      "predicted_bytes": 326449,
+      "ceiling_bytes": 326530,
+      "elapsed_s": 11.41894
+    },
+    "cost": {
+      "wall": 11.418956,
+      "cpu": 11.357379
+    }
+  },
+  {
+    "id": "canon-L1",
+    "index": 13,
+    "source": "0adf87cad95dc4b310ae890c1268dca1a104a60090544dc67898d18d5a476fe3",
+    "size": 481114,
+    "forecast": {
+      "sha256": "0adf87cad95dc4b310ae890c1268dca1a104a60090544dc67898d18d5a476fe3",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3261697.8708589505,
+      "ledger": {
+        "nonzero": {
+          "events": 962384,
+          "fallback": 575051,
+          "partial": 59701,
+          "full": 327632,
+          "base": 544398.0465979,
+          "fixed": 544487.79101542,
+          "mixed": 544230.87527914
+        },
+        "threshold": {
+          "events": 2137982,
+          "fallback": 1850366,
+          "partial": 120013,
+          "full": 167603,
+          "base": 1434545.14930864,
+          "fixed": 1437955.83390912,
+          "mixed": 1434617.86560879
+        },
+        "sign": {
+          "events": 678382,
+          "fallback": 597704,
+          "partial": 9937,
+          "full": 70741,
+          "base": 668562.07284223,
+          "fixed": 669393.43025005,
+          "mixed": 668473.19507279
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 100,
+      "allowance_bits": 666.3560945699392,
+      "predicted_bytes": 407829,
+      "ceiling_bytes": 407897,
+      "elapsed_s": 9.44508
+    },
+    "cost": {
+      "wall": 9.445096,
+      "cpu": 9.290706
+    }
+  },
+  {
+    "id": "canon-L2",
+    "index": 14,
+    "source": "159862124ec0b54f81ca78c15df74ebaea57db0c8fa5e0d521bb8cc6fcd515e7",
+    "size": 481114,
+    "forecast": {
+      "sha256": "159862124ec0b54f81ca78c15df74ebaea57db0c8fa5e0d521bb8cc6fcd515e7",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3283472.7224215455,
+      "ledger": {
+        "nonzero": {
+          "events": 1669929,
+          "fallback": 666079,
+          "partial": 177027,
+          "full": 826823,
+          "base": 1225941.34129718,
+          "fixed": 1225654.2812555,
+          "mixed": 1225419.74314255
+        },
+        "threshold": {
+          "events": 1304500,
+          "fallback": 764217,
+          "partial": 144585,
+          "full": 395698,
+          "base": 954860.81254033,
+          "fixed": 955846.8743292,
+          "mixed": 954657.8597412
+        },
+        "sign": {
+          "events": 745696,
+          "fallback": 241258,
+          "partial": 90084,
+          "full": 414354,
+          "base": 724887.68802018,
+          "fixed": 724337.98790978,
+          "mixed": 724302.60697566
+        },
+        "extension": {
+          "events": 591,
+          "fallback": 591,
+          "partial": 0,
+          "full": 0,
+          "base": 598.42507633,
+          "fixed": 598.42507633,
+          "mixed": 598.42507633
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 655.4968339763114,
+      "predicted_bytes": 410539,
+      "ceiling_bytes": 410607,
+      "elapsed_s": 10.93397
+    },
+    "cost": {
+      "wall": 10.933984,
+      "cpu": 10.812266
+    }
+  },
+  {
+    "id": "canon-S1",
+    "index": 15,
+    "source": "788996beb743c139bbad6e17f3b194dbc02a71e59aee4d3dcfb32f9a808129de",
+    "size": 480697,
+    "forecast": {
+      "sha256": "788996beb743c139bbad6e17f3b194dbc02a71e59aee4d3dcfb32f9a808129de",
+      "mask": 44,
+      "input_bytes": 480697,
+      "model_bits": 3040922.155832185,
+      "ledger": {
+        "nonzero": {
+          "events": 1101302,
+          "fallback": 749935,
+          "partial": 110332,
+          "full": 241035,
+          "base": 410440.10375033,
+          "fixed": 410645.04549168,
+          "mixed": 410355.30323776
+        },
+        "threshold": {
+          "events": 2221916,
+          "fallback": 1983774,
+          "partial": 126978,
+          "full": 111164,
+          "base": 1407063.39264851,
+          "fixed": 1410526.32747823,
+          "mixed": 1407164.04097421
+        },
+        "sign": {
+          "events": 615404,
+          "fallback": 543761,
+          "partial": 13342,
+          "full": 58301,
+          "base": 604819.8749727,
+          "fixed": 605686.65765986,
+          "mixed": 604792.60321104
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 100,
+      "allowance_bits": 694.6658200092755,
+      "predicted_bytes": 380233,
+      "ceiling_bytes": 380304,
+      "elapsed_s": 8.54231
+    },
+    "cost": {
+      "wall": 8.542327,
+      "cpu": 8.512086
+    }
+  },
+  {
+    "id": "magnificat-L1",
+    "index": 16,
+    "source": "5c8ba2cb8a1359a4138fb663870a220115ef2c6590e0873af665b39a1e4cbcff",
+    "size": 481114,
+    "forecast": {
+      "sha256": "5c8ba2cb8a1359a4138fb663870a220115ef2c6590e0873af665b39a1e4cbcff",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3268049.7172784666,
+      "ledger": {
+        "nonzero": {
+          "events": 885008,
+          "fallback": 656296,
+          "partial": 112576,
+          "full": 116136,
+          "base": 480291.79113912,
+          "fixed": 480578.51233015,
+          "mixed": 480285.09122527
+        },
+        "threshold": {
+          "events": 2237337,
+          "fallback": 1978391,
+          "partial": 94377,
+          "full": 164569,
+          "base": 1484843.51413984,
+          "fixed": 1488368.09613015,
+          "mixed": 1484768.79048985
+        },
+        "sign": {
+          "events": 671558,
+          "fallback": 644090,
+          "partial": 11202,
+          "full": 16266,
+          "base": 655428.71393511,
+          "fixed": 656534.62000705,
+          "mixed": 655455.68118387
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 100,
+      "allowance_bits": 669.0889863576836,
+      "predicted_bytes": 408623,
+      "ceiling_bytes": 408692,
+      "elapsed_s": 8.8126
+    },
+    "cost": {
+      "wall": 8.812618,
+      "cpu": 8.692614
+    }
+  },
+  {
+    "id": "magnificat-L2",
+    "index": 17,
+    "source": "feabdb7d8acb3139704f758f0510e6695d58a1e576926e61ac1d44e43dae1ea8",
+    "size": 481114,
+    "forecast": {
+      "sha256": "feabdb7d8acb3139704f758f0510e6695d58a1e576926e61ac1d44e43dae1ea8",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3203802.0095446426,
+      "ledger": {
+        "nonzero": {
+          "events": 1534731,
+          "fallback": 1034255,
+          "partial": 202327,
+          "full": 298149,
+          "base": 865474.73244924,
+          "fixed": 865672.74986305,
+          "mixed": 865384.50450313
+        },
+        "threshold": {
+          "events": 1691122,
+          "fallback": 1227283,
+          "partial": 138908,
+          "full": 324931,
+          "base": 1238761.19835252,
+          "fixed": 1240432.63027475,
+          "mixed": 1238416.95654919
+        },
+        "sign": {
+          "events": 686859,
+          "fallback": 508492,
+          "partial": 49772,
+          "full": 128595,
+          "base": 662834.60561849,
+          "fixed": 663112.1480852,
+          "mixed": 662708.23458849
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 689.4836662933891,
+      "predicted_bytes": 400581,
+      "ceiling_bytes": 400652,
+      "elapsed_s": 10.9086
+    },
+    "cost": {
+      "wall": 10.908618,
+      "cpu": 10.725439
+    }
+  },
+  {
+    "id": "magnificat-S2",
+    "index": 18,
+    "source": "68679932f73971d5b6e7bc820f274d8c405caed5400abef955c911b6f1598b3b",
+    "size": 480697,
+    "forecast": {
+      "sha256": "68679932f73971d5b6e7bc820f274d8c405caed5400abef955c911b6f1598b3b",
+      "mask": 44,
+      "input_bytes": 480697,
+      "model_bits": 1819926.115367398,
+      "ledger": {
+        "nonzero": {
+          "events": 1514516,
+          "fallback": 1024574,
+          "partial": 276558,
+          "full": 213384,
+          "base": 475184.95200052,
+          "fixed": 475306.66742119,
+          "mixed": 475098.15773256
+        },
+        "threshold": {
+          "events": 1897832,
+          "fallback": 1277601,
+          "partial": 318420,
+          "full": 301811,
+          "base": 832631.9324929,
+          "fixed": 833666.10444132,
+          "mixed": 832608.08847171
+        },
+        "sign": {
+          "events": 682579,
+          "fallback": 216476,
+          "partial": 146509,
+          "full": 319594,
+          "base": 346696.58695894,
+          "fixed": 346486.8744289,
+          "mixed": 346461.78332324
+        },
+        "extension": {
+          "events": 59460,
+          "fallback": 59460,
+          "partial": 0,
+          "full": 0,
+          "base": 13415.63366762,
+          "fixed": 13415.63366762,
+          "mixed": 13415.63366762
+        }
+      },
+      "overhead_bytes": 108,
+      "allowance_bits": 731.9117350867995,
+      "predicted_bytes": 227617,
+      "ceiling_bytes": 227692,
+      "elapsed_s": 9.6125
+    },
+    "cost": {
+      "wall": 9.612515,
+      "cpu": 9.577789
+    }
+  },
+  {
+    "id": "nunc-L1",
+    "index": 19,
+    "source": "3f21997e6e22242409c1f9a367f0f801840797e0bb5d4247229077534e92f25f",
+    "size": 481114,
+    "forecast": {
+      "sha256": "3f21997e6e22242409c1f9a367f0f801840797e0bb5d4247229077534e92f25f",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3207922.397933028,
+      "ledger": {
+        "nonzero": {
+          "events": 845608,
+          "fallback": 711590,
+          "partial": 70119,
+          "full": 63899,
+          "base": 424982.78507678,
+          "fixed": 425277.66531086,
+          "mixed": 424961.69605663
+        },
+        "threshold": {
+          "events": 2220847,
+          "fallback": 1899813,
+          "partial": 110229,
+          "full": 210805,
+          "base": 1444665.2789759,
+          "fixed": 1447668.9280934,
+          "mixed": 1444564.22575651
+        },
+        "sign": {
+          "events": 644657,
+          "fallback": 604614,
+          "partial": 3724,
+          "full": 36319,
+          "base": 623980.57234011,
+          "fixed": 625097.857966,
+          "mixed": 623901.88923069
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 100,
+      "allowance_bits": 654.5988775613092,
+      "predicted_bytes": 401107,
+      "ceiling_bytes": 401174,
+      "elapsed_s": 8.21496
+    },
+    "cost": {
+      "wall": 8.21499,
+      "cpu": 8.193294
+    }
+  },
+  {
+    "id": "nunc-S1",
+    "index": 20,
+    "source": "772c7d4ecee67c84e5a73f3577f84be7b56f9ffb7cd2ecd172854744237c1b97",
+    "size": 480697,
+    "forecast": {
+      "sha256": "772c7d4ecee67c84e5a73f3577f84be7b56f9ffb7cd2ecd172854744237c1b97",
+      "mask": 44,
+      "input_bytes": 480697,
+      "model_bits": 2998152.917672669,
+      "ledger": {
+        "nonzero": {
+          "events": 932954,
+          "fallback": 650474,
+          "partial": 200118,
+          "full": 82362,
+          "base": 388832.55186512,
+          "fixed": 389111.45449342,
+          "mixed": 388822.85452652
+        },
+        "threshold": {
+          "events": 2218761,
+          "fallback": 1911670,
+          "partial": 111238,
+          "full": 195853,
+          "base": 1372758.74818217,
+          "fixed": 1375411.023051,
+          "mixed": 1372708.45429457
+        },
+        "sign": {
+          "events": 615294,
+          "fallback": 572386,
+          "partial": 5899,
+          "full": 37009,
+          "base": 593553.96903581,
+          "fixed": 594457.28917136,
+          "mixed": 593483.30593904
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 100,
+      "allowance_bits": 664.3977962354891,
+      "predicted_bytes": 374886,
+      "ceiling_bytes": 374954,
+      "elapsed_s": 7.84073
+    },
+    "cost": {
+      "wall": 7.840739,
+      "cpu": 7.809741
+    }
+  },
+  {
+    "id": "nunc-S2",
+    "index": 21,
+    "source": "eaa92cb74ac80fbc0a4130b7f4edcc0b93609ee13819947cec5589b863eb40d3",
+    "size": 480697,
+    "forecast": {
+      "sha256": "eaa92cb74ac80fbc0a4130b7f4edcc0b93609ee13819947cec5589b863eb40d3",
+      "mask": 44,
+      "input_bytes": 480697,
+      "model_bits": 1891268.228323227,
+      "ledger": {
+        "nonzero": {
+          "events": 1544658,
+          "fallback": 1000829,
+          "partial": 215663,
+          "full": 328166,
+          "base": 528680.30245929,
+          "fixed": 528705.36997196,
+          "mixed": 528508.83676824
+        },
+        "threshold": {
+          "events": 1802000,
+          "fallback": 1103764,
+          "partial": 308321,
+          "full": 389915,
+          "base": 762345.79399127,
+          "fixed": 763004.11057328,
+          "mixed": 762271.9228168
+        },
+        "sign": {
+          "events": 662466,
+          "fallback": 182532,
+          "partial": 187175,
+          "full": 292759,
+          "base": 343764.24538958,
+          "fixed": 343596.78316434,
+          "mixed": 343537.78402748
+        },
+        "extension": {
+          "events": 135476,
+          "fallback": 135476,
+          "partial": 0,
+          "full": 0,
+          "base": 35862.74051824,
+          "fixed": 35862.74051824,
+          "mixed": 35862.74051824
+        }
+      },
+      "overhead_bytes": 108,
+      "allowance_bits": 730.2781543299199,
+      "predicted_bytes": 236535,
+      "ceiling_bytes": 236610,
+      "elapsed_s": 10.79724
+    },
+    "cost": {
+      "wall": 10.797255,
+      "cpu": 10.752595
+    }
+  },
+  {
+    "id": "andante-L2",
+    "index": 22,
+    "source": "56c19f2ce41119ec074de202d6061dd67127391c9efc7821f672ba4404689502",
+    "size": 481114,
+    "forecast": {
+      "sha256": "56c19f2ce41119ec074de202d6061dd67127391c9efc7821f672ba4404689502",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3027821.008258658,
+      "ledger": {
+        "nonzero": {
+          "events": 1819090,
+          "fallback": 637169,
+          "partial": 172513,
+          "full": 1009408,
+          "base": 1047614.99611065,
+          "fixed": 1046610.53643696,
+          "mixed": 1046409.48466926
+        },
+        "threshold": {
+          "events": 1252446,
+          "fallback": 617169,
+          "partial": 179874,
+          "full": 455403,
+          "base": 948327.98731129,
+          "fixed": 948868.94479056,
+          "mixed": 948187.1966372
+        },
+        "sign": {
+          "events": 666108,
+          "fallback": 195963,
+          "partial": 64380,
+          "full": 405765,
+          "base": 574371.4607416,
+          "fixed": 572927.64941164,
+          "mixed": 572921.10770767
+        },
+        "extension": {
+          "events": 2798,
+          "fallback": 2798,
+          "partial": 0,
+          "full": 0,
+          "base": 2809.25158386,
+          "fixed": 2809.25158386,
+          "mixed": 2809.25158386
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 658.9758503265944,
+      "predicted_bytes": 378583,
+      "ceiling_bytes": 378651,
+      "elapsed_s": 11.46542
+    },
+    "cost": {
+      "wall": 11.465429,
+      "cpu": 11.448111
+    }
+  },
+  {
+    "id": "andante-S1",
+    "index": 23,
+    "source": "241734f300cafe16d2eeb712963f0dbfd1a7ebded1e8812457d4f47c5fb5b727",
+    "size": 480697,
+    "forecast": {
+      "sha256": "241734f300cafe16d2eeb712963f0dbfd1a7ebded1e8812457d4f47c5fb5b727",
+      "mask": 44,
+      "input_bytes": 480697,
+      "model_bits": 2969542.026583394,
+      "ledger": {
+        "nonzero": {
+          "events": 1090912,
+          "fallback": 656700,
+          "partial": 225986,
+          "full": 208226,
+          "base": 663315.86534638,
+          "fixed": 663514.90697424,
+          "mixed": 663284.29080815
+        },
+        "threshold": {
+          "events": 1993751,
+          "fallback": 1318363,
+          "partial": 222761,
+          "full": 452627,
+          "base": 1362796.45920801,
+          "fixed": 1363908.34244479,
+          "mixed": 1362664.27523093
+        },
+        "sign": {
+          "events": 738997,
+          "fallback": 604506,
+          "partial": 35050,
+          "full": 99441,
+          "base": 710696.85238292,
+          "fixed": 711019.10853418,
+          "mixed": 710535.14178132
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 100,
+      "allowance_bits": 673.7400608700865,
+      "predicted_bytes": 371310,
+      "ceiling_bytes": 371379,
+      "elapsed_s": 8.49053
+    },
+    "cost": {
+      "wall": 8.490755,
+      "cpu": 8.42734
+    }
+  },
+  {
+    "id": "andante-S2",
+    "index": 24,
+    "source": "97e087853c87c2aefd581a933b444b136422c7bb3e5a4b67a7cd80fd6e6970bc",
+    "size": 480697,
+    "forecast": {
+      "sha256": "97e087853c87c2aefd581a933b444b136422c7bb3e5a4b67a7cd80fd6e6970bc",
+      "mask": 44,
+      "input_bytes": 480697,
+      "model_bits": 2543574.8788754013,
+      "ledger": {
+        "nonzero": {
+          "events": 2109904,
+          "fallback": 901830,
+          "partial": 214743,
+          "full": 993331,
+          "base": 1120345.01218255,
+          "fixed": 1119709.45894115,
+          "mixed": 1119566.26226508
+        },
+        "threshold": {
+          "events": 1115349,
+          "fallback": 399967,
+          "partial": 177175,
+          "full": 538207,
+          "base": 720993.95981278,
+          "fixed": 720715.01454369,
+          "mixed": 720419.27099657
+        },
+        "sign": {
+          "events": 635847,
+          "fallback": 43557,
+          "partial": 25897,
+          "full": 566393,
+          "base": 506427.38558645,
+          "fixed": 505120.44022719,
+          "mixed": 505131.45976147
+        },
+        "extension": {
+          "events": 27991,
+          "fallback": 27991,
+          "partial": 0,
+          "full": 0,
+          "base": 26812.26816319,
+          "fixed": 26812.26816319,
+          "mixed": 26812.26816319
+        }
+      },
+      "overhead_bytes": 108,
+      "allowance_bits": 685.3255635898256,
+      "predicted_bytes": 318072,
+      "ceiling_bytes": 318142,
+      "elapsed_s": 11.43499
+    },
+    "cost": {
+      "wall": 11.435008,
+      "cpu": 11.376443
+    }
+  },
+  {
+    "id": "rondo-L1",
+    "index": 25,
+    "source": "8395292c2e8b76cb82f9acda25ab17d05780377a4fe5d8ab6172f3d4ddc7decc",
+    "size": 481114,
+    "forecast": {
+      "sha256": "8395292c2e8b76cb82f9acda25ab17d05780377a4fe5d8ab6172f3d4ddc7decc",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3347830.8352363696,
+      "ledger": {
+        "nonzero": {
+          "events": 961524,
+          "fallback": 857503,
+          "partial": 63732,
+          "full": 40289,
+          "base": 587939.69398725,
+          "fixed": 588370.27000601,
+          "mixed": 587939.26380276
+        },
+        "threshold": {
+          "events": 2147195,
+          "fallback": 1865127,
+          "partial": 120747,
+          "full": 161321,
+          "base": 1550014.34734295,
+          "fixed": 1552369.69335393,
+          "mixed": 1549993.17947458
+        },
+        "sign": {
+          "events": 780761,
+          "fallback": 695406,
+          "partial": 8269,
+          "full": 77086,
+          "base": 761981.46980688,
+          "fixed": 762818.8848381,
+          "mixed": 761807.0386228
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 100,
+      "allowance_bits": 685.6031247092382,
+      "predicted_bytes": 418596,
+      "ceiling_bytes": 418666,
+      "elapsed_s": 9.66745
+    },
+    "cost": {
+      "wall": 9.667461,
+      "cpu": 9.599581
+    }
+  },
+  {
+    "id": "rondo-L2",
+    "index": 26,
+    "source": "76a16f887e23085f33f2ad1c85bc058b29417ef3979a40d9e1f1c6f4ff2c032c",
+    "size": 481114,
+    "forecast": {
+      "sha256": "76a16f887e23085f33f2ad1c85bc058b29417ef3979a40d9e1f1c6f4ff2c032c",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3203875.9297346156,
+      "ledger": {
+        "nonzero": {
+          "events": 1580708,
+          "fallback": 899535,
+          "partial": 179100,
+          "full": 502073,
+          "base": 1109926.4659042,
+          "fixed": 1109476.81944843,
+          "mixed": 1109174.02809188
+        },
+        "threshold": {
+          "events": 1372937,
+          "fallback": 905929,
+          "partial": 151890,
+          "full": 315118,
+          "base": 964482.5320562,
+          "fixed": 965456.66384402,
+          "mixed": 964262.24407478
+        },
+        "sign": {
+          "events": 739255,
+          "fallback": 375237,
+          "partial": 41905,
+          "full": 322113,
+          "base": 658565.31068003,
+          "fixed": 657579.03722887,
+          "mixed": 657439.76151921
+        },
+        "extension": {
+          "events": 963,
+          "fallback": 963,
+          "partial": 0,
+          "full": 0,
+          "base": 963.55533371,
+          "fixed": 963.55533371,
+          "mixed": 963.55533371
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 650.9274537035154,
+      "predicted_bytes": 400590,
+      "ceiling_bytes": 400657,
+      "elapsed_s": 11.95752
+    },
+    "cost": {
+      "wall": 11.957534,
+      "cpu": 11.855911
+    }
+  },
+  {
+    "id": "rondo-S1",
+    "index": 27,
+    "source": "00bc043366026969dfde0c945865aba2f9d0e731e54edc4e0029da664cc91f32",
+    "size": 480697,
+    "forecast": {
+      "sha256": "00bc043366026969dfde0c945865aba2f9d0e731e54edc4e0029da664cc91f32",
+      "mask": 44,
+      "input_bytes": 480697,
+      "model_bits": 2987421.5113082374,
+      "ledger": {
+        "nonzero": {
+          "events": 1076930,
+          "fallback": 950247,
+          "partial": 85557,
+          "full": 41126,
+          "base": 666915.63891892,
+          "fixed": 667266.81417001,
+          "mixed": 666906.73348804
+        },
+        "threshold": {
+          "events": 1992134,
+          "fallback": 1537790,
+          "partial": 194915,
+          "full": 259429,
+          "base": 1245242.67901245,
+          "fixed": 1246599.39871105,
+          "mixed": 1245242.83889691
+        },
+        "sign": {
+          "events": 729418,
+          "fallback": 646788,
+          "partial": 6008,
+          "full": 76622,
+          "base": 709547.46435839,
+          "fixed": 710168.60958382,
+          "mixed": 709351.62839759
+        },
+        "extension": {
+          "events": 0,
+          "fallback": 0,
+          "partial": 0,
+          "full": 0,
+          "base": 0.0,
+          "fixed": 0.0,
+          "mixed": 0.0
+        }
+      },
+      "overhead_bytes": 100,
+      "allowance_bits": 669.5284192711482,
+      "predicted_bytes": 373544,
+      "ceiling_bytes": 373613,
+      "elapsed_s": 8.26785
+    },
+    "cost": {
+      "wall": 8.267869,
+      "cpu": 8.22982
+    }
+  }
+]
