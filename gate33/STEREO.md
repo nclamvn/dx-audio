@@ -1,0 +1,5 @@
+# Supplemental question after seeing V2 and V3.3
+
+This is a post hoc sensitivity check. It cannot alter the Gate V3.3 status or replace any of the 28 files. In all six matched excerpts, the saving over V2 is higher for stereo than mono at 128 kb/s and higher under Shine than LAME. The frame headers show frequent mid/side selection in the LAME stereo files. All six Shine stereo streams use left/right stereo.
+
+Keep the six identical Ogg inputs, trim points, duration, total bit rate, sample rate, channel count, FFmpeg version, LAME encoder and DX models fixed. Only turn off joint stereo using -joint_stereo 0. Check frame modes. Compare V2, V3.2 and V3.3 sizes for each of these six MP3s. Recheck all 18 decodes, source length, hashes, cmp and byte equality. Report the change of V3.3 savings from V2 in percentage points and its absolute size. Compare to the six default LAME stereo files. Report all outcomes, including reversals. The intervention can change bit allocation and audio quality. It cannot by itself prove a cause at coefficient level or justify transcoding to save space.
