@@ -1,0 +1,26 @@
+{
+  "choice": "E",
+  "summary": {
+    "P": {
+      "events": 28388518,
+      "plain_bits": 5582.27616757,
+      "feature_bits": 12818.892836235,
+      "incremental_bits": 7236.616668664999,
+      "wins_over_plain": 13
+    },
+    "R": {
+      "events": 99321363,
+      "plain_bits": 4559.6636047659995,
+      "feature_bits": 9107.202634607,
+      "incremental_bits": 4547.539029841,
+      "wins_over_plain": 10
+    },
+    "E": {
+      "events": 13865576,
+      "plain_bits": 823.676327782,
+      "feature_bits": 27371.055772883,
+      "incremental_bits": 26547.379445101,
+      "wins_over_plain": 14
+    }
+  }
+}

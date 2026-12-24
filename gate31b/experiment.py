@@ -15,7 +15,7 @@ def sha(b):return hashlib.sha256(b).digest()
 def raw(b,mask,variant=0,cut=False,obs=False,shadow=False):
     env=dict(os.environ,DX31_MASK=str(mask),PROFILE=str(variant),CUT=str(int(cut)),OBSERVE=str(int(obs)),SHADOW=str(int(shadow)))
     env.pop('DX31_SCORE',None)
-    p=subprocess.run([str(HERE/'build/lab'),'-np','-'],env=env,input=b,capture_output=True,timeout=1200)
+    p=subprocess.run([str(HERE/('build/lab' if mask else 'build/original')),'-np','-'],env=env,input=b,capture_output=True,timeout=1200)
     if p.returncode or not p.stdout:raise ValueError((p.returncode,p.stderr[-300:]))
     return p.stdout,p.stderr.decode(errors='replace')
 def wrap(b,z,method,variant):
