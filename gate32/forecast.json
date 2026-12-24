@@ -1,0 +1,212 @@
+[
+  {
+    "id": "in-the-middle-of-nowhere-file2",
+    "index": 0,
+    "source": "ff2d93a8edaf6f2d4dbb800deda94e0d619485869c9b963a2211c84d2a532c74",
+    "size": 1568984,
+    "forecast": {
+      "sha256": "ff2d93a8edaf6f2d4dbb800deda94e0d619485869c9b963a2211c84d2a532c74",
+      "mask": 6,
+      "input_bytes": 1568984,
+      "model_bits": 10688511.746779067,
+      "overhead_bytes": 89,
+      "allowance_bits": 2249.0623295510522,
+      "predicted_bytes": 1336209,
+      "ceiling_bytes": 1336436,
+      "elapsed_s": 30.58551
+    },
+    "cost": {
+      "wall": 30.585524,
+      "cpu": 30.512142
+    }
+  },
+  {
+    "id": "8bit-action-ending",
+    "index": 1,
+    "source": "6a2fafdd121b3d478e435fb29c3a0c6c2bad8882580ee5dc61cf0373243ae6e9",
+    "size": 2402345,
+    "forecast": {
+      "sha256": "6a2fafdd121b3d478e435fb29c3a0c6c2bad8882580ee5dc61cf0373243ae6e9",
+      "mask": 6,
+      "input_bytes": 2402345,
+      "model_bits": 14687169.939090261,
+      "overhead_bytes": 89,
+      "allowance_bits": 3087.60491022014,
+      "predicted_bytes": 1836062,
+      "ceiling_bytes": 1836373,
+      "elapsed_s": 37.09038
+    },
+    "cost": {
+      "wall": 37.090399,
+      "cpu": 36.961547
+    }
+  },
+  {
+    "id": "dark-rooms-and-scary-things",
+    "index": 2,
+    "source": "115ab246e473b4cd484d56f5d8e54a079781b8791e52feb7aee6670511a1af84",
+    "size": 2524564,
+    "forecast": {
+      "sha256": "115ab246e473b4cd484d56f5d8e54a079781b8791e52feb7aee6670511a1af84",
+      "mask": 6,
+      "input_bytes": 2524564,
+      "model_bits": 15427522.944335252,
+      "overhead_bytes": 89,
+      "allowance_bits": 3333.2621696773194,
+      "predicted_bytes": 1928613,
+      "ceiling_bytes": 1928948,
+      "elapsed_s": 65.52566
+    },
+    "cost": {
+      "wall": 65.525719,
+      "cpu": 65.039297
+    }
+  },
+  {
+    "id": "treasure-hunter",
+    "index": 3,
+    "source": "379f3f2c6f967afaf4f2bd95027cf123cf6770b8d1f35acea0eb32fbeb6798c2",
+    "size": 2086369,
+    "forecast": {
+      "sha256": "379f3f2c6f967afaf4f2bd95027cf123cf6770b8d1f35acea0eb32fbeb6798c2",
+      "mask": 6,
+      "input_bytes": 2086369,
+      "model_bits": 13314161.386602817,
+      "overhead_bytes": 89,
+      "allowance_bits": 2821.342328613758,
+      "predicted_bytes": 1664430,
+      "ceiling_bytes": 1664714,
+      "elapsed_s": 47.94149
+    },
+    "cost": {
+      "wall": 47.941538,
+      "cpu": 47.321464
+    }
+  },
+  {
+    "id": "the-familiar-city",
+    "index": 4,
+    "source": "1a45211c74bc8d7bad2a32e908e45735cb58ad27be4e5599f3175829bc7a7ab9",
+    "size": 2788291,
+    "forecast": {
+      "sha256": "1a45211c74bc8d7bad2a32e908e45735cb58ad27be4e5599f3175829bc7a7ab9",
+      "mask": 6,
+      "input_bytes": 2788291,
+      "model_bits": 16022011.616402937,
+      "overhead_bytes": 89,
+      "allowance_bits": 3914.761380269423,
+      "predicted_bytes": 2002938,
+      "ceiling_bytes": 2003332,
+      "elapsed_s": 65.6168
+    },
+    "cost": {
+      "wall": 65.616854,
+      "cpu": 64.939334
+    }
+  },
+  {
+    "id": "with-me-0",
+    "index": 5,
+    "source": "327e9ee9fb0c32a510d65f78855ee2d7b4652cdeb130bcf0e5e1a37ad991cf72",
+    "size": 1753696,
+    "forecast": {
+      "sha256": "327e9ee9fb0c32a510d65f78855ee2d7b4652cdeb130bcf0e5e1a37ad991cf72",
+      "mask": 6,
+      "input_bytes": 1753696,
+      "model_bits": 10584668.958005374,
+      "overhead_bytes": 89,
+      "allowance_bits": 2559.3045809796886,
+      "predicted_bytes": 1323237,
+      "ceiling_bytes": 1323494,
+      "elapsed_s": 45.48597
+    },
+    "cost": {
+      "wall": 45.486015,
+      "cpu": 44.920086
+    }
+  },
+  {
+    "id": "perces",
+    "index": 6,
+    "source": "0006fbb59dbc82b61e2be60f8c7cc97c73e5665ffe26712a9acee9ee68e9356b",
+    "size": 2743972,
+    "forecast": {
+      "sha256": "0006fbb59dbc82b61e2be60f8c7cc97c73e5665ffe26712a9acee9ee68e9356b",
+      "mask": 6,
+      "input_bytes": 2743972,
+      "model_bits": 17382723.147039983,
+      "overhead_bytes": 89,
+      "allowance_bits": 3650.617882397693,
+      "predicted_bytes": 2173021,
+      "ceiling_bytes": 2173387,
+      "elapsed_s": 58.17305
+    },
+    "cost": {
+      "wall": 58.173101,
+      "cpu": 57.552583
+    }
+  },
+  {
+    "id": "its-not-undertale",
+    "index": 7,
+    "source": "b279c254b146e056d2e45f51ea80a4a50444ab4130f0424192fbe0af2f5adc97",
+    "size": 2493404,
+    "forecast": {
+      "sha256": "b279c254b146e056d2e45f51ea80a4a50444ab4130f0424192fbe0af2f5adc97",
+      "mask": 6,
+      "input_bytes": 2493404,
+      "model_bits": 15012533.726996595,
+      "overhead_bytes": 89,
+      "allowance_bits": 3309.8773013984874,
+      "predicted_bytes": 1876738,
+      "ceiling_bytes": 1877071,
+      "elapsed_s": 55.88746
+    },
+    "cost": {
+      "wall": 55.887506,
+      "cpu": 55.239608
+    }
+  },
+  {
+    "id": "calm-music",
+    "index": 8,
+    "source": "4960c5b054e8b9fa9d8d7d1d825afff607c97a94161f6c0aa1ee1944fa8dad14",
+    "size": 1680892,
+    "forecast": {
+      "sha256": "4960c5b054e8b9fa9d8d7d1d825afff607c97a94161f6c0aa1ee1944fa8dad14",
+      "mask": 6,
+      "input_bytes": 1680892,
+      "model_bits": 10995739.676652467,
+      "overhead_bytes": 89,
+      "allowance_bits": 2206.2855969317197,
+      "predicted_bytes": 1374612,
+      "ceiling_bytes": 1374834,
+      "elapsed_s": 38.19875
+    },
+    "cost": {
+      "wall": 38.19884,
+      "cpu": 37.773237
+    }
+  },
+  {
+    "id": "lust",
+    "index": 9,
+    "source": "a90b6ce6585ccb3490499833e8796f18f02229edf717b3e3f5529a4d9d10236e",
+    "size": 2785767,
+    "forecast": {
+      "sha256": "a90b6ce6585ccb3490499833e8796f18f02229edf717b3e3f5529a4d9d10236e",
+      "mask": 6,
+      "input_bytes": 2785767,
+      "model_bits": 18170803.342807442,
+      "overhead_bytes": 89,
+      "allowance_bits": 4144.121633831735,
+      "predicted_bytes": 2271543,
+      "ceiling_bytes": 2271959,
+      "elapsed_s": 65.86258
+    },
+    "cost": {
+      "wall": 65.862758,
+      "cpu": 65.08746
+    }
+  }
+]
