@@ -1,0 +1,462 @@
+[
+  {
+    "id": "comedy",
+    "index": 0,
+    "source": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98",
+    "bytes": 1730266,
+    "stage": "paired",
+    "affinity": [
+      8
+    ],
+    "order": [
+      "V2",
+      "V34"
+    ],
+    "V2": {
+      "bytes": 1425139,
+      "archive": "b89fe312dc2df7696c97e3685c09e77d708d1674365113f711c808d2da6308a5",
+      "restored": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98",
+      "length": 1730266,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 14.747801,
+        "wall": 14.930914
+      },
+      "decode": {
+        "cpu": 16.985091,
+        "wall": 17.031527
+      }
+    },
+    "V34": {
+      "bytes": 1398970,
+      "archive": "3c2dc5eb9513bc02a26627d7cb55699b60290acb7d9a62781614f5c95fbebf32",
+      "restored": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98",
+      "length": 1730266,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 33.850525,
+        "wall": 33.858984
+      },
+      "decode": {
+        "cpu": 31.236492,
+        "wall": 31.259399
+      }
+    }
+  },
+  {
+    "id": "electronic",
+    "index": 1,
+    "source": "576aa0268ab27ce486f9238df3845ce104c3e05bad015ea08048ba79e88ac79a",
+    "bytes": 1922353,
+    "stage": "paired",
+    "affinity": [
+      7
+    ],
+    "order": [
+      "V34",
+      "V2"
+    ],
+    "V34": {
+      "bytes": 843220,
+      "archive": "7b7b22079d065f7ab02d3a2ba28629ffe8062481c99da90a0315e83e56c0b893",
+      "restored": "576aa0268ab27ce486f9238df3845ce104c3e05bad015ea08048ba79e88ac79a",
+      "length": 1922353,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 21.84521,
+        "wall": 21.861017
+      },
+      "decode": {
+        "cpu": 21.941499,
+        "wall": 21.984552
+      }
+    },
+    "V2": {
+      "bytes": 850438,
+      "archive": "faea5596e16f8032ef486463e048a1c2f0c434d1ec36c8318b2fd9ce50590602",
+      "restored": "576aa0268ab27ce486f9238df3845ce104c3e05bad015ea08048ba79e88ac79a",
+      "length": 1922353,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 9.368964,
+        "wall": 9.407724
+      },
+      "decode": {
+        "cpu": 12.12715,
+        "wall": 12.241919
+      }
+    }
+  },
+  {
+    "id": "epic",
+    "index": 2,
+    "source": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+    "bytes": 1556365,
+    "stage": "paired",
+    "affinity": [
+      7
+    ],
+    "order": [
+      "V2",
+      "V34"
+    ],
+    "V2": {
+      "bytes": 1278570,
+      "archive": "c992af1f5dd94d29c706eaee52fce780ad82835f888d276371fe7123c6e6ca2d",
+      "restored": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+      "length": 1556365,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 15.754653,
+        "wall": 15.761453
+      },
+      "decode": {
+        "cpu": 12.798217,
+        "wall": 12.831668
+      }
+    },
+    "V34": {
+      "bytes": 1260554,
+      "archive": "f1466ce4898ee77cc822385dbd5d2d9d30df9cac07be7d5c3d7d0605c5da449c",
+      "restored": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+      "length": 1556365,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 29.847891,
+        "wall": 29.921129
+      },
+      "decode": {
+        "cpu": 25.948334,
+        "wall": 25.97488
+      }
+    }
+  },
+  {
+    "id": "horror",
+    "index": 3,
+    "source": "f400e7ad6e0e310ab170c0090a9323809189e3a6023a928c78bb85f4c350fce2",
+    "bytes": 1741902,
+    "stage": "paired",
+    "affinity": [
+      7
+    ],
+    "order": [
+      "V34",
+      "V2"
+    ],
+    "V34": {
+      "bytes": 1523435,
+      "archive": "163234fdfcd578638e269e761594747a8e0f185293e7523dcf876d3e57f527ed",
+      "restored": "f400e7ad6e0e310ab170c0090a9323809189e3a6023a928c78bb85f4c350fce2",
+      "length": 1741902,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 38.251287,
+        "wall": 38.358527
+      },
+      "decode": {
+        "cpu": 41.399978,
+        "wall": 41.532591
+      }
+    },
+    "V2": {
+      "bytes": 1541837,
+      "archive": "df3b886cf7a9d4c47031d31e90a4e3ee373f245612896c9d97b07f84a86d6643",
+      "restored": "f400e7ad6e0e310ab170c0090a9323809189e3a6023a928c78bb85f4c350fce2",
+      "length": 1741902,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 15.316262,
+        "wall": 15.31888
+      },
+      "decode": {
+        "cpu": 15.249561,
+        "wall": 15.257768
+      }
+    }
+  },
+  {
+    "id": "miscellaneous",
+    "index": 4,
+    "source": "d9a3286a4a8d1fef02d9d1a400a88f8f321d28e01e6ab7dfe07afbd4578c0c60",
+    "bytes": 1951631,
+    "stage": "paired",
+    "affinity": [
+      8
+    ],
+    "order": [
+      "V2",
+      "V34"
+    ],
+    "V2": {
+      "bytes": 1443225,
+      "archive": "ab91ee73dee9d6cd9ab7c5e591fa97522b7ef99d8adc0d0d1f9c5508a61b7d65",
+      "restored": "d9a3286a4a8d1fef02d9d1a400a88f8f321d28e01e6ab7dfe07afbd4578c0c60",
+      "length": 1951631,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 9.527155,
+        "wall": 9.527575
+      },
+      "decode": {
+        "cpu": 9.169494,
+        "wall": 9.169986
+      }
+    },
+    "V34": {
+      "bytes": 1425769,
+      "archive": "2d498f08abaaf43b78e1c138687d85c676243df70a0fab83643709b2de142528",
+      "restored": "d9a3286a4a8d1fef02d9d1a400a88f8f321d28e01e6ab7dfe07afbd4578c0c60",
+      "length": 1951631,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 22.031038,
+        "wall": 22.032789
+      },
+      "decode": {
+        "cpu": 22.841347,
+        "wall": 22.851292
+      }
+    }
+  },
+  {
+    "id": "romance",
+    "index": 5,
+    "source": "5e480f8a825f9edd49637ca492ce833f72c20ca787bf3fb74b53b5bf116b1fcf",
+    "bytes": 1833601,
+    "stage": "paired",
+    "affinity": [
+      8
+    ],
+    "order": [
+      "V34",
+      "V2"
+    ],
+    "V34": {
+      "bytes": 1225140,
+      "archive": "b2ee502c33f7cdfd8747b6e78f0e7f28e44e8b5756d3338f810294b453cad88d",
+      "restored": "5e480f8a825f9edd49637ca492ce833f72c20ca787bf3fb74b53b5bf116b1fcf",
+      "length": 1833601,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 34.59049,
+        "wall": 34.598086
+      },
+      "decode": {
+        "cpu": 45.363594,
+        "wall": 45.366938
+      }
+    },
+    "V2": {
+      "bytes": 1306165,
+      "archive": "f3c7d7cbf2debbbde80861225ab0aad1add6885a3e3c6684d6ac3df0494bf983",
+      "restored": "5e480f8a825f9edd49637ca492ce833f72c20ca787bf3fb74b53b5bf116b1fcf",
+      "length": 1833601,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 15.193424,
+        "wall": 15.276632
+      },
+      "decode": {
+        "cpu": 15.212293,
+        "wall": 15.313729
+      }
+    }
+  },
+  {
+    "id": "scoring",
+    "index": 6,
+    "source": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+    "bytes": 1484800,
+    "stage": "paired",
+    "affinity": [
+      8
+    ],
+    "order": [
+      "V2",
+      "V34"
+    ],
+    "V2": {
+      "bytes": 1224173,
+      "archive": "594f2012cda0cfd8b6bf2b47a721c002ebee47b56924ebab829e6472d7488ad1",
+      "restored": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+      "length": 1484800,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 10.146828,
+        "wall": 10.179849
+      },
+      "decode": {
+        "cpu": 10.352339,
+        "wall": 10.375622
+      }
+    },
+    "V34": {
+      "bytes": 1221317,
+      "archive": "aac6d561f8a6049b5ec31175e2f2c846b82fecbb8727f4cac5fafb7fb6bddf29",
+      "restored": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+      "length": 1484800,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 25.601394,
+        "wall": 25.645043
+      },
+      "decode": {
+        "cpu": 21.616331,
+        "wall": 21.655776
+      }
+    }
+  },
+  {
+    "id": "upbeat",
+    "index": 7,
+    "source": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+    "bytes": 2287556,
+    "stage": "paired",
+    "affinity": [
+      7
+    ],
+    "order": [
+      "V34",
+      "V2"
+    ],
+    "V34": {
+      "bytes": 1767228,
+      "archive": "2a378b123ffd6d533f4aa11b57102172c707de6c35e969b34a5f55ef7e8b6fa6",
+      "restored": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+      "length": 2287556,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 34.17023,
+        "wall": 34.248972
+      },
+      "decode": {
+        "cpu": 35.834687,
+        "wall": 35.883215
+      }
+    },
+    "V2": {
+      "bytes": 1803085,
+      "archive": "acd64344e119fbee062c47428b4e64a8cbd648c5e13ef1e89123127f2f90442c",
+      "restored": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+      "length": 2287556,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 13.905403,
+        "wall": 13.950158
+      },
+      "decode": {
+        "cpu": 14.011491,
+        "wall": 14.042329
+      }
+    }
+  },
+  {
+    "id": "world",
+    "index": 8,
+    "source": "35962cd9dc3aaae76581f689b2fee70f52800d5919e34ce2d9a25c3bdbc02f73",
+    "bytes": 1931390,
+    "stage": "paired",
+    "affinity": [
+      8
+    ],
+    "order": [
+      "V2",
+      "V34"
+    ],
+    "V2": {
+      "bytes": 1568097,
+      "archive": "d0ba1b4b6618c7f06ce7329349e31f78277a812a9e573df8e41262da7e528578",
+      "restored": "35962cd9dc3aaae76581f689b2fee70f52800d5919e34ce2d9a25c3bdbc02f73",
+      "length": 1931390,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 12.049357,
+        "wall": 12.052185
+      },
+      "decode": {
+        "cpu": 11.462169,
+        "wall": 11.462232
+      }
+    },
+    "V34": {
+      "bytes": 1524053,
+      "archive": "ee83c632d5f193042178c54d72f722b9f69338675c1e584c345da3a876f23d3f",
+      "restored": "35962cd9dc3aaae76581f689b2fee70f52800d5919e34ce2d9a25c3bdbc02f73",
+      "length": 1931390,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 28.806968,
+        "wall": 28.809958
+      },
+      "decode": {
+        "cpu": 29.272085,
+        "wall": 29.280269
+      }
+    }
+  },
+  {
+    "id": "zoned",
+    "index": 9,
+    "source": "8887babdb8277fe66cb95029a01b8eef8fa632846607b6cc93e61a2e32399b64",
+    "bytes": 1419014,
+    "stage": "paired",
+    "affinity": [
+      7
+    ],
+    "order": [
+      "V34",
+      "V2"
+    ],
+    "V34": {
+      "bytes": 730858,
+      "archive": "f5c4a7514419392c0bd56a1658fcc93d3f0de76e01501399562c0ab3bb6c86ff",
+      "restored": "8887babdb8277fe66cb95029a01b8eef8fa632846607b6cc93e61a2e32399b64",
+      "length": 1419014,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 20.435792,
+        "wall": 20.440356
+      },
+      "decode": {
+        "cpu": 21.692681,
+        "wall": 21.709312
+      }
+    },
+    "V2": {
+      "bytes": 746309,
+      "archive": "b85fa554b9c3f7c3a3ec5758c774a014aa5233f76dd4fa51abdb36ce2b2f6cb2",
+      "restored": "8887babdb8277fe66cb95029a01b8eef8fa632846607b6cc93e61a2e32399b64",
+      "length": 1419014,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 9.400522,
+        "wall": 9.406769
+      },
+      "decode": {
+        "cpu": 8.662188,
+        "wall": 8.681148
+      }
+    }
+  }
+]
