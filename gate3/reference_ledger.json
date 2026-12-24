@@ -1,0 +1,222 @@
+[
+  {
+    "id": "alone",
+    "title": "Alone",
+    "orig": 1185958,
+    "size": 993414,
+    "header": 696,
+    "bits": {
+      "tags": 0,
+      "side": 72757,
+      "scalefactors": 83712,
+      "bounds": 3746,
+      "magnitudes": 5299048,
+      "small_values": 18304,
+      "signs": 1881115,
+      "extensions": 585657,
+      "reservoir_aux": 2265,
+      "termination": 12
+    },
+    "corr": 0.75866182,
+    "side_mid": 0.13812947,
+    "probe_gain_bits": 1712.2638
+  },
+  {
+    "id": "battle-theme-a",
+    "title": "Battle Theme A",
+    "orig": 3289143,
+    "size": 2762312,
+    "header": 696,
+    "bits": {
+      "tags": 3031,
+      "side": 355511,
+      "scalefactors": 267185,
+      "bounds": 34741,
+      "magnitudes": 14022553,
+      "small_values": 538648,
+      "signs": 5170630,
+      "extensions": 1683056,
+      "reservoir_aux": 22440,
+      "termination": 5
+    },
+    "corr": 0.39450129,
+    "side_mid": 0.43429732,
+    "probe_gain_bits": 3845.5316
+  },
+  {
+    "id": "bossa-nova",
+    "title": "Bossa Nova",
+    "orig": 1196325,
+    "size": 912763,
+    "header": 696,
+    "bits": {
+      "tags": 2062,
+      "side": 189913,
+      "scalefactors": 46059,
+      "bounds": 40257,
+      "magnitudes": 4025639,
+      "small_values": 411471,
+      "signs": 1430110,
+      "extensions": 1155583,
+      "reservoir_aux": 310,
+      "termination": 4
+    },
+    "corr": 0.8967428,
+    "side_mid": 0.07235,
+    "probe_gain_bits": 3831.499
+  },
+  {
+    "id": "cave-explorer",
+    "title": "Cave explorer",
+    "orig": 1177289,
+    "size": 769717,
+    "header": 696,
+    "bits": {
+      "tags": 1472,
+      "side": 259440,
+      "scalefactors": 555567,
+      "bounds": 36482,
+      "magnitudes": 2925984,
+      "small_values": 1140851,
+      "signs": 1184662,
+      "extensions": 47631,
+      "reservoir_aux": 4942,
+      "termination": 9
+    },
+    "corr": 0.85356866,
+    "side_mid": 0.08717124,
+    "probe_gain_bits": 4211.9257
+  },
+  {
+    "id": "chippey",
+    "title": "Chippey",
+    "orig": 1504843,
+    "size": 1048149,
+    "header": 696,
+    "bits": {
+      "tags": 1763,
+      "side": 209666,
+      "scalefactors": 238094,
+      "bounds": 21017,
+      "magnitudes": 5141767,
+      "small_values": 271172,
+      "signs": 1840349,
+      "extensions": 610518,
+      "reservoir_aux": 50147,
+      "termination": 3
+    },
+    "corr": 1.0,
+    "side_mid": 0.0,
+    "probe_gain_bits": 3965.7317
+  },
+  {
+    "id": "cyberpunk-moonlight-sonata",
+    "title": "Cyberpunk Moonlight Sonata",
+    "orig": 2338920,
+    "size": 1962150,
+    "header": 696,
+    "bits": {
+      "tags": 2081,
+      "side": 394580,
+      "scalefactors": 171002,
+      "bounds": 71803,
+      "magnitudes": 9266928,
+      "small_values": 1519405,
+      "signs": 3837200,
+      "extensions": 433322,
+      "reservoir_aux": 179,
+      "termination": 4
+    },
+    "corr": 0.5111386,
+    "side_mid": 0.32417467,
+    "probe_gain_bits": 8149.3643
+  },
+  {
+    "id": "eye-of-the-storm",
+    "title": "Eye of the Storm",
+    "orig": 926741,
+    "size": 672810,
+    "header": 696,
+    "bits": {
+      "tags": 2053,
+      "side": 126752,
+      "scalefactors": 19040,
+      "bounds": 25540,
+      "magnitudes": 2525799,
+      "small_values": 125171,
+      "signs": 987673,
+      "extensions": 1569672,
+      "reservoir_aux": 79,
+      "termination": 5
+    },
+    "corr": 0.61002467,
+    "side_mid": 0.28463125,
+    "probe_gain_bits": 3072.9547
+  },
+  {
+    "id": "funked-up",
+    "title": "Funked Up",
+    "orig": 1329549,
+    "size": 1086021,
+    "header": 696,
+    "bits": {
+      "tags": 2089,
+      "side": 218675,
+      "scalefactors": 134052,
+      "bounds": 41101,
+      "magnitudes": 4587921,
+      "small_values": 1127421,
+      "signs": 2015348,
+      "extensions": 560655,
+      "reservoir_aux": 203,
+      "termination": 7
+    },
+    "corr": 0.9072833,
+    "side_mid": 0.04883705,
+    "probe_gain_bits": 3122.2509
+  },
+  {
+    "id": "glowsphere",
+    "title": "Glowsphere",
+    "orig": 10995408,
+    "size": 7459861,
+    "header": 696,
+    "bits": {
+      "tags": 0,
+      "side": 667110,
+      "scalefactors": 1370954,
+      "bounds": 120410,
+      "magnitudes": 41867807,
+      "small_values": 748945,
+      "signs": 13384908,
+      "extensions": 1289242,
+      "reservoir_aux": 228814,
+      "termination": 2
+    },
+    "corr": 0.47776544,
+    "side_mid": 0.34947509,
+    "probe_gain_bits": 11980.1183
+  },
+  {
+    "id": "go-lucky",
+    "title": "Go Lucky",
+    "orig": 1393247,
+    "size": 885366,
+    "header": 696,
+    "bits": {
+      "tags": 1796,
+      "side": 188176,
+      "scalefactors": 216466,
+      "bounds": 22380,
+      "magnitudes": 4143685,
+      "small_values": 350689,
+      "signs": 1567657,
+      "extensions": 555731,
+      "reservoir_aux": 35643,
+      "termination": 9
+    },
+    "corr": 1.0,
+    "side_mid": 0.0,
+    "probe_gain_bits": 3095.3572
+  }
+]

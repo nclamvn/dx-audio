@@ -1,0 +1,63 @@
+{
+  "files": 11,
+  "input_bytes": 24296302,
+  "archive_bytes": 18436069,
+  "saved_pct": 24.119855770643618,
+  "mean_pct": 25.58375240586509,
+  "baseline_mae": 10.875637143219247,
+  "covered": 11,
+  "integrity_pass": 11,
+  "ceiling_failures": 0,
+  "min_ceiling_slack": 76,
+  "max_ceiling_slack": 526,
+  "emitted_bits": {
+    "tags": 936036,
+    "side": 4150965,
+    "scalefactors": 5131174,
+    "bounds": 617651,
+    "magnitudes": 82898099,
+    "small_values": 12537580,
+    "signs": 29934888,
+    "extensions": 11049974,
+    "reservoir_aux": 224462,
+    "termination": 67,
+    "dx_header": 6688,
+    "inner_header": 968,
+    "startup": 0
+  },
+  "shadow_gain_bits": {
+    "magnitudes": 26716.452403943505,
+    "small_values": 2734.2041149628003,
+    "signs": 14953.761933462301,
+    "extensions": 328.1206832546
+  },
+  "fast": {
+    "mae_pp": 0.5410402992659643,
+    "max_pp": 1.6160199501855583,
+    "rmse_pp": 0.7144545798405392,
+    "median_speedup": 7.415794841426504,
+    "mae_bytes": 9688.09090909091,
+    "max_bytes": 31779
+  },
+  "score": {
+    "mae_pp": 0.0008548179338060274,
+    "max_pp": 0.0009507931278574305,
+    "rmse_pp": 0.0008598232637750294,
+    "median_speedup": 0.9959140995462764,
+    "mae_bytes": 18.818181818181817,
+    "max_bytes": 36
+  },
+  "target_35": {
+    "hits": 2,
+    "abstentions": 1,
+    "correct": 10
+  },
+  "target_40": {
+    "hits": 2,
+    "abstentions": 0,
+    "correct": 11
+  },
+  "fast_pass": true,
+  "score_pass": true,
+  "gate_pass": true
+}

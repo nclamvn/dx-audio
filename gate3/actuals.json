@@ -1,0 +1,343 @@
+[
+  {
+    "id": "kuesopop-takeover-electronic-music",
+    "input_bytes": 4205262,
+    "archive_bytes": 3591116,
+    "encoded_sha256": "bec86c2b27ecd7ba9e44e43fe272f88bbeaadf8bfb1ccbb4885eef1b1f757813",
+    "recovered_sha256": "b158ac2c543c34729293caa1d4deae07492f820f8e60f276bf385b64e1296e3a",
+    "different_bytes": 0,
+    "encoder_s": 34.5533,
+    "match_v2": true,
+    "bit_ledger": {
+      "tags": 511,
+      "side": 994386,
+      "scalefactors": 1290855,
+      "bounds": 137232,
+      "magnitudes": 17154794,
+      "small_values": 1493677,
+      "signs": 6300558,
+      "extensions": 1299096,
+      "reservoir_aux": 57114,
+      "termination": 9,
+      "dx_header": 608,
+      "inner_header": 88,
+      "startup": 0
+    },
+    "shadow_gain_bits": {
+      "magnitudes": 6696.0145981284,
+      "small_values": 305.9819374405,
+      "signs": 3075.4121281677,
+      "extensions": 3.6307875054
+    }
+  },
+  {
+    "id": "andys-report-8bit-and-piano-ver",
+    "input_bytes": 3493037,
+    "archive_bytes": 3029895,
+    "encoded_sha256": "ad6330c2f1b95f610bd740c90486ff6684431f3214336d9707459faa3b62dc9a",
+    "recovered_sha256": "d38382d79563628c7187690399ebba64e9de1df04db47096b0b0079574e0560e",
+    "different_bytes": 0,
+    "encoder_s": 29.19323,
+    "match_v2": true,
+    "bit_ledger": {
+      "tags": 929192,
+      "side": 359542,
+      "scalefactors": 492701,
+      "bounds": 51033,
+      "magnitudes": 14046728,
+      "small_values": 526057,
+      "signs": 4318539,
+      "extensions": 3486442,
+      "reservoir_aux": 28222,
+      "termination": 8,
+      "dx_header": 608,
+      "inner_header": 88,
+      "startup": 0
+    },
+    "shadow_gain_bits": {
+      "magnitudes": 2844.9463248347,
+      "small_values": 113.8624704104,
+      "signs": 2894.4322432598,
+      "extensions": 9.2251716005
+    }
+  },
+  {
+    "id": "this-is-the-funny-song-c64-chiptune",
+    "input_bytes": 3366785,
+    "archive_bytes": 2757815,
+    "encoded_sha256": "4415090618424af9bdd7fad74f04c1ea2ff91421a24cf71fb9dc7708294a0a21",
+    "recovered_sha256": "a414a2989043193c9ba795f27742b4bd53b676363563363ebc5b25f2e97d9630",
+    "different_bytes": 0,
+    "encoder_s": 25.21967,
+    "match_v2": true,
+    "bit_ledger": {
+      "tags": 878,
+      "side": 380249,
+      "scalefactors": 374524,
+      "bounds": 27278,
+      "magnitudes": 14634485,
+      "small_values": 343903,
+      "signs": 5100946,
+      "extensions": 1196659,
+      "reservoir_aux": 2897,
+      "termination": 5,
+      "dx_header": 608,
+      "inner_header": 88,
+      "startup": 0
+    },
+    "shadow_gain_bits": {
+      "magnitudes": 4773.6145832373,
+      "small_values": 159.5034460027,
+      "signs": 2030.9743157635,
+      "extensions": 0.0
+    }
+  },
+  {
+    "id": "melody-vollen",
+    "input_bytes": 2489781,
+    "archive_bytes": 1891417,
+    "encoded_sha256": "0a3f586f46ca1bca0e4ad501659d1a7c4970fe2f8ec71417fc95bdf4848e8dac",
+    "recovered_sha256": "c19401d5830f90d7008608371035ba28023a5db3c57928b6995236bb589678b8",
+    "different_bytes": 0,
+    "encoder_s": 16.24845,
+    "match_v2": true,
+    "bit_ledger": {
+      "tags": 0,
+      "side": 622388,
+      "scalefactors": 1161422,
+      "bounds": 98766,
+      "magnitudes": 6530400,
+      "small_values": 3696840,
+      "signs": 2895406,
+      "extensions": 123765,
+      "reservoir_aux": 1647,
+      "termination": 6,
+      "dx_header": 608,
+      "inner_header": 88,
+      "startup": 0
+    },
+    "shadow_gain_bits": {
+      "magnitudes": 2787.4048176992,
+      "small_values": 536.6528475255,
+      "signs": 1952.9524553411,
+      "extensions": 41.4137972352
+    }
+  },
+  {
+    "id": "haunting-piano",
+    "input_bytes": 2336600,
+    "archive_bytes": 993894,
+    "encoded_sha256": "278b4d7823388e5886a781d3d60585d4103e4c1c60510980cdfe80fba8a489b6",
+    "recovered_sha256": "54721bfb4515ac0d50eb6f29e9176aff58e19f900b52b7cdd52dd422177e7685",
+    "different_bytes": 0,
+    "encoder_s": 9.88351,
+    "match_v2": true,
+    "bit_ledger": {
+      "tags": 537,
+      "side": 147733,
+      "scalefactors": 241141,
+      "bounds": 28652,
+      "magnitudes": 4226732,
+      "small_values": 929199,
+      "signs": 1566177,
+      "extensions": 709818,
+      "reservoir_aux": 100459,
+      "termination": 8,
+      "dx_header": 608,
+      "inner_header": 88,
+      "startup": 0
+    },
+    "shadow_gain_bits": {
+      "magnitudes": 1134.2167085096,
+      "small_values": 147.1088174604,
+      "signs": 851.3429503271,
+      "extensions": 118.4669794329
+    }
+  },
+  {
+    "id": "jazzy-blues",
+    "input_bytes": 2103507,
+    "archive_bytes": 1658475,
+    "encoded_sha256": "d8fd238b58e9d8f3d5354c0affc5db2b5a26b4cfac9a3f8704bc19fdbfc59e9f",
+    "recovered_sha256": "9e410244ba3bf767b57a97564a3886fada87661ec51346329f0c2b3435fe9858",
+    "different_bytes": 0,
+    "encoder_s": 19.06053,
+    "match_v2": true,
+    "bit_ledger": {
+      "tags": 87,
+      "side": 191044,
+      "scalefactors": 48734,
+      "bounds": 25406,
+      "magnitudes": 7623448,
+      "small_values": 467240,
+      "signs": 2524538,
+      "extensions": 2357363,
+      "reservoir_aux": 29236,
+      "termination": 8,
+      "dx_header": 608,
+      "inner_header": 88,
+      "startup": 0
+    },
+    "shadow_gain_bits": {
+      "magnitudes": 369.8576761087,
+      "small_values": 66.0094837848,
+      "signs": 995.6104108655,
+      "extensions": -14.0133362168
+    }
+  },
+  {
+    "id": "skulls-adventure-music",
+    "input_bytes": 1966498,
+    "archive_bytes": 1061522,
+    "encoded_sha256": "38865de110bf72f2300e63f7acffdac2860cf5d54510f9318aa359e2bc355215",
+    "recovered_sha256": "545cf4e323cb66199ef7bb42d68ece122517877b129836a513e7ae6d72748f61",
+    "different_bytes": 0,
+    "encoder_s": 18.88844,
+    "match_v2": true,
+    "bit_ledger": {
+      "tags": 0,
+      "side": 465174,
+      "scalefactors": 256630,
+      "bounds": 73540,
+      "magnitudes": 4890868,
+      "small_values": 553821,
+      "signs": 1359266,
+      "extensions": 891905,
+      "reservoir_aux": 273,
+      "termination": 3,
+      "dx_header": 608,
+      "inner_header": 88,
+      "startup": 0
+    },
+    "shadow_gain_bits": {
+      "magnitudes": 3996.6173797972,
+      "small_values": 322.6509472201,
+      "signs": 652.7070646893,
+      "extensions": 174.3917647808
+    }
+  },
+  {
+    "id": "metal-song-energetic",
+    "input_bytes": 1578937,
+    "archive_bytes": 1355100,
+    "encoded_sha256": "fcad069cfc7d0cad8579dc49f6ac33ebc644c722c3790fc514a7191cf3bc412e",
+    "recovered_sha256": "453c7647306b035ef0580c691ca88b251679a3708d9228d64324ebe505965d33",
+    "different_bytes": 0,
+    "encoder_s": 14.09803,
+    "match_v2": true,
+    "bit_ledger": {
+      "tags": 1054,
+      "side": 400537,
+      "scalefactors": 649015,
+      "bounds": 61178,
+      "magnitudes": 5183793,
+      "small_values": 1991709,
+      "signs": 2360081,
+      "extensions": 192080,
+      "reservoir_aux": 654,
+      "termination": 3,
+      "dx_header": 608,
+      "inner_header": 88,
+      "startup": 0
+    },
+    "shadow_gain_bits": {
+      "magnitudes": 778.7462118782,
+      "small_values": 229.2689704387,
+      "signs": 909.7928591457,
+      "extensions": 7.8139520661
+    }
+  },
+  {
+    "id": "adventure-time",
+    "input_bytes": 1381272,
+    "archive_bytes": 1080555,
+    "encoded_sha256": "73127f993c9a849328d4961ef57cadd507456907b735dc4ffcc3d9fa9b7484ef",
+    "recovered_sha256": "8dc0aa25c1d29713bdb416f64eb4c27b1af86fa807d3ca39f3fdb1850b716cea",
+    "different_bytes": 0,
+    "encoder_s": 13.52096,
+    "match_v2": true,
+    "bit_ledger": {
+      "tags": 3092,
+      "side": 278519,
+      "scalefactors": 170153,
+      "bounds": 57430,
+      "magnitudes": 4597947,
+      "small_values": 1315739,
+      "signs": 1960279,
+      "extensions": 260100,
+      "reservoir_aux": 480,
+      "termination": 5,
+      "dx_header": 608,
+      "inner_header": 88,
+      "startup": 0
+    },
+    "shadow_gain_bits": {
+      "magnitudes": 1251.7773666443,
+      "small_values": 190.8057845035,
+      "signs": 747.5069021476,
+      "extensions": -1.9348655873
+    }
+  },
+  {
+    "id": "gem-popper-piano-tune",
+    "input_bytes": 737698,
+    "archive_bytes": 485378,
+    "encoded_sha256": "9f55193c6c5c4732d59e9b64aa0b8222c7aee8a3181c9e5ca01d696573245270",
+    "recovered_sha256": "cf7121ffdd510db2664ec595583540917e8e28e24260db2643f0027d7ca43edf",
+    "different_bytes": 0,
+    "encoder_s": 7.12573,
+    "match_v2": true,
+    "bit_ledger": {
+      "tags": 0,
+      "side": 148376,
+      "scalefactors": 70912,
+      "bounds": 24996,
+      "magnitudes": 2467706,
+      "small_values": 191889,
+      "signs": 667410,
+      "extensions": 310853,
+      "reservoir_aux": 177,
+      "termination": 9,
+      "dx_header": 608,
+      "inner_header": 88,
+      "startup": 0
+    },
+    "shadow_gain_bits": {
+      "magnitudes": 1453.3318902138,
+      "small_values": 128.2289975329,
+      "signs": 418.5145588757,
+      "extensions": -11.0317892071
+    }
+  },
+  {
+    "id": "happy-adventure-loop",
+    "input_bytes": 636925,
+    "archive_bytes": 530902,
+    "encoded_sha256": "00760094bb5c78e72216be558b1510e77557940be693fc4d00f13b42027b4c28",
+    "recovered_sha256": "50aa6a32625fe8565403a0c8ceb772d7fb500b9267d0019eacfe0fc742b6c73d",
+    "different_bytes": 0,
+    "encoder_s": 4.50821,
+    "match_v2": true,
+    "bit_ledger": {
+      "tags": 685,
+      "side": 163017,
+      "scalefactors": 375087,
+      "bounds": 32140,
+      "magnitudes": 1541198,
+      "small_values": 1027506,
+      "signs": 881688,
+      "extensions": 221893,
+      "reservoir_aux": 3303,
+      "termination": 3,
+      "dx_header": 608,
+      "inner_header": 88,
+      "startup": 0
+    },
+    "shadow_gain_bits": {
+      "magnitudes": 629.9248468921,
+      "small_values": 534.1304126433,
+      "signs": 424.5160448793,
+      "extensions": 0.1582216449
+    }
+  }
+]
