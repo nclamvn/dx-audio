@@ -86,13 +86,15 @@ def execute(task):
     with dest.open('x') as f:json.dump(r,f,separators=(',',':'));f.write('\n')
 if __name__=='__main__':
     cli=argparse.ArgumentParser()
-    cli.add_argument('stage',choices=['ledger','mask','check','new'])
+    cli.add_argument('stage',choices=['ledger','mask','check','remainder','new'])
     cli.add_argument('src',type=Path);cli.add_argument('out',type=Path)
     cli.add_argument('--jobs',type=int,default=6)
+    cli.add_argument('--panel',choices=['A','B'],default='A')
     args=cli.parse_args();args.out.mkdir(exist_ok=True,parents=True)
-    tracks={r['id']:r for r in read(HERE/'fresh.json')} if args.stage=='new' else OLD
-    fam=FAM[read(args.out/'choice.json')['choice']] if args.stage in ('check','new') else 0
-    methods={'ledger':['CTD','V2'],'mask':['cut'],'check':['candidate'],'new':['CTD','control','candidate']}[args.stage]
+    tracks={r['id']:r for r in read(HERE/('panel'+args.panel+'.json'))} if args.stage=='new' else OLD
+    fam=FAM[read(args.out/'choice.json')['choice']] if args.stage in ('check','new','remainder') else 0
+    methods={'ledger':['CTD','V2'],'mask':['cut'],'check':['candidate'],'remainder':['candidate'],'new':['CTD','control','candidate']}[args.stage]
     keys=FOCUS if args.stage in ('mask','check') else list(tracks)
+    if args.stage=='remainder':keys=[k for k in keys if k not in FOCUS]
     tasks=[(k,m) for m in methods for k in sorted(keys,key=lambda k:-tracks[k]['bytes'])]
     with ThreadPoolExecutor(args.jobs) as pool:list(pool.map(execute,tasks))
