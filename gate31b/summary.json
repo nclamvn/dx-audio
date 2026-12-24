@@ -1,0 +1,85 @@
+{
+ "files": 14,
+ "windows": 904,
+ "CTD": 14163958,
+ "V2": 14591314,
+ "mp3": 18420006,
+ "rho": {
+  "sign_hit_pct": 0.9208791208791208,
+  "relative_error": -0.9648351648351648,
+  "kbps": -0.20547805368482455,
+  "short_pct": -0.5428571428571428,
+  "ms_pct": 0.10535256696666896,
+  "coverage_pct": 0.13406593406593406,
+  "saved_mp3_pct": 0.6307692307692307
+ },
+ "median_within": 0.8806138094366671,
+ "median_shift": -0.05297409775157595,
+ "positive": 14,
+ "within_over_shift": 14,
+ "edge_saved": 3407,
+ "edge_wins": 14,
+ "edge_total": 14160551,
+ "edge_gap": 6977,
+ "pct_edge_vs_v2": 2.9521878564192416,
+ "source": {
+  "magnitudes": 80498743,
+  "small": 10751686,
+  "signs": 28388518,
+  "extensions": 7994502,
+  "pairs": 122331,
+  "last_zero": 3180,
+  "prev_zero": 61856,
+  "last_ones": 185361,
+  "prev_ones": 98654,
+  "last_success": 4602,
+  "prev_success": 8721,
+  "last_trials": 7782,
+  "prev_trials": 70577,
+  "other": 19726599
+ },
+ "costs": {
+  "mag_pp": 182388.625,
+  "sign_pp": 245014.0,
+  "extensions_pp": 84.375,
+  "rest_pp": -130.99999999998346
+ },
+ "loo_sign_range": [
+  0.9010989010989011,
+  0.945054945054945
+ ],
+ "rho_sign_no_focus": 0.8303030303030303,
+ "between_128": 1.0,
+ "panels": {
+  "A": {
+   "mp3": 3289686,
+   "CTD": 2573302,
+   "plain": 2573307,
+   "E": 2572713,
+   "vs_CTD": 589,
+   "vs_plain": 594,
+   "n": 3,
+   "wins": 3,
+   "plain_wins": 3,
+   "saving_pct": 0.022888879735064132,
+   "result": "INCOMPLETE"
+  },
+  "B": {
+   "mp3": 7417495,
+   "CTD": 6012334,
+   "plain": 6012335,
+   "E": 6011312,
+   "vs_CTD": 1022,
+   "vs_plain": 1023,
+   "n": 6,
+   "wins": 6,
+   "plain_wins": 6,
+   "saving_pct": 0.016998390308988157,
+   "result": "PASS"
+  }
+ },
+ "verified_replays": 28,
+ "verified_decodes": 45,
+ "primary_status": "INCOMPLETE",
+ "supplement_status": "PASS"
+}

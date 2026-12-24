@@ -1,0 +1,1726 @@
+{
+ "original": {
+  "small-things": {
+   "magnitudes": 7092989,
+   "small": 457837,
+   "signs": 2478618,
+   "extensions": 586583,
+   "pairs": 6565,
+   "last_zero": 0,
+   "prev_zero": 2220,
+   "last_ones": 11930,
+   "prev_ones": 8150,
+   "last_success": 260,
+   "prev_success": 516,
+   "last_trials": 260,
+   "prev_trials": 2736,
+   "other": 1577637
+  },
+  "magic-town": {
+   "magnitudes": 5734960,
+   "small": 820925,
+   "signs": 1999362,
+   "extensions": 439307,
+   "pairs": 8378,
+   "last_zero": 1867,
+   "prev_zero": 5578,
+   "last_ones": 9140,
+   "prev_ones": 3758,
+   "last_success": 0,
+   "prev_success": 556,
+   "last_trials": 1867,
+   "prev_trials": 6134,
+   "other": 1715918
+  },
+  "insurgent": {
+   "magnitudes": 6923236,
+   "small": 905769,
+   "signs": 2659245,
+   "extensions": 817409,
+   "pairs": 13063,
+   "last_zero": 0,
+   "prev_zero": 4738,
+   "last_ones": 21871,
+   "prev_ones": 14661,
+   "last_success": 509,
+   "prev_success": 1093,
+   "last_trials": 509,
+   "prev_trials": 5831,
+   "other": 1670853
+  },
+  "item-shop": {
+   "magnitudes": 7198215,
+   "small": 550559,
+   "signs": 2558469,
+   "extensions": 220702,
+   "pairs": 8113,
+   "last_zero": 1117,
+   "prev_zero": 3930,
+   "last_ones": 12711,
+   "prev_ones": 7321,
+   "last_success": 0,
+   "prev_success": 423,
+   "last_trials": 1117,
+   "prev_trials": 4353,
+   "other": 1672135
+  },
+  "dungeon-theme-0": {
+   "magnitudes": 8369101,
+   "small": 155557,
+   "signs": 2399074,
+   "extensions": 2787926,
+   "pairs": 4905,
+   "last_zero": 0,
+   "prev_zero": 1878,
+   "last_ones": 8348,
+   "prev_ones": 5467,
+   "last_success": 354,
+   "prev_success": 350,
+   "last_trials": 354,
+   "prev_trials": 2228,
+   "other": 702638
+  },
+  "sad-scene-music-what-is-left": {
+   "magnitudes": 8502563,
+   "small": 2292662,
+   "signs": 3357274,
+   "extensions": 87479,
+   "pairs": 20192,
+   "last_zero": 0,
+   "prev_zero": 11153,
+   "last_ones": 28153,
+   "prev_ones": 12884,
+   "last_success": 1079,
+   "prev_success": 1493,
+   "last_trials": 1079,
+   "prev_trials": 12646,
+   "other": 2693526
+  },
+  "instrumental-music3": {
+   "magnitudes": 3714681,
+   "small": 616882,
+   "signs": 1528406,
+   "extensions": 63415,
+   "pairs": 7948,
+   "last_zero": 0,
+   "prev_zero": 2837,
+   "last_ones": 14128,
+   "prev_ones": 8659,
+   "last_success": 234,
+   "prev_success": 655,
+   "last_trials": 234,
+   "prev_trials": 3492,
+   "other": 1008928
+  },
+  "creepyhorror-bg-music": {
+   "magnitudes": 1487307,
+   "small": 582425,
+   "signs": 612503,
+   "extensions": 18534,
+   "pairs": 3816,
+   "last_zero": 0,
+   "prev_zero": 2711,
+   "last_ones": 4521,
+   "prev_ones": 1287,
+   "last_success": 328,
+   "prev_success": 238,
+   "last_trials": 328,
+   "prev_trials": 2949,
+   "other": 831007
+  },
+  "1-minute": {
+   "magnitudes": 4040820,
+   "small": 648076,
+   "signs": 1772736,
+   "extensions": 5107,
+   "pairs": 8780,
+   "last_zero": 0,
+   "prev_zero": 3709,
+   "last_ones": 15706,
+   "prev_ones": 8910,
+   "last_success": 270,
+   "prev_success": 679,
+   "last_trials": 270,
+   "prev_trials": 4388,
+   "other": 1220357
+  },
+  "techno-geek": {
+   "magnitudes": 5347162,
+   "small": 1600967,
+   "signs": 2086959,
+   "extensions": 151382,
+   "pairs": 10243,
+   "last_zero": 196,
+   "prev_zero": 5731,
+   "last_ones": 15118,
+   "prev_ones": 7325,
+   "last_success": 0,
+   "prev_success": 668,
+   "last_trials": 196,
+   "prev_trials": 6399,
+   "other": 1606242
+  },
+  "magic-space": {
+   "magnitudes": 11069602,
+   "small": 326392,
+   "signs": 3189752,
+   "extensions": 1673948,
+   "pairs": 6179,
+   "last_zero": 0,
+   "prev_zero": 2623,
+   "last_ones": 9783,
+   "prev_ones": 6179,
+   "last_success": 408,
+   "prev_success": 437,
+   "last_trials": 408,
+   "prev_trials": 3060,
+   "other": 1311866
+  },
+  "dark-shrine-loop": {
+   "magnitudes": 3546672,
+   "small": 720071,
+   "signs": 1324591,
+   "extensions": 520364,
+   "pairs": 8444,
+   "last_zero": 0,
+   "prev_zero": 4978,
+   "last_ones": 12114,
+   "prev_ones": 4981,
+   "last_success": 475,
+   "prev_success": 535,
+   "last_trials": 475,
+   "prev_trials": 5513,
+   "other": 1134038
+  },
+  "prepare-your-swords": {
+   "magnitudes": 6236930,
+   "small": 878496,
+   "signs": 1950383,
+   "extensions": 319588,
+   "pairs": 12242,
+   "last_zero": 0,
+   "prev_zero": 8216,
+   "last_ones": 16138,
+   "prev_ones": 5691,
+   "last_success": 685,
+   "prev_success": 817,
+   "last_trials": 685,
+   "prev_trials": 9033,
+   "other": 1922899
+  },
+  "retro-space-bgm": {
+   "magnitudes": 1234505,
+   "small": 195068,
+   "signs": 471146,
+   "extensions": 302758,
+   "pairs": 3463,
+   "last_zero": 0,
+   "prev_zero": 1554,
+   "last_ones": 5700,
+   "prev_ones": 3381,
+   "last_success": 0,
+   "prev_success": 261,
+   "last_trials": 0,
+   "prev_trials": 1815,
+   "other": 658555
+  }
+ },
+ "old": {
+  "small-things": {
+   "V2": {
+    "id": "small-things",
+    "method": "V2",
+    "source": "b191c24867524125abee10ffbb6de3854dd6912232c3e5266483e6f141a198cc",
+    "profile": 0,
+    "size": 1279421,
+    "archive": "efe3e5b6a11515bd24f7e873fdeb687da85fb9d33fbe9aaa8e59cfef034189a3",
+    "bits": {
+     "tags": 860,
+     "side": 271483,
+     "scales": 326613,
+     "bounds": 25717,
+     "magnitudes": 6270153,
+     "small": 429083,
+     "signs": 2410858,
+     "extensions": 482815,
+     "aux": 17083,
+     "end": 7,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 456380,
+     "small": 5248,
+     "signs": 132072,
+     "extensions": 75870
+    }
+   },
+   "CTD": {
+    "id": "small-things",
+    "method": "CTD",
+    "source": "b191c24867524125abee10ffbb6de3854dd6912232c3e5266483e6f141a198cc",
+    "profile": 0,
+    "size": 1245498,
+    "archive": "07601820c6c2f65314f231bda2662f652bc8dd225c8c87ba8776f8d1d9dd7d64",
+    "bits": {
+     "tags": 860,
+     "side": 271483,
+     "scales": 326431,
+     "bounds": 25825,
+     "magnitudes": 6151371,
+     "small": 426320,
+     "signs": 2260863,
+     "extensions": 482915,
+     "aux": 17202,
+     "end": 10,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 452875,
+     "small": 5187,
+     "signs": 131883,
+     "extensions": 75940
+    },
+    "probes": {
+     "P": {
+      "events": 2478618,
+      "plain_bits": 423.590250196,
+      "feature_bits": 1294.891827531
+     },
+     "R": {
+      "events": 8506085,
+      "plain_bits": 595.984438077,
+      "feature_bits": 850.310971209
+     },
+     "E": {
+      "events": 565912,
+      "plain_bits": -19.068560251,
+      "feature_bits": 1219.142061697
+     }
+    }
+   },
+   "candidate": {
+    "id": "small-things",
+    "method": "candidate",
+    "source": "b191c24867524125abee10ffbb6de3854dd6912232c3e5266483e6f141a198cc",
+    "profile": 3,
+    "size": 1245346,
+    "archive": "7d549829c7ba217f2b9a5f507052e9d97eb91a17bd9be2c92211acc8bba230aa",
+    "restored": "b191c24867524125abee10ffbb6de3854dd6912232c3e5266483e6f141a198cc",
+    "diff": 0
+   }
+  },
+  "magic-town": {
+   "V2": {
+    "id": "magic-town",
+    "method": "V2",
+    "source": "91587673ca1c8df6d82fc197c43daf541ae2c0bc7e31c6adf6ec26f851404dd3",
+    "profile": 0,
+    "size": 935220,
+    "archive": "5d5010b41d5296db011bbfaff012a404e2cb75dd3b37f8e88afc805d108c6b05",
+    "bits": {
+     "tags": 2330,
+     "side": 189611,
+     "scales": 345383,
+     "bounds": 24319,
+     "magnitudes": 4535691,
+     "small": 601348,
+     "signs": 1375086,
+     "extensions": 376013,
+     "aux": 31273,
+     "end": 10,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 68357,
+     "small": 1651,
+     "signs": 20913,
+     "extensions": 23424
+    }
+   },
+   "CTD": {
+    "id": "magic-town",
+    "method": "CTD",
+    "source": "91587673ca1c8df6d82fc197c43daf541ae2c0bc7e31c6adf6ec26f851404dd3",
+    "profile": 0,
+    "size": 901022,
+    "archive": "149ce4442966fb032d830cb6653318eb5ca27e3cba2211e243499e5f3689bf61",
+    "bits": {
+     "tags": 2330,
+     "side": 189611,
+     "scales": 345361,
+     "bounds": 24389,
+     "magnitudes": 4400806,
+     "small": 581892,
+     "signs": 1256734,
+     "extensions": 375300,
+     "aux": 31042,
+     "end": 7,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 67149,
+     "small": 1719,
+     "signs": 20989,
+     "extensions": 23307
+    },
+    "probes": {
+     "P": {
+      "events": 1999362,
+      "plain_bits": 203.650594415,
+      "feature_bits": 310.029992803
+     },
+     "R": {
+      "events": 6962720,
+      "plain_bits": -110.032615463,
+      "feature_bits": -461.703131988
+     },
+     "E": {
+      "events": 1265348,
+      "plain_bits": -26.699051744,
+      "feature_bits": 1135.885295179
+     }
+    }
+   },
+   "candidate": {
+    "id": "magic-town",
+    "method": "candidate",
+    "source": "91587673ca1c8df6d82fc197c43daf541ae2c0bc7e31c6adf6ec26f851404dd3",
+    "profile": 3,
+    "size": 900881,
+    "archive": "15cef068ee0eec14b50a8d6255ea03063a7816ff4bcc9af0f8eb0f4301e5cdb1",
+    "restored": "91587673ca1c8df6d82fc197c43daf541ae2c0bc7e31c6adf6ec26f851404dd3",
+    "diff": 0
+   }
+  },
+  "insurgent": {
+   "V2": {
+    "id": "insurgent",
+    "method": "V2",
+    "source": "ed08279179ab5a3d92720b5f088f75fdda208783a85d6280932c7b9bcbc6f858",
+    "profile": 0,
+    "size": 1325561,
+    "archive": "c6cb7927b96eeab202c8a8ec8a427fdabf54d821c306db7fdff31905921c1967",
+    "bits": {
+     "tags": 2113,
+     "side": 440434,
+     "scales": 201215,
+     "bounds": 53169,
+     "magnitudes": 5790882,
+     "small": 861451,
+     "signs": 2508723,
+     "extensions": 742697,
+     "aux": 3099,
+     "end": 9,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 49798,
+     "small": 6166,
+     "signs": 17265,
+     "extensions": 14387
+    }
+   },
+   "CTD": {
+    "id": "insurgent",
+    "method": "CTD",
+    "source": "ed08279179ab5a3d92720b5f088f75fdda208783a85d6280932c7b9bcbc6f858",
+    "profile": 0,
+    "size": 1317956,
+    "archive": "8683cb11d550957fbb4b375d68a8c0aac27d57c14597a393d387891347eead34",
+    "bits": {
+     "tags": 2113,
+     "side": 440434,
+     "scales": 201778,
+     "bounds": 53120,
+     "magnitudes": 5758256,
+     "small": 856757,
+     "signs": 2485028,
+     "extensions": 742386,
+     "aux": 3063,
+     "end": 9,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 50078,
+     "small": 6137,
+     "signs": 16908,
+     "extensions": 14402
+    },
+    "probes": {
+     "P": {
+      "events": 2659245,
+      "plain_bits": 814.884560659,
+      "feature_bits": 696.186591707
+     },
+     "R": {
+      "events": 8772640,
+      "plain_bits": 289.326201098,
+      "feature_bits": -298.7288598
+     },
+     "E": {
+      "events": 1000624,
+      "plain_bits": 85.234117523,
+      "feature_bits": 2805.290733007
+     }
+    }
+   },
+   "candidate": {
+    "id": "insurgent",
+    "method": "candidate",
+    "source": "ed08279179ab5a3d92720b5f088f75fdda208783a85d6280932c7b9bcbc6f858",
+    "profile": 3,
+    "size": 1317606,
+    "archive": "40a1d66858d25ab6d97ab8a71625d66ac9b4df6659bc5eb2fc5df519ca3d78c5",
+    "restored": "ed08279179ab5a3d92720b5f088f75fdda208783a85d6280932c7b9bcbc6f858",
+    "diff": 0
+   },
+   "cut": {
+    "id": "insurgent",
+    "method": "cut",
+    "source": "ed08279179ab5a3d92720b5f088f75fdda208783a85d6280932c7b9bcbc6f858",
+    "profile": 9,
+    "size": 1321726,
+    "archive": "18ca17f22ef154aea68ee9c0ccdc7cb2e3347105dfb442fad93624d9133adb84",
+    "restored": "ed08279179ab5a3d92720b5f088f75fdda208783a85d6280932c7b9bcbc6f858",
+    "diff": 0
+   }
+  },
+  "item-shop": {
+   "V2": {
+    "id": "item-shop",
+    "method": "V2",
+    "source": "0e750594361e14183683d335f86046eb81b50963894c0db68fd097cd2b8b9774",
+    "profile": 0,
+    "size": 1119224,
+    "archive": "d8205568de8b84b7d75d8fea85371bbb057a2f79f5adc2fd81a6f38f285bcc1c",
+    "bits": {
+     "tags": 2266,
+     "side": 238853,
+     "scales": 436971,
+     "bounds": 26301,
+     "magnitudes": 5712945,
+     "small": 402381,
+     "signs": 1914928,
+     "extensions": 195180,
+     "aux": 23262,
+     "end": 9,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 440948,
+     "small": 9275,
+     "signs": 130488,
+     "extensions": 68020
+    }
+   },
+   "CTD": {
+    "id": "item-shop",
+    "method": "CTD",
+    "source": "0e750594361e14183683d335f86046eb81b50963894c0db68fd097cd2b8b9774",
+    "profile": 0,
+    "size": 1090456,
+    "archive": "976679b3f29ba71d361d45031e117b43bde3fc1c7f50a6076e19954df3aac861",
+    "bits": {
+     "tags": 2266,
+     "side": 238853,
+     "scales": 437008,
+     "bounds": 26290,
+     "magnitudes": 5606050,
+     "small": 395552,
+     "signs": 1798412,
+     "extensions": 195469,
+     "aux": 23038,
+     "end": 6,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 437490,
+     "small": 9178,
+     "signs": 129503,
+     "extensions": 68221
+    },
+    "probes": {
+     "P": {
+      "events": 2558469,
+      "plain_bits": 532.536242388,
+      "feature_bits": 1024.69595285
+     },
+     "R": {
+      "events": 8490595,
+      "plain_bits": 229.056477786,
+      "feature_bits": 421.75472592
+     },
+     "E": {
+      "events": 771956,
+      "plain_bits": -10.19219595,
+      "feature_bits": 1714.633249229
+     }
+    }
+   },
+   "candidate": {
+    "id": "item-shop",
+    "method": "candidate",
+    "source": "0e750594361e14183683d335f86046eb81b50963894c0db68fd097cd2b8b9774",
+    "profile": 3,
+    "size": 1090243,
+    "archive": "91e8fb79c8e4e7d8fbdeb71368a8ee9249c92db1794f818e51d53afb4a47d717",
+    "restored": "0e750594361e14183683d335f86046eb81b50963894c0db68fd097cd2b8b9774",
+    "diff": 0
+   }
+  },
+  "dungeon-theme-0": {
+   "V2": {
+    "id": "dungeon-theme-0",
+    "method": "V2",
+    "source": "4cb0277a7591a3994b35d2c9e3e9940293367cbfaeb6befb7924641d5cd0809c",
+    "profile": 0,
+    "size": 1314271,
+    "archive": "752ae2653d226b3e0e5579324a6b34783e5849d91fbfba056551d5e4713e744e",
+    "bits": {
+     "tags": 1420,
+     "side": 132717,
+     "scales": 59799,
+     "bounds": 18408,
+     "magnitudes": 6059510,
+     "small": 138590,
+     "signs": 1813902,
+     "extensions": 2276892,
+     "aux": 12230,
+     "end": 4,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 39867,
+     "small": 532,
+     "signs": 11618,
+     "extensions": 22343
+    }
+   },
+   "CTD": {
+    "id": "dungeon-theme-0",
+    "method": "CTD",
+    "source": "4cb0277a7591a3994b35d2c9e3e9940293367cbfaeb6befb7924641d5cd0809c",
+    "profile": 0,
+    "size": 1265356,
+    "archive": "6667bf2d3641dca42a5d025aaf5b0f93eb22260888ae6e97c8b1be891dc8daac",
+    "bits": {
+     "tags": 1420,
+     "side": 132717,
+     "scales": 59642,
+     "bounds": 18463,
+     "magnitudes": 5916722,
+     "small": 138308,
+     "signs": 1565280,
+     "extensions": 2277226,
+     "aux": 12364,
+     "end": 2,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 39968,
+     "small": 513,
+     "signs": 11483,
+     "extensions": 22221
+    },
+    "probes": {
+     "P": {
+      "events": 2399074,
+      "plain_bits": 371.253370871,
+      "feature_bits": 415.131801316
+     },
+     "R": {
+      "events": 11245298,
+      "plain_bits": -51.189787782,
+      "feature_bits": 1066.901523287
+     },
+     "E": {
+      "events": 209364,
+      "plain_bits": -4.321119087,
+      "feature_bits": 396.079742236
+     }
+    }
+   },
+   "candidate": {
+    "id": "dungeon-theme-0",
+    "method": "candidate",
+    "source": "4cb0277a7591a3994b35d2c9e3e9940293367cbfaeb6befb7924641d5cd0809c",
+    "profile": 3,
+    "size": 1265308,
+    "archive": "e965ac0143509832750284f9e8344d94f5bf9997708a3aa2afcf81c906085a92",
+    "restored": "4cb0277a7591a3994b35d2c9e3e9940293367cbfaeb6befb7924641d5cd0809c",
+    "diff": 0
+   },
+   "cut": {
+    "id": "dungeon-theme-0",
+    "method": "cut",
+    "source": "4cb0277a7591a3994b35d2c9e3e9940293367cbfaeb6befb7924641d5cd0809c",
+    "profile": 9,
+    "size": 1303137,
+    "archive": "dca9239b3f9c185c774c18d4db69bb6ea4ff89913415eab9ba1578edf0f61d9d",
+    "restored": "4cb0277a7591a3994b35d2c9e3e9940293367cbfaeb6befb7924641d5cd0809c",
+    "diff": 0
+   }
+  },
+  "sad-scene-music-what-is-left": {
+   "V2": {
+    "id": "sad-scene-music-what-is-left",
+    "method": "V2",
+    "source": "9d6c50267d3bded1f0c8c713ba955b32350c60ba7cce589ee67423e52ef4d953",
+    "profile": 0,
+    "size": 1679414,
+    "archive": "07f98c5d0b49068ea37ee39cf62427a43ce4df44f81891e83243341e740d4641",
+    "bits": {
+     "tags": 969,
+     "side": 525991,
+     "scales": 692659,
+     "bounds": 87333,
+     "magnitudes": 7300217,
+     "small": 1764427,
+     "signs": 2985767,
+     "extensions": 75714,
+     "aux": 1533,
+     "end": 6,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 0,
+     "small": 0,
+     "signs": 0,
+     "extensions": 0
+    }
+   },
+   "CTD": {
+    "id": "sad-scene-music-what-is-left",
+    "method": "CTD",
+    "source": "9d6c50267d3bded1f0c8c713ba955b32350c60ba7cce589ee67423e52ef4d953",
+    "profile": 0,
+    "size": 1600483,
+    "archive": "12e74198d81f4793b11353095656e96385ca141f6facefe7d9c5f597086e74b4",
+    "bits": {
+     "tags": 969,
+     "side": 525991,
+     "scales": 693516,
+     "bounds": 86727,
+     "magnitudes": 7050740,
+     "small": 1743088,
+     "signs": 2624582,
+     "extensions": 76013,
+     "aux": 1528,
+     "end": 6,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 0,
+     "small": 0,
+     "signs": 0,
+     "extensions": 0
+    },
+    "probes": {
+     "P": {
+      "events": 3357274,
+      "plain_bits": 499.487327657,
+      "feature_bits": 1567.583525117
+     },
+     "R": {
+      "events": 9866340,
+      "plain_bits": 788.070989492,
+      "feature_bits": 2729.884913753
+     },
+     "E": {
+      "events": 2562388,
+      "plain_bits": 303.165726229,
+      "feature_bits": 4597.722418579
+     }
+    }
+   },
+   "candidate": {
+    "id": "sad-scene-music-what-is-left",
+    "method": "candidate",
+    "source": "9d6c50267d3bded1f0c8c713ba955b32350c60ba7cce589ee67423e52ef4d953",
+    "profile": 3,
+    "size": 1599909,
+    "archive": "3a084573df811dd82844963feeeee401c46e766cdd144ce891fcf36f47b218e0",
+    "restored": "9d6c50267d3bded1f0c8c713ba955b32350c60ba7cce589ee67423e52ef4d953",
+    "diff": 0
+   }
+  },
+  "instrumental-music3": {
+   "V2": {
+    "id": "instrumental-music3",
+    "method": "V2",
+    "source": "6e4e59bb7b3e308010b0fec0fe69c36485729bb7749f8580f82395e95aa7adf0",
+    "profile": 0,
+    "size": 752756,
+    "archive": "dbf4271835cb50dc658ef21c9892e7bfeb2e7cc65654b95b6181b1e228d26e80",
+    "bits": {
+     "tags": 753,
+     "side": 250780,
+     "scales": 211311,
+     "bounds": 24605,
+     "magnitudes": 3381080,
+     "small": 593384,
+     "signs": 1502275,
+     "extensions": 56892,
+     "aux": 266,
+     "end": 6,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 6946,
+     "small": 816,
+     "signs": 2386,
+     "extensions": 2518
+    }
+   },
+   "CTD": {
+    "id": "instrumental-music3",
+    "method": "CTD",
+    "source": "6e4e59bb7b3e308010b0fec0fe69c36485729bb7749f8580f82395e95aa7adf0",
+    "profile": 0,
+    "size": 733180,
+    "archive": "af8be2d06036d72484a1f623ab8b933cde6db7a50645977e574885cb7621d164",
+    "bits": {
+     "tags": 753,
+     "side": 250780,
+     "scales": 211302,
+     "bounds": 24588,
+     "magnitudes": 3322063,
+     "small": 591011,
+     "signs": 1407135,
+     "extensions": 56846,
+     "aux": 247,
+     "end": 11,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 6848,
+     "small": 822,
+     "signs": 2670,
+     "extensions": 2569
+    },
+    "probes": {
+     "P": {
+      "events": 1528406,
+      "plain_bits": 236.772983975,
+      "feature_bits": 309.013138459
+     },
+     "R": {
+      "events": 4355583,
+      "plain_bits": 537.650187429,
+      "feature_bits": 1249.64564871
+     },
+     "E": {
+      "events": 663572,
+      "plain_bits": 67.90558665,
+      "feature_bits": 1705.22400348
+     }
+    }
+   },
+   "candidate": {
+    "id": "instrumental-music3",
+    "method": "candidate",
+    "source": "6e4e59bb7b3e308010b0fec0fe69c36485729bb7749f8580f82395e95aa7adf0",
+    "profile": 3,
+    "size": 732967,
+    "archive": "52e37802486d5bcd9ab67fcf8d65401256da9ea51061110bdb942b322a2bc9df",
+    "restored": "6e4e59bb7b3e308010b0fec0fe69c36485729bb7749f8580f82395e95aa7adf0",
+    "diff": 0
+   }
+  },
+  "creepyhorror-bg-music": {
+   "V2": {
+    "id": "creepyhorror-bg-music",
+    "method": "V2",
+    "source": "d3f492f900bc9f8c8bd2e28bd74136fc2384608c137a5034170017d46677b025",
+    "profile": 0,
+    "size": 330580,
+    "archive": "48e12ac188c43c27d654a70cc9ca7dd7f278ad200df761f84675ddb224ad0b30",
+    "bits": {
+     "tags": 581,
+     "side": 107486,
+     "scales": 186719,
+     "bounds": 13297,
+     "magnitudes": 1268045,
+     "small": 480605,
+     "signs": 568653,
+     "extensions": 15079,
+     "aux": 3474,
+     "end": 5,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 6344,
+     "small": 160,
+     "signs": 2010,
+     "extensions": 1051
+    }
+   },
+   "CTD": {
+    "id": "creepyhorror-bg-music",
+    "method": "CTD",
+    "source": "d3f492f900bc9f8c8bd2e28bd74136fc2384608c137a5034170017d46677b025",
+    "profile": 0,
+    "size": 287219,
+    "archive": "b4b91e3f819271af3b86a5f6a9a36bc0deefe7444d424b5ae59a259db25d5e5a",
+    "bits": {
+     "tags": 581,
+     "side": 107486,
+     "scales": 186841,
+     "bounds": 13171,
+     "magnitudes": 1170481,
+     "small": 438516,
+     "signs": 361263,
+     "extensions": 15246,
+     "aux": 3459,
+     "end": 4,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 6191,
+     "small": 204,
+     "signs": 2275,
+     "extensions": 1128
+    },
+    "probes": {
+     "P": {
+      "events": 612503,
+      "plain_bits": 22.132791907,
+      "feature_bits": 293.931686294
+     },
+     "R": {
+      "events": 1750359,
+      "plain_bits": -49.816067124,
+      "feature_bits": 133.785344136
+     },
+     "E": {
+      "events": 762456,
+      "plain_bits": -10.463912467,
+      "feature_bits": 568.096220844
+     }
+    }
+   },
+   "candidate": {
+    "id": "creepyhorror-bg-music",
+    "method": "candidate",
+    "source": "d3f492f900bc9f8c8bd2e28bd74136fc2384608c137a5034170017d46677b025",
+    "profile": 3,
+    "size": 287149,
+    "archive": "467166d6c84ac6242f8049e3f3389ad2f884fa29970d327d22819bdc11fb0ab0",
+    "restored": "d3f492f900bc9f8c8bd2e28bd74136fc2384608c137a5034170017d46677b025",
+    "diff": 0
+   }
+  },
+  "1-minute": {
+   "V2": {
+    "id": "1-minute",
+    "method": "V2",
+    "source": "0ae9d1ef70270398250f91b064bb3f71101d3cb52306a555d72ac807f68b81db",
+    "profile": 0,
+    "size": 820779,
+    "archive": "bb524ba8f188aa979b44491a9e96e6e181480e4f6facb2efc10487e898189c79",
+    "bits": {
+     "tags": 0,
+     "side": 263674,
+     "scales": 332852,
+     "bounds": 28511,
+     "magnitudes": 3713252,
+     "small": 606972,
+     "signs": 1593954,
+     "extensions": 4864,
+     "aux": 21450,
+     "end": 7,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 67841,
+     "small": 7016,
+     "signs": 21368,
+     "extensions": 520
+    }
+   },
+   "CTD": {
+    "id": "1-minute",
+    "method": "CTD",
+    "source": "0ae9d1ef70270398250f91b064bb3f71101d3cb52306a555d72ac807f68b81db",
+    "profile": 0,
+    "size": 805094,
+    "archive": "108e330d77bd0e646505990fcb9c4306510acd8b0023ec81734af08cb8468ea5",
+    "bits": {
+     "tags": 0,
+     "side": 263674,
+     "scales": 332893,
+     "bounds": 28616,
+     "magnitudes": 3676712,
+     "small": 602142,
+     "signs": 1509672,
+     "extensions": 4942,
+     "aux": 21394,
+     "end": 3,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 67578,
+     "small": 6798,
+     "signs": 21246,
+     "extensions": 488
+    },
+    "probes": {
+     "P": {
+      "events": 1772736,
+      "plain_bits": 300.878949468,
+      "feature_bits": 1216.74954922
+     },
+     "R": {
+      "events": 4791167,
+      "plain_bits": 713.780417901,
+      "feature_bits": 1917.468118797
+     },
+     "E": {
+      "events": 704296,
+      "plain_bits": 154.492997196,
+      "feature_bits": 2424.680877539
+     }
+    }
+   },
+   "candidate": {
+    "id": "1-minute",
+    "method": "candidate",
+    "source": "0ae9d1ef70270398250f91b064bb3f71101d3cb52306a555d72ac807f68b81db",
+    "profile": 3,
+    "size": 804792,
+    "archive": "86f860315ed182e318fafad024884d5a03a6d21a78ba35ecf7e4dfd2168d6b0f",
+    "restored": "0ae9d1ef70270398250f91b064bb3f71101d3cb52306a555d72ac807f68b81db",
+    "diff": 0
+   }
+  },
+  "techno-geek": {
+   "V2": {
+    "id": "techno-geek",
+    "method": "V2",
+    "source": "10d47583208bfc569522a211eb53a40308915406347fc9bd39ecf8088c27e5db",
+    "profile": 0,
+    "size": 1060059,
+    "archive": "911d337dfa020c305c2d2286a6ab062ce340587b2d456803185fd2a12c6561dd",
+    "bits": {
+     "tags": 2899,
+     "side": 300775,
+     "scales": 229684,
+     "bounds": 52712,
+     "magnitudes": 4380344,
+     "small": 1357749,
+     "signs": 2020323,
+     "extensions": 133460,
+     "aux": 1827,
+     "end": 3,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 1019021,
+     "small": 0,
+     "signs": 340716,
+     "extensions": 24602
+    }
+   },
+   "CTD": {
+    "id": "techno-geek",
+    "method": "CTD",
+    "source": "10d47583208bfc569522a211eb53a40308915406347fc9bd39ecf8088c27e5db",
+    "profile": 0,
+    "size": 1043134,
+    "archive": "97f00b39ecfb34e12eea123b09543700539da5d0414e4cde0e610839eabd05dc",
+    "bits": {
+     "tags": 2899,
+     "side": 300775,
+     "scales": 230216,
+     "bounds": 52367,
+     "magnitudes": 4323686,
+     "small": 1349668,
+     "signs": 1949834,
+     "extensions": 133104,
+     "aux": 1813,
+     "end": 6,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 1008610,
+     "small": 0,
+     "signs": 336957,
+     "extensions": 24562
+    },
+    "probes": {
+     "P": {
+      "events": 2086959,
+      "plain_bits": 725.673134034,
+      "feature_bits": 2837.366949095
+     },
+     "R": {
+      "events": 6460416,
+      "plain_bits": 416.005879168,
+      "feature_bits": 1032.55594289
+     },
+     "E": {
+      "events": 2442172,
+      "plain_bits": 47.86892698,
+      "feature_bits": 3291.913945881
+     }
+    }
+   },
+   "candidate": {
+    "id": "techno-geek",
+    "method": "candidate",
+    "source": "10d47583208bfc569522a211eb53a40308915406347fc9bd39ecf8088c27e5db",
+    "profile": 3,
+    "size": 1042724,
+    "archive": "e10baa8190479a0229d9943f8614bb806e2d6b47f15c26cc25662049c9188c7d",
+    "restored": "10d47583208bfc569522a211eb53a40308915406347fc9bd39ecf8088c27e5db",
+    "diff": 0
+   }
+  },
+  "magic-space": {
+   "V2": {
+    "id": "magic-space",
+    "method": "V2",
+    "source": "4b64e483ed54fd2a35b90c47d79403ac72480116bb7c58c958a2a2e7a568da81",
+    "profile": 0,
+    "size": 1825974,
+    "archive": "23b9d2534072e97a4c523b8b38a01235293aa01df350723a2030f14cf8a2a688",
+    "bits": {
+     "tags": 513,
+     "side": 219997,
+     "scales": 247315,
+     "bounds": 35174,
+     "magnitudes": 9411768,
+     "small": 297641,
+     "signs": 2916582,
+     "extensions": 1447041,
+     "aux": 31056,
+     "end": 9,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 201023,
+     "small": 3546,
+     "signs": 59278,
+     "extensions": 54623
+    }
+   },
+   "CTD": {
+    "id": "magic-space",
+    "method": "CTD",
+    "source": "4b64e483ed54fd2a35b90c47d79403ac72480116bb7c58c958a2a2e7a568da81",
+    "profile": 0,
+    "size": 1818519,
+    "archive": "943fdc51902cd14ac22fb2a3cb2fca93b236a31a05b0f5074341d07063eff630",
+    "bits": {
+     "tags": 513,
+     "side": 219997,
+     "scales": 247065,
+     "bounds": 35436,
+     "magnitudes": 9390841,
+     "small": 295609,
+     "signs": 2880263,
+     "extensions": 1446675,
+     "aux": 31043,
+     "end": 6,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 200409,
+     "small": 3462,
+     "signs": 59310,
+     "extensions": 54793
+    },
+    "probes": {
+     "P": {
+      "events": 3189752,
+      "plain_bits": 768.135765852,
+      "feature_bits": 846.968593138
+     },
+     "R": {
+      "events": 14500878,
+      "plain_bits": 105.560931363,
+      "feature_bits": -1218.870692466
+     },
+     "E": {
+      "events": 398212,
+      "plain_bits": -36.63276474,
+      "feature_bits": 1271.893534533
+     }
+    }
+   },
+   "candidate": {
+    "id": "magic-space",
+    "method": "candidate",
+    "source": "4b64e483ed54fd2a35b90c47d79403ac72480116bb7c58c958a2a2e7a568da81",
+    "profile": 3,
+    "size": 1818361,
+    "archive": "f7d2ca6d7a18ecddef8e2aaec18f6ede3b062c3b903bfe4b28b617f3cc2cee18",
+    "restored": "4b64e483ed54fd2a35b90c47d79403ac72480116bb7c58c958a2a2e7a568da81",
+    "diff": 0
+   },
+   "cut": {
+    "id": "magic-space",
+    "method": "cut",
+    "source": "4b64e483ed54fd2a35b90c47d79403ac72480116bb7c58c958a2a2e7a568da81",
+    "profile": 9,
+    "size": 1822319,
+    "archive": "251062e8a491254cbdb2fae5a99844032da06dbdf30cfc87cd8db0efe8607535",
+    "restored": "4b64e483ed54fd2a35b90c47d79403ac72480116bb7c58c958a2a2e7a568da81",
+    "diff": 0
+   }
+  },
+  "dark-shrine-loop": {
+   "V2": {
+    "id": "dark-shrine-loop",
+    "method": "V2",
+    "source": "2c4279f16ac57f3ca80592944af4e93aa2a35ad68f5e2dbc98ddf331d74b23ce",
+    "profile": 0,
+    "size": 750356,
+    "archive": "9c20d24c058c9326721e34f9cd47f24bf8a230a166f53e2f9a43084eefe0fba5",
+    "bits": {
+     "tags": 0,
+     "side": 254516,
+     "scales": 248470,
+     "bounds": 34765,
+     "magnitudes": 3041619,
+     "small": 657622,
+     "signs": 1298457,
+     "extensions": 466220,
+     "aux": 479,
+     "end": 4,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 5587,
+     "small": 552,
+     "signs": 1823,
+     "extensions": 2281
+    }
+   },
+   "CTD": {
+    "id": "dark-shrine-loop",
+    "method": "CTD",
+    "source": "2c4279f16ac57f3ca80592944af4e93aa2a35ad68f5e2dbc98ddf331d74b23ce",
+    "profile": 0,
+    "size": 730211,
+    "archive": "da3d8f7dde3aa132846ace47fd62dd5faeafdfafaf81f16be4ee22f4a380e1ed",
+    "bits": {
+     "tags": 0,
+     "side": 254516,
+     "scales": 248386,
+     "bounds": 34757,
+     "magnitudes": 2980749,
+     "small": 649319,
+     "signs": 1206954,
+     "extensions": 465786,
+     "aux": 515,
+     "end": 2,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 5595,
+     "small": 517,
+     "signs": 1944,
+     "extensions": 2224
+    },
+    "probes": {
+     "P": {
+      "events": 1324591,
+      "plain_bits": 192.461178565,
+      "feature_bits": 318.668731706
+     },
+     "R": {
+      "events": 4511142,
+      "plain_bits": 324.853987969,
+      "feature_bits": 414.398342312
+     },
+     "E": {
+      "events": 871784,
+      "plain_bits": 30.210124617,
+      "feature_bits": 1498.755076519
+     }
+    }
+   },
+   "candidate": {
+    "id": "dark-shrine-loop",
+    "method": "candidate",
+    "source": "2c4279f16ac57f3ca80592944af4e93aa2a35ad68f5e2dbc98ddf331d74b23ce",
+    "profile": 3,
+    "size": 730025,
+    "archive": "3bff187e5a9e37333daa2501716ee37f0494b2a076d3695046322bd0bf0dda02",
+    "restored": "2c4279f16ac57f3ca80592944af4e93aa2a35ad68f5e2dbc98ddf331d74b23ce",
+    "diff": 0
+   }
+  },
+  "prepare-your-swords": {
+   "V2": {
+    "id": "prepare-your-swords",
+    "method": "V2",
+    "source": "c1adc2393d3d14dcbc6384f0e71af165480889d320377ff27843039f61ce2570",
+    "profile": 0,
+    "size": 1137914,
+    "archive": "640c97037bfa2f8f07acee0ce4c3066e2ba564a9748a70e6f9433830111effb9",
+    "bits": {
+     "tags": 0,
+     "side": 407402,
+     "scales": 460969,
+     "bounds": 59268,
+     "magnitudes": 5218023,
+     "small": 744926,
+     "signs": 1884349,
+     "extensions": 288619,
+     "aux": 39058,
+     "end": 2,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 13479,
+     "small": 1238,
+     "signs": 3809,
+     "extensions": 363
+    }
+   },
+   "CTD": {
+    "id": "prepare-your-swords",
+    "method": "CTD",
+    "source": "c1adc2393d3d14dcbc6384f0e71af165480889d320377ff27843039f61ce2570",
+    "profile": 0,
+    "size": 1072846,
+    "archive": "aa5f5a18e6d6bd883a1118a1adb5957960e327e8921f0a24e9fa59eeb75c616a",
+    "bits": {
+     "tags": 0,
+     "side": 407402,
+     "scales": 460474,
+     "bounds": 60196,
+     "magnitudes": 5028429,
+     "small": 733421,
+     "signs": 1564261,
+     "extensions": 288797,
+     "aux": 39080,
+     "end": 4,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 13657,
+     "small": 1261,
+     "signs": 4208,
+     "extensions": 392
+    },
+    "probes": {
+     "P": {
+      "events": 1950383,
+      "plain_bits": 238.74926666,
+      "feature_bits": 1037.953065583
+     },
+     "R": {
+      "events": 7539055,
+      "plain_bits": 492.012038893,
+      "feature_bits": 991.498722401
+     },
+     "E": {
+      "events": 1386240,
+      "plain_bits": 141.847089551,
+      "feature_bits": 3398.065581139
+     }
+    }
+   },
+   "candidate": {
+    "id": "prepare-your-swords",
+    "method": "candidate",
+    "source": "c1adc2393d3d14dcbc6384f0e71af165480889d320377ff27843039f61ce2570",
+    "profile": 3,
+    "size": 1072423,
+    "archive": "5e76056d5e0dc7e031ab171b07f18b5132c5353abd53c448497794337ff72d7a",
+    "restored": "c1adc2393d3d14dcbc6384f0e71af165480889d320377ff27843039f61ce2570",
+    "diff": 0
+   },
+   "cut": {
+    "id": "prepare-your-swords",
+    "method": "cut",
+    "source": "c1adc2393d3d14dcbc6384f0e71af165480889d320377ff27843039f61ce2570",
+    "profile": 9,
+    "size": 1115734,
+    "archive": "fce26ef2f5212c13a7c07d0a2fb1c7ebab716fe69ff1d868509e1d9fc74466f7",
+    "restored": "c1adc2393d3d14dcbc6384f0e71af165480889d320377ff27843039f61ce2570",
+    "diff": 0
+   }
+  },
+  "retro-space-bgm": {
+   "V2": {
+    "id": "retro-space-bgm",
+    "method": "V2",
+    "source": "aefe9571dae9dc39dc41825ebfab95fb511729e045aca3f2bf998fd8b9ea58fc",
+    "profile": 0,
+    "size": 259785,
+    "archive": "ef0311aa1371381129c26a09ae9f8593f7e638e666fc3290ac711fa7084cf93e",
+    "bits": {
+     "tags": 1760,
+     "side": 129258,
+     "scales": 71904,
+     "bounds": 18143,
+     "magnitudes": 1009440,
+     "small": 169518,
+     "signs": 423088,
+     "extensions": 250222,
+     "aux": 4243,
+     "end": 8,
+     "header": 696
+    },
+    "short": {
+     "magnitudes": 54306,
+     "small": 4292,
+     "signs": 14913,
+     "extensions": 5999
+    }
+   },
+   "CTD": {
+    "id": "retro-space-bgm",
+    "method": "CTD",
+    "source": "aefe9571dae9dc39dc41825ebfab95fb511729e045aca3f2bf998fd8b9ea58fc",
+    "profile": 0,
+    "size": 252984,
+    "archive": "2dd27bc3b8afaed10917a3d8f8d316dd4f0f269c5581ac9e93498496562de30d",
+    "bits": {
+     "tags": 1760,
+     "side": 129258,
+     "scales": 71830,
+     "bounds": 18131,
+     "magnitudes": 992991,
+     "small": 168057,
+     "signs": 386552,
+     "extensions": 250328,
+     "aux": 4259,
+     "end": 2,
+     "header": 704
+    },
+    "short": {
+     "magnitudes": 53074,
+     "small": 4193,
+     "signs": 14334,
+     "extensions": 6178
+    },
+    "probes": {
+     "P": {
+      "events": 471146,
+      "plain_bits": 252.069750923,
+      "feature_bits": 649.721431416
+     },
+     "R": {
+      "events": 1569085,
+      "plain_bits": 278.400525959,
+      "feature_bits": 278.301065446
+     },
+     "E": {
+      "events": 261252,
+      "plain_bits": 100.329363275,
+      "feature_bits": 1343.673033021
+     }
+    }
+   },
+   "candidate": {
+    "id": "retro-space-bgm",
+    "method": "candidate",
+    "source": "aefe9571dae9dc39dc41825ebfab95fb511729e045aca3f2bf998fd8b9ea58fc",
+    "profile": 3,
+    "size": 252817,
+    "archive": "4f2cc5f8d5945f146826aec88e80ddb88969e03c7c8d499a958697ce44defbc7",
+    "restored": "aefe9571dae9dc39dc41825ebfab95fb511729e045aca3f2bf998fd8b9ea58fc",
+    "diff": 0
+   }
+  }
+ },
+ "extra": {
+  "A": {
+   "ends-of-the-earth": {
+    "CTD": {
+     "id": "ends-of-the-earth",
+     "method": "CTD",
+     "source": "283a3f1dae583238b68a0f4a1ea8e8ad9a5fbee166dad228c4256f2bc74e989c",
+     "profile": 0,
+     "size": 1121969,
+     "archive": "7ad834a81655fe39d2b583eab5771e047d6a0e92aa856f95f21a0a80f33ae6a5",
+     "restored": "283a3f1dae583238b68a0f4a1ea8e8ad9a5fbee166dad228c4256f2bc74e989c",
+     "diff": 0
+    },
+    "control": {
+     "id": "ends-of-the-earth",
+     "method": "control",
+     "source": "283a3f1dae583238b68a0f4a1ea8e8ad9a5fbee166dad228c4256f2bc74e989c",
+     "profile": -3,
+     "size": 1121971,
+     "archive": "8c423f541f586f66c063632db35391919800aa032ac31ffa3a37ad16fc7aceec",
+     "restored": "283a3f1dae583238b68a0f4a1ea8e8ad9a5fbee166dad228c4256f2bc74e989c",
+     "diff": 0
+    },
+    "candidate": {
+     "id": "ends-of-the-earth",
+     "method": "candidate",
+     "source": "283a3f1dae583238b68a0f4a1ea8e8ad9a5fbee166dad228c4256f2bc74e989c",
+     "profile": 3,
+     "size": 1121642,
+     "archive": "9ed6a5a6658fafee3e6bedaf2d1687df5e3f210befc10d955d953fbb1b657b54",
+     "restored": "283a3f1dae583238b68a0f4a1ea8e8ad9a5fbee166dad228c4256f2bc74e989c",
+     "diff": 0
+    }
+   },
+   "main-menu-music": {
+    "CTD": {
+     "id": "main-menu-music",
+     "method": "CTD",
+     "source": "b6fa4f7447ef121975391f262862a4f3749c14af2065bd4ed53375b876973a45",
+     "profile": 0,
+     "size": 564345,
+     "archive": "680911be63b453b1ebb4427334698ed9344927fd9090c88c5c0c11947276a9b6",
+     "restored": "b6fa4f7447ef121975391f262862a4f3749c14af2065bd4ed53375b876973a45",
+     "diff": 0
+    },
+    "control": {
+     "id": "main-menu-music",
+     "method": "control",
+     "source": "b6fa4f7447ef121975391f262862a4f3749c14af2065bd4ed53375b876973a45",
+     "profile": -3,
+     "size": 564347,
+     "archive": "f5fcd4001b77a24c93bd0af2172a2b1aa4a8591b559f019eebe9e587cf58ee36",
+     "restored": "b6fa4f7447ef121975391f262862a4f3749c14af2065bd4ed53375b876973a45",
+     "diff": 0
+    },
+    "candidate": {
+     "id": "main-menu-music",
+     "method": "candidate",
+     "source": "b6fa4f7447ef121975391f262862a4f3749c14af2065bd4ed53375b876973a45",
+     "profile": 3,
+     "size": 564107,
+     "archive": "2cc985cd4371a7dd934a08230e9a0f6644b292baa00fbc5971e3163b63c31cc8",
+     "restored": "b6fa4f7447ef121975391f262862a4f3749c14af2065bd4ed53375b876973a45",
+     "diff": 0
+    }
+   },
+   "catsong": {
+    "CTD": {
+     "id": "catsong",
+     "method": "CTD",
+     "source": "89df047d681b1bc1151807c3ffd8eb41ade79ad7d9a196191a53c7b3474c7d22",
+     "profile": 0,
+     "size": 886988,
+     "archive": "116385dd05e189f60131c0908102fa9b550985a507f6cdf0f0ad2970764c3383",
+     "restored": "89df047d681b1bc1151807c3ffd8eb41ade79ad7d9a196191a53c7b3474c7d22",
+     "diff": 0
+    },
+    "control": {
+     "id": "catsong",
+     "method": "control",
+     "source": "89df047d681b1bc1151807c3ffd8eb41ade79ad7d9a196191a53c7b3474c7d22",
+     "profile": -3,
+     "size": 886989,
+     "archive": "b2d4408da6c7fedf250f0bb8db02a7171800a0cfa0751ce3dde5abf1902bb6b4",
+     "restored": "89df047d681b1bc1151807c3ffd8eb41ade79ad7d9a196191a53c7b3474c7d22",
+     "diff": 0
+    },
+    "candidate": {
+     "id": "catsong",
+     "method": "candidate",
+     "source": "89df047d681b1bc1151807c3ffd8eb41ade79ad7d9a196191a53c7b3474c7d22",
+     "profile": 3,
+     "size": 886964,
+     "archive": "cccf1ef7dab7e79d22e755e7c5be13e75de28db87ccf5fae84fae7fc192c3c8d",
+     "restored": "89df047d681b1bc1151807c3ffd8eb41ade79ad7d9a196191a53c7b3474c7d22",
+     "diff": 0
+    }
+   }
+  },
+  "B": {
+   "pynchon": {
+    "CTD": {
+     "id": "pynchon",
+     "method": "CTD",
+     "source": "295bc30016587d909a8b1d494cc7fb13550f5c74807221e9eb0eb9f2769d4e3b",
+     "profile": 0,
+     "size": 1090297,
+     "archive": "20755c0d97d4e528e77abcaf5e0e32a3f2b79325983e55b56cc2e20f7f9f310e",
+     "restored": "295bc30016587d909a8b1d494cc7fb13550f5c74807221e9eb0eb9f2769d4e3b",
+     "diff": 0
+    },
+    "control": {
+     "id": "pynchon",
+     "method": "control",
+     "source": "295bc30016587d909a8b1d494cc7fb13550f5c74807221e9eb0eb9f2769d4e3b",
+     "profile": -3,
+     "size": 1090302,
+     "archive": "7ad23ce731585a1080dbb15b0ed70938c585be0278fd6b4594a112806fef6906",
+     "restored": "295bc30016587d909a8b1d494cc7fb13550f5c74807221e9eb0eb9f2769d4e3b",
+     "diff": 0
+    },
+    "candidate": {
+     "id": "pynchon",
+     "method": "candidate",
+     "source": "295bc30016587d909a8b1d494cc7fb13550f5c74807221e9eb0eb9f2769d4e3b",
+     "profile": 3,
+     "size": 1090232,
+     "archive": "1b1d84cb04378f47022f2b1a6dceb63aefee1f4d37f78783f4b844b18d514062",
+     "restored": "295bc30016587d909a8b1d494cc7fb13550f5c74807221e9eb0eb9f2769d4e3b",
+     "diff": 0
+    }
+   },
+   "jazz-flute": {
+    "CTD": {
+     "id": "jazz-flute",
+     "method": "CTD",
+     "source": "7376e95a83295f074fe3bca63e5b39863fc28e1ef10683c66493cc76a1ed32df",
+     "profile": 0,
+     "size": 930854,
+     "archive": "e1a253d7214cb9a99e28b748c2d72530931be724e97f35d0d90fd70e1a7837af",
+     "restored": "7376e95a83295f074fe3bca63e5b39863fc28e1ef10683c66493cc76a1ed32df",
+     "diff": 0
+    },
+    "control": {
+     "id": "jazz-flute",
+     "method": "control",
+     "source": "7376e95a83295f074fe3bca63e5b39863fc28e1ef10683c66493cc76a1ed32df",
+     "profile": -3,
+     "size": 930853,
+     "archive": "2a936587664bb724ee5666b4784679d3e7648eb11e0fe43d993f051326323a92",
+     "restored": "7376e95a83295f074fe3bca63e5b39863fc28e1ef10683c66493cc76a1ed32df",
+     "diff": 0
+    },
+    "candidate": {
+     "id": "jazz-flute",
+     "method": "candidate",
+     "source": "7376e95a83295f074fe3bca63e5b39863fc28e1ef10683c66493cc76a1ed32df",
+     "profile": 3,
+     "size": 930546,
+     "archive": "ef7224e46d52ff37a6fd1e9c32b0906be439abf628d50a98ab477314a3693b2b",
+     "restored": "7376e95a83295f074fe3bca63e5b39863fc28e1ef10683c66493cc76a1ed32df",
+     "diff": 0
+    }
+   },
+   "menu-doodle-2": {
+    "CTD": {
+     "id": "menu-doodle-2",
+     "method": "CTD",
+     "source": "8886daa9b146de27a699d6c660b5e36376a8e9b15b57be10346fb73e1ac59567",
+     "profile": 0,
+     "size": 850989,
+     "archive": "79ef5f29791a9e942d5b6bab72a5945a2bb7dda8a5c18bb453934299c49cf11b",
+     "restored": "8886daa9b146de27a699d6c660b5e36376a8e9b15b57be10346fb73e1ac59567",
+     "diff": 0
+    },
+    "control": {
+     "id": "menu-doodle-2",
+     "method": "control",
+     "source": "8886daa9b146de27a699d6c660b5e36376a8e9b15b57be10346fb73e1ac59567",
+     "profile": -3,
+     "size": 850989,
+     "archive": "5457ede1665976fe2f628e8944d0f9f2c1950cdd9d6e591ae22bd081f2b02144",
+     "restored": "8886daa9b146de27a699d6c660b5e36376a8e9b15b57be10346fb73e1ac59567",
+     "diff": 0
+    },
+    "candidate": {
+     "id": "menu-doodle-2",
+     "method": "candidate",
+     "source": "8886daa9b146de27a699d6c660b5e36376a8e9b15b57be10346fb73e1ac59567",
+     "profile": 3,
+     "size": 850868,
+     "archive": "1dd77992e14e8295409c305ceec25925202813706966a89f61af9b72bfcade3b",
+     "restored": "8886daa9b146de27a699d6c660b5e36376a8e9b15b57be10346fb73e1ac59567",
+     "diff": 0
+    }
+   },
+   "cttheme": {
+    "CTD": {
+     "id": "cttheme",
+     "method": "CTD",
+     "source": "5755ee9d29a902f42269ad04e70ebcc75311f5663e94b7700be8f30e9a2e40f8",
+     "profile": 0,
+     "size": 1262609,
+     "archive": "900903ee952cdd05751614addd5531a6b9a58c95cece032476205df6cfbee0df",
+     "restored": "5755ee9d29a902f42269ad04e70ebcc75311f5663e94b7700be8f30e9a2e40f8",
+     "diff": 0
+    },
+    "control": {
+     "id": "cttheme",
+     "method": "control",
+     "source": "5755ee9d29a902f42269ad04e70ebcc75311f5663e94b7700be8f30e9a2e40f8",
+     "profile": -3,
+     "size": 1262605,
+     "archive": "26b6dfc5831792ba28f1e0646970a35097c85b06ae3fbe1174d86d2caf4965a4",
+     "restored": "5755ee9d29a902f42269ad04e70ebcc75311f5663e94b7700be8f30e9a2e40f8",
+     "diff": 0
+    },
+    "candidate": {
+     "id": "cttheme",
+     "method": "candidate",
+     "source": "5755ee9d29a902f42269ad04e70ebcc75311f5663e94b7700be8f30e9a2e40f8",
+     "profile": 3,
+     "size": 1262397,
+     "archive": "5bb0056195d942fd6a52a0fbd0dcfe9aa3fcbbb2e2ecaafc27761ee4622173d1",
+     "restored": "5755ee9d29a902f42269ad04e70ebcc75311f5663e94b7700be8f30e9a2e40f8",
+     "diff": 0
+    }
+   },
+   "tense-future-loop": {
+    "CTD": {
+     "id": "tense-future-loop",
+     "method": "CTD",
+     "source": "3a4b0adff78cf620815f1c6d467151d1f8b58f69f15bcded386e27831e1535ab",
+     "profile": 0,
+     "size": 1245265,
+     "archive": "8833319b800d22c3ff4d2b4a1aab79bbdcd3439c214834bf125404a38d33d790",
+     "restored": "3a4b0adff78cf620815f1c6d467151d1f8b58f69f15bcded386e27831e1535ab",
+     "diff": 0
+    },
+    "control": {
+     "id": "tense-future-loop",
+     "method": "control",
+     "source": "3a4b0adff78cf620815f1c6d467151d1f8b58f69f15bcded386e27831e1535ab",
+     "profile": -3,
+     "size": 1245263,
+     "archive": "d41fdaa8e9318c338c7487d9ea58f15ea4a22267a6c7918170a50ae6c20b5860",
+     "restored": "3a4b0adff78cf620815f1c6d467151d1f8b58f69f15bcded386e27831e1535ab",
+     "diff": 0
+    },
+    "candidate": {
+     "id": "tense-future-loop",
+     "method": "candidate",
+     "source": "3a4b0adff78cf620815f1c6d467151d1f8b58f69f15bcded386e27831e1535ab",
+     "profile": 3,
+     "size": 1245085,
+     "archive": "259f497038f8c9467c79a05fea25ef7f040dbbcacd4cbe5720961fb5dc241f89",
+     "restored": "3a4b0adff78cf620815f1c6d467151d1f8b58f69f15bcded386e27831e1535ab",
+     "diff": 0
+    }
+   },
+   "spooky-loop": {
+    "CTD": {
+     "id": "spooky-loop",
+     "method": "CTD",
+     "source": "ba0c8e756edd3ec00330f301d722806ce2e253c2ca71896b985a305d3de35110",
+     "profile": 0,
+     "size": 632320,
+     "archive": "04a078164b9a97ce40f85fe547d7c7180204a51b71e15315b943158d1e58a052",
+     "restored": "ba0c8e756edd3ec00330f301d722806ce2e253c2ca71896b985a305d3de35110",
+     "diff": 0
+    },
+    "control": {
+     "id": "spooky-loop",
+     "method": "control",
+     "source": "ba0c8e756edd3ec00330f301d722806ce2e253c2ca71896b985a305d3de35110",
+     "profile": -3,
+     "size": 632323,
+     "archive": "b96b0ad66c9fe02e33719930864d616329a347aa1a07809380d012d0ecaa27c8",
+     "restored": "ba0c8e756edd3ec00330f301d722806ce2e253c2ca71896b985a305d3de35110",
+     "diff": 0
+    },
+    "candidate": {
+     "id": "spooky-loop",
+     "method": "candidate",
+     "source": "ba0c8e756edd3ec00330f301d722806ce2e253c2ca71896b985a305d3de35110",
+     "profile": 3,
+     "size": 632184,
+     "archive": "62cd01217c299942bfd75446513e1f1431bea1022211a0fa08f17417a7d0ef36",
+     "restored": "ba0c8e756edd3ec00330f301d722806ce2e253c2ca71896b985a305d3de35110",
+     "diff": 0
+    }
+   }
+  }
+ }
+}
