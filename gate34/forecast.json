@@ -1,0 +1,624 @@
+[
+  {
+    "id": "comedy",
+    "index": 0,
+    "source": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98",
+    "bytes": 1730266,
+    "stage": "forecast",
+    "affinity": [
+      7
+    ],
+    "budget": {
+      "sha256": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98",
+      "mask": 11,
+      "input_bytes": 1730266,
+      "model_bits": 11190442.81102368,
+      "ledger": {
+        "lr_0_nz": {
+          "events": 2802434,
+          "bits": 2191606.749103372
+        },
+        "lr_0_mag": {
+          "events": 3344017,
+          "bits": 2201716.910254811
+        },
+        "lr_0_sign": {
+          "events": 1648076,
+          "bits": 1559774.436970675
+        },
+        "lr_1_nz": {
+          "events": 108036,
+          "bits": 77150.286869771
+        },
+        "lr_1_mag": {
+          "events": 117638,
+          "bits": 76646.837317534
+        },
+        "lr_1_sign": {
+          "events": 58928,
+          "bits": 47401.749795392
+        },
+        "lr_1_escape": {
+          "events": 12251,
+          "bits": 11204.287592859
+        },
+        "ms_1_nz": {
+          "events": 2252508,
+          "bits": 1310397.464496054
+        },
+        "ms_1_mag": {
+          "events": 2342491,
+          "bits": 1611255.891199464
+        },
+        "ms_1_sign": {
+          "events": 995488,
+          "bits": 853412.035944663
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 2411.4962150239003,
+      "predicted_bytes": 1398955,
+      "ceiling_bytes": 1399198,
+      "elapsed_s": 26.49464
+    },
+    "cost": {
+      "cpu": 26.384429,
+      "wall": 26.494699
+    }
+  },
+  {
+    "id": "electronic",
+    "index": 1,
+    "source": "576aa0268ab27ce486f9238df3845ce104c3e05bad015ea08048ba79e88ac79a",
+    "bytes": 1922353,
+    "stage": "forecast",
+    "affinity": [
+      1
+    ],
+    "budget": {
+      "sha256": "576aa0268ab27ce486f9238df3845ce104c3e05bad015ea08048ba79e88ac79a",
+      "mask": 11,
+      "input_bytes": 1922353,
+      "model_bits": 6744567.966630567,
+      "ledger": {
+        "lr_0_nz": {
+          "events": 1621944,
+          "bits": 629173.362488605
+        },
+        "lr_0_mag": {
+          "events": 2988347,
+          "bits": 2246705.531143333
+        },
+        "lr_0_sign": {
+          "events": 928253,
+          "bits": 891414.43710628
+        },
+        "lr_1_nz": {
+          "events": 1412594,
+          "bits": 497918.989324357
+        },
+        "lr_1_mag": {
+          "events": 2718470,
+          "bits": 1109269.067628237
+        },
+        "lr_1_sign": {
+          "events": 893511,
+          "bits": 212131.215115389
+        },
+        "lr_1_escape": {
+          "events": 191729,
+          "bits": 90436.579377647
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 1901.340006430451,
+      "predicted_bytes": 843208,
+      "ceiling_bytes": 843399,
+      "elapsed_s": 101.12007
+    },
+    "cost": {
+      "cpu": 100.846503,
+      "wall": 101.120272
+    }
+  },
+  {
+    "id": "epic",
+    "index": 2,
+    "source": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+    "bytes": 1556365,
+    "stage": "forecast",
+    "affinity": [
+      8
+    ],
+    "budget": {
+      "sha256": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+      "mask": 11,
+      "input_bytes": 1556365,
+      "model_bits": 10083189.812238544,
+      "ledger": {
+        "lr_0_nz": {
+          "events": 2472962,
+          "bits": 1844252.661916462
+        },
+        "lr_0_mag": {
+          "events": 2886140,
+          "bits": 1744046.871827467
+        },
+        "lr_0_sign": {
+          "events": 1402143,
+          "bits": 1345782.964376139
+        },
+        "lr_1_nz": {
+          "events": 298028,
+          "bits": 184374.659524942
+        },
+        "lr_1_mag": {
+          "events": 296140,
+          "bits": 165207.014137641
+        },
+        "lr_1_sign": {
+          "events": 127129,
+          "bits": 122084.461554043
+        },
+        "lr_1_escape": {
+          "events": 100890,
+          "bits": 86046.071215555
+        },
+        "ms_1_nz": {
+          "events": 1961050,
+          "bits": 1438777.43602434
+        },
+        "ms_1_mag": {
+          "events": 1546889,
+          "bits": 997169.672730539
+        },
+        "ms_1_sign": {
+          "events": 917511,
+          "bits": 854497.371184948
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 2116.7650046848903,
+      "predicted_bytes": 1260541,
+      "ceiling_bytes": 1260754,
+      "elapsed_s": 23.30999
+    },
+    "cost": {
+      "cpu": 22.887431,
+      "wall": 23.310092
+    }
+  },
+  {
+    "id": "horror",
+    "index": 3,
+    "source": "f400e7ad6e0e310ab170c0090a9323809189e3a6023a928c78bb85f4c350fce2",
+    "bytes": 1741902,
+    "stage": "forecast",
+    "affinity": [
+      8
+    ],
+    "budget": {
+      "sha256": "f400e7ad6e0e310ab170c0090a9323809189e3a6023a928c78bb85f4c350fce2",
+      "mask": 11,
+      "input_bytes": 1741902,
+      "model_bits": 12186133.509450298,
+      "ledger": {
+        "lr_0_nz": {
+          "events": 1788898,
+          "bits": 1136160.643023957
+        },
+        "lr_0_mag": {
+          "events": 3705196,
+          "bits": 2743141.417215689
+        },
+        "lr_0_sign": {
+          "events": 1416619,
+          "bits": 1369264.23810862
+        },
+        "lr_1_nz": {
+          "events": 1918989,
+          "bits": 1239119.479433811
+        },
+        "lr_1_mag": {
+          "events": 3699912,
+          "bits": 2672184.947913693
+        },
+        "lr_1_sign": {
+          "events": 1433634,
+          "bits": 1385922.790734887
+        },
+        "lr_1_escape": {
+          "events": 289869,
+          "bits": 255955.884049799
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 2511.930046530058,
+      "predicted_bytes": 1523418,
+      "ceiling_bytes": 1523671,
+      "elapsed_s": 27.66056
+    },
+    "cost": {
+      "cpu": 25.545531,
+      "wall": 27.660601
+    }
+  },
+  {
+    "id": "miscellaneous",
+    "index": 4,
+    "source": "d9a3286a4a8d1fef02d9d1a400a88f8f321d28e01e6ab7dfe07afbd4578c0c60",
+    "bytes": 1951631,
+    "stage": "forecast",
+    "affinity": [
+      8
+    ],
+    "budget": {
+      "sha256": "d9a3286a4a8d1fef02d9d1a400a88f8f321d28e01e6ab7dfe07afbd4578c0c60",
+      "mask": 11,
+      "input_bytes": 1951631,
+      "model_bits": 11404880.645759841,
+      "ledger": {
+        "lr_0_nz": {
+          "events": 1991106,
+          "bits": 1460153.147010776
+        },
+        "lr_0_mag": {
+          "events": 2787169,
+          "bits": 1172967.519183963
+        },
+        "lr_0_sign": {
+          "events": 1143941,
+          "bits": 1076770.449966956
+        },
+        "lr_1_nz": {
+          "events": 711832,
+          "bits": 542912.756743827
+        },
+        "lr_1_mag": {
+          "events": 1022791,
+          "bits": 465309.592789533
+        },
+        "lr_1_sign": {
+          "events": 447715,
+          "bits": 441979.551191666
+        },
+        "lr_1_escape": {
+          "events": 537020,
+          "bits": 441238.229834883
+        },
+        "ms_1_nz": {
+          "events": 1309288,
+          "bits": 938269.668963154
+        },
+        "ms_1_mag": {
+          "events": 1879484,
+          "bits": 765911.630030108
+        },
+        "ms_1_sign": {
+          "events": 737339,
+          "bits": 690776.866683483
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 2219.6897240500084,
+      "predicted_bytes": 1425755,
+      "ceiling_bytes": 1425978,
+      "elapsed_s": 26.7511
+    },
+    "cost": {
+      "cpu": 26.735528,
+      "wall": 26.751254
+    }
+  },
+  {
+    "id": "romance",
+    "index": 5,
+    "source": "5e480f8a825f9edd49637ca492ce833f72c20ca787bf3fb74b53b5bf116b1fcf",
+    "bytes": 1833601,
+    "stage": "forecast",
+    "affinity": [
+      0
+    ],
+    "budget": {
+      "sha256": "5e480f8a825f9edd49637ca492ce833f72c20ca787bf3fb74b53b5bf116b1fcf",
+      "mask": 11,
+      "input_bytes": 1833601,
+      "model_bits": 9799776.873238502,
+      "ledger": {
+        "lr_0_nz": {
+          "events": 3029638,
+          "bits": 2019966.486413873
+        },
+        "lr_0_mag": {
+          "events": 3350523,
+          "bits": 1937611.509992799
+        },
+        "lr_0_sign": {
+          "events": 1472466,
+          "bits": 1164550.067833349
+        },
+        "lr_1_nz": {
+          "events": 1016380,
+          "bits": 425991.281540702
+        },
+        "lr_1_mag": {
+          "events": 1338454,
+          "bits": 661581.593677332
+        },
+        "lr_1_sign": {
+          "events": 497382,
+          "bits": 178640.234014992
+        },
+        "lr_1_escape": {
+          "events": 374091,
+          "bits": 296603.20607663
+        },
+        "ms_1_nz": {
+          "events": 1043972,
+          "bits": 436380.178358495
+        },
+        "ms_1_mag": {
+          "events": 1491484,
+          "bits": 865434.788468228
+        },
+        "ms_1_sign": {
+          "events": 516828,
+          "bits": 236900.174722907
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 2491.2273546802194,
+      "predicted_bytes": 1225123,
+      "ceiling_bytes": 1225374,
+      "elapsed_s": 114.88091
+    },
+    "cost": {
+      "cpu": 74.831796,
+      "wall": 114.881038
+    }
+  },
+  {
+    "id": "scoring",
+    "index": 6,
+    "source": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+    "bytes": 1484800,
+    "stage": "forecast",
+    "affinity": [
+      7
+    ],
+    "budget": {
+      "sha256": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+      "mask": 11,
+      "input_bytes": 1484800,
+      "model_bits": 9769271.982467549,
+      "ledger": {
+        "lr_0_nz": {
+          "events": 1464912,
+          "bits": 779396.091418229
+        },
+        "lr_0_mag": {
+          "events": 3498950,
+          "bits": 2508375.439479303
+        },
+        "lr_0_sign": {
+          "events": 1133757,
+          "bits": 1129914.605495345
+        },
+        "lr_1_nz": {
+          "events": 1446362,
+          "bits": 755972.659474056
+        },
+        "lr_1_mag": {
+          "events": 3498532,
+          "bits": 2470449.510209916
+        },
+        "lr_1_sign": {
+          "events": 1109106,
+          "bits": 1064241.284008774
+        },
+        "lr_1_escape": {
+          "events": 383875,
+          "bits": 308156.246496479
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 2208.909092814058,
+      "predicted_bytes": 1221303,
+      "ceiling_bytes": 1221526,
+      "elapsed_s": 22.59242
+    },
+    "cost": {
+      "cpu": 22.524466,
+      "wall": 22.592515
+    }
+  },
+  {
+    "id": "upbeat",
+    "index": 7,
+    "source": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+    "bytes": 2287556,
+    "stage": "forecast",
+    "affinity": [
+      7
+    ],
+    "budget": {
+      "sha256": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+      "mask": 11,
+      "input_bytes": 2287556,
+      "model_bits": 14136350.12637051,
+      "ledger": {
+        "lr_0_nz": {
+          "events": 4331160,
+          "bits": 3468787.444861026
+        },
+        "lr_0_mag": {
+          "events": 3472852,
+          "bits": 2083463.225429863
+        },
+        "lr_0_sign": {
+          "events": 2164989,
+          "bits": 2020515.618875628
+        },
+        "lr_1_nz": {
+          "events": 150700,
+          "bits": 116650.859552123
+        },
+        "lr_1_mag": {
+          "events": 101386,
+          "bits": 61590.525425681
+        },
+        "lr_1_sign": {
+          "events": 69804,
+          "bits": 65386.702290087
+        },
+        "lr_1_escape": {
+          "events": 6191,
+          "bits": 5763.322485308
+        },
+        "ms_1_nz": {
+          "events": 3719494,
+          "bits": 2728143.801646896
+        },
+        "ms_1_mag": {
+          "events": 1775953,
+          "bits": 1063004.224156204
+        },
+        "ms_1_sign": {
+          "events": 1405665,
+          "bits": 1179387.732308939
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 3030.5269324670458,
+      "predicted_bytes": 1767209,
+      "ceiling_bytes": 1767513,
+      "elapsed_s": 39.95141
+    },
+    "cost": {
+      "cpu": 39.836293,
+      "wall": 39.951596
+    }
+  },
+  {
+    "id": "world",
+    "index": 8,
+    "source": "35962cd9dc3aaae76581f689b2fee70f52800d5919e34ce2d9a25c3bdbc02f73",
+    "bytes": 1931390,
+    "stage": "forecast",
+    "affinity": [
+      2
+    ],
+    "budget": {
+      "sha256": "35962cd9dc3aaae76581f689b2fee70f52800d5919e34ce2d9a25c3bdbc02f73",
+      "mask": 11,
+      "input_bytes": 1931390,
+      "model_bits": 12191063.626344442,
+      "ledger": {
+        "lr_0_nz": {
+          "events": 2010736,
+          "bits": 1297562.947149121
+        },
+        "lr_0_mag": {
+          "events": 3775699,
+          "bits": 2622382.70312266
+        },
+        "lr_0_sign": {
+          "events": 1412249,
+          "bits": 1242337.205930613
+        },
+        "lr_1_nz": {
+          "events": 1716551,
+          "bits": 990590.483392378
+        },
+        "lr_1_mag": {
+          "events": 3091148,
+          "bits": 1803030.749848362
+        },
+        "lr_1_sign": {
+          "events": 1175225,
+          "bits": 651470.967894565
+        },
+        "lr_1_escape": {
+          "events": 361914,
+          "bits": 301206.696013165
+        },
+        "ms_1_nz": {
+          "events": 334074,
+          "bits": 225606.42541429
+        },
+        "ms_1_mag": {
+          "events": 473405,
+          "bits": 314309.101359709
+        },
+        "ms_1_sign": {
+          "events": 193131,
+          "bits": 165197.242188795
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 2575.784464095348,
+      "predicted_bytes": 1524036,
+      "ceiling_bytes": 1524296,
+      "elapsed_s": 111.1985
+    },
+    "cost": {
+      "cpu": 111.138867,
+      "wall": 111.198592
+    }
+  },
+  {
+    "id": "zoned",
+    "index": 9,
+    "source": "8887babdb8277fe66cb95029a01b8eef8fa632846607b6cc93e61a2e32399b64",
+    "bytes": 1419014,
+    "stage": "forecast",
+    "affinity": [
+      8
+    ],
+    "budget": {
+      "sha256": "8887babdb8277fe66cb95029a01b8eef8fa632846607b6cc93e61a2e32399b64",
+      "mask": 11,
+      "input_bytes": 1419014,
+      "model_bits": 5845669.384065724,
+      "ledger": {
+        "lr_0_nz": {
+          "events": 1442348,
+          "bits": 901255.711147552
+        },
+        "lr_0_mag": {
+          "events": 2659374,
+          "bits": 1972970.05092085
+        },
+        "lr_0_sign": {
+          "events": 994051,
+          "bits": 867898.593418696
+        },
+        "lr_1_nz": {
+          "events": 1441564,
+          "bits": 588095.038991827
+        },
+        "lr_1_mag": {
+          "events": 2661964,
+          "bits": 509689.710513956
+        },
+        "lr_1_sign": {
+          "events": 995173,
+          "bits": 110343.137197541
+        },
+        "lr_1_escape": {
+          "events": 163831,
+          "bits": 10892.531593441
+        }
+      },
+      "overhead_bytes": 89,
+      "allowance_bits": 1826.7052052311485,
+      "predicted_bytes": 730843,
+      "ceiling_bytes": 731028,
+      "elapsed_s": 18.10276
+    },
+    "cost": {
+      "cpu": 18.002189,
+      "wall": 18.102831
+    }
+  }
+]

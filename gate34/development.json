@@ -1,0 +1,370 @@
+[
+  {
+    "id": "nunc-L2",
+    "source": "d1325133e6deb6fabe778760a2a0511e8d0285c577d36402ac7900f0512693cb",
+    "V2": 402529,
+    "V33": 396886,
+    "screen": {
+      "3": {
+        "id": "nunc-L2",
+        "m": 3,
+        "bytes": 397015,
+        "vs33": -129,
+        "archive_inner": "a17cab8a18fc8b67089542a09218fd5d422bd38284cc557f1de21d5fa5a648f1",
+        "t": {
+          "wall": 66.368441,
+          "cpu": 66.046607
+        }
+      },
+      "11": {
+        "id": "nunc-L2",
+        "m": 11,
+        "bytes": 396999,
+        "vs33": -113,
+        "archive_inner": "88a4153385f4da5c4c95a42482d2c36e1a8d051780cce24fb795c1255106f8d9",
+        "t": {
+          "wall": 70.81937,
+          "cpu": 69.995167
+        }
+      },
+      "7": {
+        "id": "nunc-L2",
+        "m": 7,
+        "bytes": 397061,
+        "vs33": -175,
+        "archive_inner": "2367616dbd19a1a9c2cc9809b858157e02e9e0478d7119318995c68ff577eefb",
+        "t": {
+          "wall": 72.079826,
+          "cpu": 71.597579
+        }
+      },
+      "15": {
+        "id": "nunc-L2",
+        "m": 15,
+        "bytes": 397047,
+        "vs33": -161,
+        "archive_inner": "e2cdd8eee2097d8bc8c93c70c521ed8513fff572ccf95901cc1f703772cbe895",
+        "t": {
+          "wall": 4.728101,
+          "cpu": 4.688562
+        }
+      }
+    },
+    "checks": {
+      "11": {
+        "bytes": 396999,
+        "encode": 8.32186,
+        "decode": 9.066369,
+        "archive": "304ef9e21e22f7c3bc649eec5c661e5e5957b2909c2eea2198c5f5937bdf5622",
+        "restored": "d1325133e6deb6fabe778760a2a0511e8d0285c577d36402ac7900f0512693cb",
+        "cmp": 0
+      },
+      "2": {
+        "bytes": 396970,
+        "encode": 9.201757,
+        "decode": 8.736014,
+        "archive": "96fa6ab5fc6b3734598b470b9f78998cb1e313e732c987ec0fe992c826bf8439",
+        "restored": "d1325133e6deb6fabe778760a2a0511e8d0285c577d36402ac7900f0512693cb",
+        "cmp": 0
+      },
+      "9": {
+        "bytes": 396996,
+        "encode": 8.836343,
+        "decode": 7.131844,
+        "archive": "bfaea0d58d3a1186a3b1edb9a88aa6d19c7aec494925570dca167697ca55aa5d",
+        "restored": "d1325133e6deb6fabe778760a2a0511e8d0285c577d36402ac7900f0512693cb",
+        "cmp": 0
+      },
+      "0": {
+        "bytes": 396971,
+        "encode": 7.32631,
+        "decode": 7.044617,
+        "archive": "ced7b9ba8fb211d8387c651d4b13ffad5378bc963fd2c24ae70be091a78dddf7",
+        "restored": "d1325133e6deb6fabe778760a2a0511e8d0285c577d36402ac7900f0512693cb",
+        "cmp": 0
+      }
+    }
+  },
+  {
+    "id": "andante-S2",
+    "source": "97e087853c87c2aefd581a933b444b136422c7bb3e5a4b67a7cd80fd6e6970bc",
+    "V2": 331845,
+    "V33": 318077,
+    "screen": {
+      "3": {
+        "id": "andante-S2",
+        "m": 3,
+        "bytes": 317929,
+        "vs33": 148,
+        "archive_inner": "055ed42826d33c77d88c880a29fd787f27ec6bb05556eb43f036b849f341951f",
+        "t": {
+          "wall": 7.438157,
+          "cpu": 7.438249
+        }
+      },
+      "11": {
+        "id": "andante-S2",
+        "m": 11,
+        "bytes": 317883,
+        "vs33": 194,
+        "archive_inner": "82e5d911eae29392a56876a1b729cc8416441c0de6a1498372360bba7c123f74",
+        "t": {
+          "wall": 10.509077,
+          "cpu": 10.502934
+        }
+      },
+      "7": {
+        "id": "andante-S2",
+        "m": 7,
+        "bytes": 318352,
+        "vs33": -275,
+        "archive_inner": "a4d26b0c6971c1f72dfaac3ea8c4c74e49913cbd3ad0a96866a7719859e9517c",
+        "t": {
+          "wall": 44.547951,
+          "cpu": 43.0764
+        }
+      },
+      "15": {
+        "id": "andante-S2",
+        "m": 15,
+        "bytes": 318325,
+        "vs33": -248,
+        "archive_inner": "435ced55cb90712e481cc1776800d4c5d5051dab5e3643ff779a35c5be0d36d1",
+        "t": {
+          "wall": 5.547058,
+          "cpu": 5.550126
+        }
+      }
+    },
+    "checks": {
+      "11": {
+        "bytes": 317883,
+        "encode": 9.017717,
+        "decode": 10.137018,
+        "archive": "fa2535c303f5a886a8afd11a4aeb47e74498fd9de1963345fe5b0092c64859f2",
+        "restored": "97e087853c87c2aefd581a933b444b136422c7bb3e5a4b67a7cd80fd6e6970bc",
+        "cmp": 0
+      },
+      "2": {
+        "bytes": 318408,
+        "encode": 10.366128,
+        "decode": 9.224193,
+        "archive": "0b9d561d52dcc27f1d62bdd2563bc389c9bb64e89f4125c1c419eb8c28607037",
+        "restored": "97e087853c87c2aefd581a933b444b136422c7bb3e5a4b67a7cd80fd6e6970bc",
+        "cmp": 0
+      },
+      "9": {
+        "bytes": 317883,
+        "encode": 8.596773,
+        "decode": 7.841156,
+        "archive": "e43802b5395ba2186f6964a72c2de5bea5b01f4be6f3cb4d96a358ff2258772c",
+        "restored": "97e087853c87c2aefd581a933b444b136422c7bb3e5a4b67a7cd80fd6e6970bc",
+        "cmp": 0
+      },
+      "0": {
+        "bytes": 318408,
+        "encode": 7.947788,
+        "decode": 7.069014,
+        "archive": "ca1e60eb0acca92827ff8067e823ad37da710e0493f3e3660087c3d254ab59c6",
+        "restored": "97e087853c87c2aefd581a933b444b136422c7bb3e5a4b67a7cd80fd6e6970bc",
+        "cmp": 0
+      }
+    }
+  },
+  {
+    "id": "auld-L2",
+    "source": "0b13baab093d322a701e198a4259d67f31495d26c516a951700206b9ccc7a27d",
+    "V2": 409531,
+    "V33": 398221,
+    "screen": {
+      "3": {
+        "id": "auld-L2",
+        "m": 3,
+        "bytes": 398010,
+        "vs33": 211,
+        "archive_inner": "0fcc28faf9cb96138953f701eea5c34a86bf5baba4cd14963eea600520c39224",
+        "t": {
+          "wall": 6.459383,
+          "cpu": 6.467833
+        }
+      },
+      "11": {
+        "id": "auld-L2",
+        "m": 11,
+        "bytes": 397990,
+        "vs33": 231,
+        "archive_inner": "846e18f0458c8a08e2a512e3cd9308ee192be915abea69ba48c331f974bed841",
+        "t": {
+          "wall": 10.105225,
+          "cpu": 10.103529
+        }
+      },
+      "7": {
+        "id": "auld-L2",
+        "m": 7,
+        "bytes": 399266,
+        "vs33": -1045,
+        "archive_inner": "7916b15806602ca70506d5b5cf440702970d2b5717652af3bfa4a30d995d0ce5",
+        "t": {
+          "wall": 45.964098,
+          "cpu": 44.624309
+        }
+      },
+      "15": {
+        "id": "auld-L2",
+        "m": 15,
+        "bytes": 399248,
+        "vs33": -1027,
+        "archive_inner": "d94e3d951ca62d93d1dd726132ecd037f041990383c15a66c17d75c33dc55334",
+        "t": {
+          "wall": 76.868669,
+          "cpu": 74.450734
+        }
+      }
+    }
+  },
+  {
+    "id": "canon-S2",
+    "source": "9523c67127373d20c1b6b56a843171ac7308408b5b62600549b94d768c34e3f4",
+    "V2": 375155,
+    "V33": 367868,
+    "screen": {
+      "3": {
+        "id": "canon-S2",
+        "m": 3,
+        "bytes": 367995,
+        "vs33": -127,
+        "archive_inner": "6746a32c1c195f82a46d634a2e1aef1139f449b05602323f67d78502f8391c6e",
+        "t": {
+          "wall": 5.492107,
+          "cpu": 5.488366
+        }
+      },
+      "11": {
+        "id": "canon-S2",
+        "m": 11,
+        "bytes": 367971,
+        "vs33": -103,
+        "archive_inner": "9efce46ab99b097e73fb31d6c83b5e354f9fd909f3c8fa91e61327d77ba4530f",
+        "t": {
+          "wall": 31.03172,
+          "cpu": 30.836141
+        }
+      },
+      "7": {
+        "id": "canon-S2",
+        "m": 7,
+        "bytes": 368019,
+        "vs33": -151,
+        "archive_inner": "c2470d2d06cbcc90e9e24961beb893bfb111824c351f243d1b45871ae03f5a39",
+        "t": {
+          "wall": 31.32368,
+          "cpu": 31.272303
+        }
+      },
+      "15": {
+        "id": "canon-S2",
+        "m": 15,
+        "bytes": 367998,
+        "vs33": -130,
+        "archive_inner": "fa2efddd3a965dc701ade01f621c01476881faeb880a47eab79b0d73c6e59bb1",
+        "t": {
+          "wall": 18.417757,
+          "cpu": 17.84281
+        }
+      }
+    }
+  },
+  {
+    "id": "rondo-L2",
+    "source": "76a16f887e23085f33f2ad1c85bc058b29417ef3979a40d9e1f1c6f4ff2c032c",
+    "V2": 406017,
+    "V33": 400594,
+    "screen": {
+      "3": {
+        "id": "rondo-L2",
+        "m": 3,
+        "bytes": 400605,
+        "vs33": -11,
+        "archive_inner": "3f4f86844a8a0a81c3da23140688fa4291a866658261609de20418592b0fdbee",
+        "t": {
+          "wall": 39.134358,
+          "cpu": 38.640833
+        }
+      },
+      "11": {
+        "id": "rondo-L2",
+        "m": 11,
+        "bytes": 400599,
+        "vs33": -5,
+        "archive_inner": "9a7c024d505b340852d7185c2ff691ede13e0eaacb765339544d97c8ae6e57dd",
+        "t": {
+          "wall": 36.930452,
+          "cpu": 36.87342
+        }
+      },
+      "7": {
+        "id": "rondo-L2",
+        "m": 7,
+        "bytes": 401458,
+        "vs33": -864,
+        "archive_inner": "ff28dcc0dd93bcf4e2e4002c43c1011093f4d0fbb6d9d719bf4aa194c3cfcc60",
+        "t": {
+          "wall": 29.445122,
+          "cpu": 29.325937
+        }
+      },
+      "15": {
+        "id": "rondo-L2",
+        "m": 15,
+        "bytes": 401459,
+        "vs33": -865,
+        "archive_inner": "5bd79953f6973eea7eaf2bc1ac3eba7c27509e1b5408221c2dd1d50951efbfec",
+        "t": {
+          "wall": 60.190349,
+          "cpu": 59.375513
+        }
+      }
+    }
+  },
+  {
+    "id": "auld-L1",
+    "source": "a57d2da89f203e19fbe6717d6947a8872094d22d04e55a4f92a2bb7f86028a56",
+    "V2": 399664,
+    "V33": 394174,
+    "checks": {
+      "11": {
+        "bytes": 394236,
+        "encode": 31.59223,
+        "decode": 35.423257,
+        "archive": "cf91a2e5503d6873d7e1c517e50aaa01634d88890ee4e26c53af8f9b77a8c552",
+        "restored": "a57d2da89f203e19fbe6717d6947a8872094d22d04e55a4f92a2bb7f86028a56",
+        "cmp": 0
+      },
+      "2": {
+        "bytes": 394236,
+        "encode": 12.512807,
+        "decode": 8.569405,
+        "archive": "b2daec2f5af1686eef165932dd7bfaf5e1adf361e02c496f458d4f20d11a0eb3",
+        "restored": "a57d2da89f203e19fbe6717d6947a8872094d22d04e55a4f92a2bb7f86028a56",
+        "cmp": 0
+      },
+      "9": {
+        "bytes": 394236,
+        "encode": 3.823021,
+        "decode": 5.639013,
+        "archive": "0c16099d649476380f5164e292c1b8bc5a325f6e6f04567c358eec10c77a7167",
+        "restored": "a57d2da89f203e19fbe6717d6947a8872094d22d04e55a4f92a2bb7f86028a56",
+        "cmp": 0
+      },
+      "0": {
+        "bytes": 394236,
+        "encode": 23.256172,
+        "decode": 19.253384,
+        "archive": "9a886f986637c65f54298ed51e7be1772d1c5d59d18f15010e2fdc73778145d2",
+        "restored": "a57d2da89f203e19fbe6717d6947a8872094d22d04e55a4f92a2bb7f86028a56",
+        "cmp": 0
+      }
+    }
+  }
+]
