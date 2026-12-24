@@ -1,0 +1,14 @@
+# Gate V3.3 • 25 Dec 2026
+
+Freeze the sample, budget and scoring rule before any DX measurement on this panel. Use only data already available to the decoder. Train a second probability estimator on binary log loss and return to the V3.2 probability in contexts where its recent coding cost is lower. Score zero versus nonzero, further magnitude thresholds, signs and extensions separately. Show both ideal log costs and whole archive sizes. Count all headers. No best-of-file selection. Use the five development tracks of V3.2 and optional older tracks for screening only.
+
+## Validation units
+
+Primary panel of ten distinct recordings. Four complete, untouched CC0 MP3s left outside the previous holdout and six new CC0 recordings from Commons. Use one fixed 30 s segment per Commons source, 44.1 kHz 128 kb/s. Start at 1 s for the two short songs and at 20 s otherwise. Use LAME mono then Shine stereo for the two short songs, Shine mono then LAME stereo for the two choral pieces, LAME mono then Shine stereo for the two chamber works, in manifest order. In the supplementary crossed experiment, retain these six measurements and add the other three encoder/channel combinations on the same excerpt for each source. Report all four cells. Do not treat the 24 encodings as independent music. Separate the four as-received MP3s. No exclusion after manifest freeze. Require distinct hashes, no exact source reuse from the 54 prior public MP3s, at least two source credits for vocals. Re-encoding for test preparation occurs before the lossless boundary. Recovery refers to the exact test MP3.
+
+## Mandatory checks
+
+1. On the ten primary MP3s, 100 × total DX33 bytes ≤ 97 × total V2 bytes, and strictly less than frozen DX32 profile 6. A missed threshold keeps the gate open. Report individual wins, pooled and median gains and each stratum.
+2. All 28 files for each of V2, V3.2 and V3.3 must decode separately with equal size, SHA-256 and direct byte equality plus cmp. Check corruption handling. Independently check the probability ledger on each file. Audit the adaptive switch against the same expert forced on and V3.2 with no switch, including losses. Model bit estimates do not count as physical savings.
+3. Estimate DX33 before writing its archive. Every forecast must cover actual bytes with the V3.0 ceiling and have absolute error ≤0.02 percentage points of MP3 size. Count only the forecast in its own time budget.
+4. Keep both paired CPU medians ≤3.0 times V2 on the ten primary files, alternating which codec runs first by manifest index. Single native process per invocation, at most eight concurrent jobs, include wrappers and checksums, exclude builds, disk I/O outside the wrappers, cmp and forecasts. Record wall time and p90 separately. Keep primary pairs separate from control runs. Measure V2 with its original build as before. Do not retune after validation begins.
