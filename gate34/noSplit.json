@@ -1,0 +1,372 @@
+[
+  {
+    "id": "comedy",
+    "index": 0,
+    "source": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98",
+    "bytes": 1730266,
+    "stage": "noSplit",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "noSplit"
+    ],
+    "noSplit": {
+      "bytes": 1399332,
+      "archive": "4a5e6fe6c712642965c5af10fa856cbc38749b2cb111e8e6645b15e9f639ec14",
+      "restored": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98",
+      "length": 1730266,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 70.644665,
+        "wall": 72.470397
+      },
+      "decode": {
+        "cpu": 137.555847,
+        "wall": 140.789308
+      }
+    }
+  },
+  {
+    "id": "electronic",
+    "index": 1,
+    "source": "576aa0268ab27ce486f9238df3845ce104c3e05bad015ea08048ba79e88ac79a",
+    "bytes": 1922353,
+    "stage": "noSplit",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "noSplit"
+    ],
+    "noSplit": {
+      "bytes": 843220,
+      "archive": "23d9346e9c264bac1a150749505e1d6cb382154baef75eea9ee25449e0acdb08",
+      "restored": "576aa0268ab27ce486f9238df3845ce104c3e05bad015ea08048ba79e88ac79a",
+      "length": 1922353,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 19.581856,
+        "wall": 19.982623
+      },
+      "decode": {
+        "cpu": 49.292288,
+        "wall": 50.2024
+      }
+    }
+  },
+  {
+    "id": "epic",
+    "index": 2,
+    "source": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+    "bytes": 1556365,
+    "stage": "noSplit",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "noSplit"
+    ],
+    "noSplit": {
+      "bytes": 1260925,
+      "archive": "95e1759c0c288324d60b431b7a9ba3b7295b1dd7c6483d0485de5d27a86a0031",
+      "restored": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+      "length": 1556365,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 22.506934,
+        "wall": 22.908477
+      },
+      "decode": {
+        "cpu": 23.196758,
+        "wall": 23.620779
+      }
+    }
+  },
+  {
+    "id": "horror",
+    "index": 3,
+    "source": "f400e7ad6e0e310ab170c0090a9323809189e3a6023a928c78bb85f4c350fce2",
+    "bytes": 1741902,
+    "stage": "noSplit",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "noSplit"
+    ],
+    "noSplit": {
+      "bytes": 1523435,
+      "archive": "6420ea806d4b3b771c39f9b3b5fff0a152d5e5de756ef4951f9a79cfe6410b40",
+      "restored": "f400e7ad6e0e310ab170c0090a9323809189e3a6023a928c78bb85f4c350fce2",
+      "length": 1741902,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 131.087629,
+        "wall": 132.563572
+      },
+      "decode": {
+        "cpu": 161.113533,
+        "wall": 164.740753
+      }
+    }
+  },
+  {
+    "id": "miscellaneous",
+    "index": 4,
+    "source": "d9a3286a4a8d1fef02d9d1a400a88f8f321d28e01e6ab7dfe07afbd4578c0c60",
+    "bytes": 1951631,
+    "stage": "noSplit",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "noSplit"
+    ],
+    "noSplit": {
+      "bytes": 1426331,
+      "archive": "49b1a70524d1e0840e1b0d30c4c2c732a7e2531511eccd5ec3eeaf3a552716e8",
+      "restored": "d9a3286a4a8d1fef02d9d1a400a88f8f321d28e01e6ab7dfe07afbd4578c0c60",
+      "length": 1951631,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 23.204653,
+        "wall": 24.671498
+      },
+      "decode": {
+        "cpu": 38.926685,
+        "wall": 40.459242
+      }
+    }
+  },
+  {
+    "id": "romance",
+    "index": 5,
+    "source": "5e480f8a825f9edd49637ca492ce833f72c20ca787bf3fb74b53b5bf116b1fcf",
+    "bytes": 1833601,
+    "stage": "noSplit",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "noSplit"
+    ],
+    "noSplit": {
+      "bytes": 1228652,
+      "archive": "b2e6326340ba91ac7dac6745047b0ac70997ca48b6d0eb9a4b98c9eb52ea9a4f",
+      "restored": "5e480f8a825f9edd49637ca492ce833f72c20ca787bf3fb74b53b5bf116b1fcf",
+      "length": 1833601,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 28.530049,
+        "wall": 29.120577
+      },
+      "decode": {
+        "cpu": 90.414964,
+        "wall": 92.488917
+      }
+    }
+  },
+  {
+    "id": "scoring",
+    "index": 6,
+    "source": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+    "bytes": 1484800,
+    "stage": "noSplit",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "noSplit"
+    ],
+    "noSplit": {
+      "bytes": 1221317,
+      "archive": "c6891a50f55f09f85f1dd2be2b63a420a470815582135b90e484f57911bce0d7",
+      "restored": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+      "length": 1484800,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 23.622581,
+        "wall": 24.231092
+      },
+      "decode": {
+        "cpu": 29.395303,
+        "wall": 30.008145
+      }
+    }
+  },
+  {
+    "id": "upbeat",
+    "index": 7,
+    "source": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+    "bytes": 2287556,
+    "stage": "noSplit",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "noSplit"
+    ],
+    "noSplit": {
+      "bytes": 1767836,
+      "archive": "5444cf6310ac9bd56c7d7e310f6a744283b6ec59b9660e781492b1fdcc3c55a1",
+      "restored": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+      "length": 2287556,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 144.379887,
+        "wall": 150.112099
+      },
+      "decode": {
+        "cpu": 98.883937,
+        "wall": 102.332147
+      }
+    }
+  },
+  {
+    "id": "world",
+    "index": 8,
+    "source": "35962cd9dc3aaae76581f689b2fee70f52800d5919e34ce2d9a25c3bdbc02f73",
+    "bytes": 1931390,
+    "stage": "noSplit",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "noSplit"
+    ],
+    "noSplit": {
+      "bytes": 1525751,
+      "archive": "0f4b54856ad49d5fe432f0bb0ce99146c69e4af150defc454fd0ca93edda9a57",
+      "restored": "35962cd9dc3aaae76581f689b2fee70f52800d5919e34ce2d9a25c3bdbc02f73",
+      "length": 1931390,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 159.519222,
+        "wall": 163.701488
+      },
+      "decode": {
+        "cpu": 68.557761,
+        "wall": 69.559275
+      }
+    }
+  },
+  {
+    "id": "zoned",
+    "index": 9,
+    "source": "8887babdb8277fe66cb95029a01b8eef8fa632846607b6cc93e61a2e32399b64",
+    "bytes": 1419014,
+    "stage": "noSplit",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "noSplit"
+    ],
+    "noSplit": {
+      "bytes": 730858,
+      "archive": "ac1cb82a02cd05c9f3e4be632bd7faa8960859beabab6fbc4801923960e25d80",
+      "restored": "8887babdb8277fe66cb95029a01b8eef8fa632846607b6cc93e61a2e32399b64",
+      "length": 1419014,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 45.397851,
+        "wall": 45.645361
+      },
+      "decode": {
+        "cpu": 18.815414,
+        "wall": 18.847908
+      }
+    }
+  }
+]

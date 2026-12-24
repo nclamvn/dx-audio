@@ -1,0 +1,372 @@
+[
+  {
+    "id": "comedy",
+    "index": 0,
+    "source": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98",
+    "bytes": 1730266,
+    "stage": "V33",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "V33"
+    ],
+    "V33": {
+      "bytes": 1398079,
+      "archive": "a48751f46b43327d95d4a6b9bc4324347ecb0310ea83715f2f1ed9a4c5a37462",
+      "restored": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98",
+      "length": 1730266,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 27.527209,
+        "wall": 28.294108
+      },
+      "decode": {
+        "cpu": 19.31548,
+        "wall": 19.670318
+      }
+    }
+  },
+  {
+    "id": "electronic",
+    "index": 1,
+    "source": "576aa0268ab27ce486f9238df3845ce104c3e05bad015ea08048ba79e88ac79a",
+    "bytes": 1922353,
+    "stage": "V33",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "V33"
+    ],
+    "V33": {
+      "bytes": 843371,
+      "archive": "db05a7dee5a81582dc1518ae7e4597a64433d834ed2a130d4373e8d71acc5669",
+      "restored": "576aa0268ab27ce486f9238df3845ce104c3e05bad015ea08048ba79e88ac79a",
+      "length": 1922353,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 26.782621,
+        "wall": 27.260013
+      },
+      "decode": {
+        "cpu": 30.1927,
+        "wall": 31.94242
+      }
+    }
+  },
+  {
+    "id": "epic",
+    "index": 2,
+    "source": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+    "bytes": 1556365,
+    "stage": "V33",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "V33"
+    ],
+    "V33": {
+      "bytes": 1259863,
+      "archive": "3710fa206979b7242d01524689b0b3ff5f5143a8f23e7b63581423ffa272c719",
+      "restored": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+      "length": 1556365,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 23.338501,
+        "wall": 23.698093
+      },
+      "decode": {
+        "cpu": 36.253627,
+        "wall": 37.737833
+      }
+    }
+  },
+  {
+    "id": "horror",
+    "index": 3,
+    "source": "f400e7ad6e0e310ab170c0090a9323809189e3a6023a928c78bb85f4c350fce2",
+    "bytes": 1741902,
+    "stage": "V33",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "V33"
+    ],
+    "V33": {
+      "bytes": 1523093,
+      "archive": "cb8b077ed8ad1194a050f3daee0d850ab3479bd0334478682c076c4f968f4ad7",
+      "restored": "f400e7ad6e0e310ab170c0090a9323809189e3a6023a928c78bb85f4c350fce2",
+      "length": 1741902,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 97.475389,
+        "wall": 100.43958
+      },
+      "decode": {
+        "cpu": 60.364135,
+        "wall": 61.802247
+      }
+    }
+  },
+  {
+    "id": "miscellaneous",
+    "index": 4,
+    "source": "d9a3286a4a8d1fef02d9d1a400a88f8f321d28e01e6ab7dfe07afbd4578c0c60",
+    "bytes": 1951631,
+    "stage": "V33",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "V33"
+    ],
+    "V33": {
+      "bytes": 1425546,
+      "archive": "e9f0c7184fc0b22d24f98ea487a52cbc6e24b0e0e14c6c06055ede160e21063d",
+      "restored": "d9a3286a4a8d1fef02d9d1a400a88f8f321d28e01e6ab7dfe07afbd4578c0c60",
+      "length": 1951631,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 128.281564,
+        "wall": 134.399382
+      },
+      "decode": {
+        "cpu": 25.406746,
+        "wall": 26.166988
+      }
+    }
+  },
+  {
+    "id": "romance",
+    "index": 5,
+    "source": "5e480f8a825f9edd49637ca492ce833f72c20ca787bf3fb74b53b5bf116b1fcf",
+    "bytes": 1833601,
+    "stage": "V33",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "V33"
+    ],
+    "V33": {
+      "bytes": 1225845,
+      "archive": "6ca9118e97f3385990e141162f85c7b11bf8ecb3b3997ce6092ddf96afb1b944",
+      "restored": "5e480f8a825f9edd49637ca492ce833f72c20ca787bf3fb74b53b5bf116b1fcf",
+      "length": 1833601,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 133.231355,
+        "wall": 134.117268
+      },
+      "decode": {
+        "cpu": 155.111246,
+        "wall": 158.911161
+      }
+    }
+  },
+  {
+    "id": "scoring",
+    "index": 6,
+    "source": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+    "bytes": 1484800,
+    "stage": "V33",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "V33"
+    ],
+    "V33": {
+      "bytes": 1221188,
+      "archive": "2f846b134b56ed5f1efabdf0437eec7657ce3fb8c5554c18e15e67422914ee7e",
+      "restored": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+      "length": 1484800,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 202.121422,
+        "wall": 204.595783
+      },
+      "decode": {
+        "cpu": 60.849376,
+        "wall": 60.987674
+      }
+    }
+  },
+  {
+    "id": "upbeat",
+    "index": 7,
+    "source": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+    "bytes": 2287556,
+    "stage": "V33",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "V33"
+    ],
+    "V33": {
+      "bytes": 1764866,
+      "archive": "530fe4834d3f5583dc3693750ebbe8c05c6a610fa5ff5422889ccb6df95bb8dc",
+      "restored": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+      "length": 2287556,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 99.096046,
+        "wall": 104.339538
+      },
+      "decode": {
+        "cpu": 365.827993,
+        "wall": 373.942404
+      }
+    }
+  },
+  {
+    "id": "world",
+    "index": 8,
+    "source": "35962cd9dc3aaae76581f689b2fee70f52800d5919e34ce2d9a25c3bdbc02f73",
+    "bytes": 1931390,
+    "stage": "V33",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "V33"
+    ],
+    "V33": {
+      "bytes": 1525652,
+      "archive": "3d88f6f0ff7beb8bf92c17bf7cf8730b7623690a4003d50bf0d2883d61f88e79",
+      "restored": "35962cd9dc3aaae76581f689b2fee70f52800d5919e34ce2d9a25c3bdbc02f73",
+      "length": 1931390,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 67.464122,
+        "wall": 70.262029
+      },
+      "decode": {
+        "cpu": 201.926154,
+        "wall": 206.759617
+      }
+    }
+  },
+  {
+    "id": "zoned",
+    "index": 9,
+    "source": "8887babdb8277fe66cb95029a01b8eef8fa632846607b6cc93e61a2e32399b64",
+    "bytes": 1419014,
+    "stage": "V33",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "order": [
+      "V33"
+    ],
+    "V33": {
+      "bytes": 730478,
+      "archive": "35c672ef513c34c8326e92b92b1cbdc6e88135dac292191ee33cb2bc8229064b",
+      "restored": "8887babdb8277fe66cb95029a01b8eef8fa632846607b6cc93e61a2e32399b64",
+      "length": 1419014,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "cpu": 129.65827,
+        "wall": 131.299548
+      },
+      "decode": {
+        "cpu": 44.599656,
+        "wall": 44.739574
+      }
+    }
+  }
+]

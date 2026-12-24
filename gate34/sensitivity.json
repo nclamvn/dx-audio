@@ -1,0 +1,98 @@
+{
+  "files": [
+    {
+      "id": "comedy",
+      "smallest": 1398079,
+      "models": [
+        "V33"
+      ],
+      "additional_bytes": 891
+    },
+    {
+      "id": "electronic",
+      "smallest": 843220,
+      "models": [
+        "V34",
+        "noSplit"
+      ],
+      "additional_bytes": 0
+    },
+    {
+      "id": "epic",
+      "smallest": 1259863,
+      "models": [
+        "V33"
+      ],
+      "additional_bytes": 691
+    },
+    {
+      "id": "horror",
+      "smallest": 1523093,
+      "models": [
+        "V33"
+      ],
+      "additional_bytes": 342
+    },
+    {
+      "id": "miscellaneous",
+      "smallest": 1425546,
+      "models": [
+        "V33"
+      ],
+      "additional_bytes": 223
+    },
+    {
+      "id": "romance",
+      "smallest": 1225140,
+      "models": [
+        "V34"
+      ],
+      "additional_bytes": 0
+    },
+    {
+      "id": "scoring",
+      "smallest": 1221188,
+      "models": [
+        "V33"
+      ],
+      "additional_bytes": 129
+    },
+    {
+      "id": "upbeat",
+      "smallest": 1764866,
+      "models": [
+        "V33"
+      ],
+      "additional_bytes": 2362
+    },
+    {
+      "id": "world",
+      "smallest": 1524053,
+      "models": [
+        "V34"
+      ],
+      "additional_bytes": 0
+    },
+    {
+      "id": "zoned",
+      "smallest": 730478,
+      "models": [
+        "V33"
+      ],
+      "additional_bytes": 380
+    }
+  ],
+  "minimum_sum": 12915526,
+  "additional_bytes": 5018,
+  "savings_from_v2": 2.0589308986597294,
+  "gap_after_selection": 124100,
+  "required_bits": 1032944,
+  "second_channel_events": {
+    "nz": 20841422,
+    "mag": 28056141,
+    "sign": 11573569,
+    "escape": 2421661
+  },
+  "bits_per_second_channel_decision": 0.016423885006983233,
+  "bits_per_sign_only": 0.0892502563383862
+}
