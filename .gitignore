@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.mp3
+*.wav
+*.flac
+*.pmp
+*.dxv*
+*.dw
+*.zip
+inputs/
+output/
+.vscode/
+.DS_Store
+.env*
+/v[12]/dx
+/v[12]/dx.cpp
+/v[12]/packMP3

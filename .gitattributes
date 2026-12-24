@@ -1,0 +1,5 @@
+* -text
+v1/upstream/** linguist-vendored
+v2/upstream/** linguist-vendored
+v1/tables.hpp linguist-generated
+v2/tables.hpp linguist-generated
