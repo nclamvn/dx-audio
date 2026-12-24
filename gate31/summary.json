@@ -1,0 +1,93 @@
+{
+  "files": 14,
+  "authors": 13,
+  "input_bytes": 18420006,
+  "verified": 84,
+  "target_max_bytes": 14153574,
+  "margin_bytes": -10384,
+  "methods": {
+    "packMP3": {
+      "bytes": 15379588,
+      "delta_bytes": -788274,
+      "gain_vs_v2_pct": -5.402351015131331,
+      "reduction_pct": 16.50606411311701,
+      "wins": 0,
+      "regressions": 14,
+      "median_encode_s": 0.95966,
+      "median_decode_s": 1.049455
+    },
+    "V2": {
+      "bytes": 14591314,
+      "delta_bytes": 0,
+      "gain_vs_v2_pct": 0.0,
+      "reduction_pct": 20.78550897323269,
+      "wins": 0,
+      "regressions": 0,
+      "median_encode_s": 18.715535000000003,
+      "median_decode_s": 16.734495000000003
+    },
+    "C": {
+      "bytes": 14557469,
+      "delta_bytes": 33845,
+      "gain_vs_v2_pct": 0.23195306467943874,
+      "reduction_pct": 20.969249412839496,
+      "wins": 13,
+      "regressions": 1,
+      "median_encode_s": 14.88195,
+      "median_decode_s": 16.384825
+    },
+    "T": {
+      "bytes": 14182969,
+      "delta_bytes": 408345,
+      "gain_vs_v2_pct": 2.7985485063236935,
+      "reduction_pct": 23.002364928654202,
+      "wins": 14,
+      "regressions": 0,
+      "median_encode_s": 42.545075,
+      "median_decode_s": 36.162090000000006
+    },
+    "D": {
+      "bytes": 14579444,
+      "delta_bytes": 11870,
+      "gain_vs_v2_pct": 0.08134976740271643,
+      "reduction_pct": 20.84994977743221,
+      "wins": 14,
+      "regressions": 0,
+      "median_encode_s": 23.260424999999998,
+      "median_decode_s": 19.910995
+    },
+    "CTD": {
+      "bytes": 14163958,
+      "delta_bytes": 427356,
+      "gain_vs_v2_pct": 2.928838348623023,
+      "reduction_pct": 23.105573364091196,
+      "wins": 14,
+      "regressions": 0,
+      "median_encode_s": 61.94641,
+      "median_decode_s": 59.47843
+    }
+  },
+  "gain_vs_pack_pct": 7.9041779272630714,
+  "extra_vs_T_bytes": 19011,
+  "gain_median_pct": 2.634683897668174,
+  "mean_abs_error_bytes": 11.785714285714286,
+  "max_abs_error_bytes": 21,
+  "max_abs_error_pp": 0.000963613223441893,
+  "ceiling_failures": 0,
+  "predicted_sum": 14163793,
+  "prediction_correct_3": 14,
+  "median_encode_ratio": 2.6997786670411656,
+  "median_decode_ratio": 2.7958079407712955,
+  "median_estimate_ratio": 0.7528551898651747,
+  "count_3": 5,
+  "count_35": 0,
+  "count_40": 0,
+  "leave_author_out_range_pct": [
+    2.6926734626702946,
+    3.2893835965199516
+  ],
+  "forecast_pass": true,
+  "byte_pass": true,
+  "size_pass": false,
+  "gate_pass": false
+}

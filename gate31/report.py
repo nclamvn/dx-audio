@@ -1,6 +1,6 @@
 """Audit V3.1 records and reproduce the decision. Times are descriptive, not gates."""
 from pathlib import Path
-import argparse,csv,json,hashlib,math
+import argparse,csv,json,hashlib,math,sys
 from statistics import mean,median
 HERE=Path(__file__).resolve().parent
 MODES=('packMP3','V2','C','T','D','CTD')
