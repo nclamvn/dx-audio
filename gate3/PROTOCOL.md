@@ -1,0 +1,13 @@
+# Gate V3.0 · Prediction protocol
+
+Target: final archive bytes under frozen DXV2 including both headers. The target is conditional on this codec and is not the minimum over all possible compressors. No V3 codec is trained here.
+
+Reference: the previous ten public CC0 files are development data. Compute the median signed forecast error in percentage points and subtract it from raw storage estimates. The largest corrected absolute residual plus 0.001 point is the empirical radius. It has no nominal coverage guarantee. Constant comparator: unweighted mean reduction of the ten reference files.
+
+Holdout: 11 previously unmeasured MP3 files listed as CC0, from nine credited artists absent from the reference set. Candidate pages were selected from a music collection by title keywords and fixed hash ordering. Require a direct MP3 link, a single CC0 declaration, a complete decodable file of 300,000 to 5,000,000 bytes, at least 15 seconds, at least 32 kHz and at most two tracks per credited name. Unique file digests. Results are conditional on this convenience sample. Keep failures in the denominator. No retuning on these measurements.
+
+1. Commit preflight source, manifest and criteria before holdout measurements. Forecast every file in both modes before any holdout encode. Seal both forecast tables by SHA-256 before invoking the encoder. No archive, arithmetic interval update or coder output in either forecast.
+2. Fast acceptance requires mean absolute error at most 2.5 percentage points, maximum error at most 7 points, improvement over the constant baseline and median speedup of at least 3 versus uninstrumented V2 encoding. Compare wall time of a fast scan and an ordinary encode in the same process environment per file, excluding compilation and decoding. Record empirical interval coverage and 35/40% decisions, with abstention inside the uncertainty band.
+3. Score acceptance requires maximum error at most 0.02 percentage point and zero observed violations of its conservative byte ceiling. Time separately. This is a model-cost evaluation, not a fast forecast.
+4. Audit every holdout. Require instrumented V2 to produce the same stream as the frozen encoder and head-to-tail bit count to match archive size. Decode in a fresh process and compare length, SHA-256 and every byte. Any failure prevents full technical acceptance.
+5. Report fixed causal calibration probe gains signed, including regressions, without claiming a compressed file was produced using those probabilities. Compare two development extremes separately. 35–40% is a future codec target, not a prediction criterion.
