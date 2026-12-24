@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ends-of-the-earth",
+    "page": "https://opengameart.org/content/ends-of-the-earth",
+    "author": "neonarkade",
+    "url": "https://opengameart.org/sites/default/files/Ends%20of%20the%20Earth_1.mp3",
+    "title": "Ends of the Earth",
+    "license": "CC0",
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "duration": "89.286531",
+    "bit_rate": "128000",
+    "sha256": "283a3f1dae583238b68a0f4a1ea8e8ad9a5fbee166dad228c4256f2bc74e989c",
+    "bytes": 1429001
+  },
+  {
+    "id": "main-menu-music",
+    "page": "https://opengameart.org/content/main-menu-music",
+    "author": "kerker97",
+    "url": "https://opengameart.org/sites/default/files/janmainmenu_2.MP3",
+    "title": "Main Menu Music",
+    "license": "CC0",
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "duration": "48.039187",
+    "bit_rate": "128000",
+    "sha256": "b6fa4f7447ef121975391f262862a4f3749c14af2065bd4ed53375b876973a45",
+    "bytes": 768627
+  },
+  {
+    "id": "catsong",
+    "page": "https://opengameart.org/content/catsong",
+    "author": "josepharaoh99",
+    "url": "https://opengameart.org/sites/default/files/Catsong.mp3",
+    "title": "Catsong",
+    "license": "CC0",
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "duration": "27.271837",
+    "bit_rate": "320000",
+    "sha256": "89df047d681b1bc1151807c3ffd8eb41ade79ad7d9a196191a53c7b3474c7d22",
+    "bytes": 1092058
+  }
+]

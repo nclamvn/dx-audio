@@ -1,0 +1,5 @@
+# Supplemental replication, locked before opening the new outcomes
+
+All 208 original pages were checked, 28 passed the page filter, and three distinct authors had an eligible MP3 after size, format, integrity and uniqueness checks. Panel A is underpowered by the predeclared rule and remains explicitly incomplete. Do not change this result or pool panels to reach the threshold.
+
+Obtain an independent replication B. Take the additional titles linked by OpenGameArt collections with both cc0 and music in their slug, discovered on the same 208 pages. Exclude the original collection and previously tested authors and hashes, including A. Sort the remaining slugs by SHA-256. Inspect up to the first 320 pages, using the same CC0, file, duration and sampling rules as in PROTOCOL.md, first direct MP3, one per credited name. Take up to eight eligible files. Freeze the manifest before encoding any of them. Use the same winning feature, same frozen calibration and same technical and gain requirements on B alone including the minimum of four. Report both outcomes separately. The supplemental replication cannot retroactively satisfy the original panel.
