@@ -1,0 +1,696 @@
+[
+  {
+    "id": "nunc-LR",
+    "source": "nunc",
+    "sha256": "0755df91f9e1b96ae8b24acf8b211d937c102876fad1b3a6264398852690d4e9",
+    "bytes": 481114,
+    "modes": {
+      "LR": {
+        "lr": 1151
+      },
+      "L2": {
+        "lr": 1,
+        "ms": 1150
+      },
+      "S2": {
+        "lr": 1150
+      }
+    },
+    "forecast": {
+      "sha256": "0755df91f9e1b96ae8b24acf8b211d937c102876fad1b3a6264398852690d4e9",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 2265840.5135616297,
+      "ledger": {
+        "nonzero": {
+          "events": 1529058,
+          "fallback": 745321,
+          "partial": 326553,
+          "full": 457184,
+          "base": 865165.00200163,
+          "fixed": 865092.52487824,
+          "mixed": 864989.5100322
+        },
+        "threshold": {
+          "events": 1333191,
+          "fallback": 600766,
+          "partial": 258952,
+          "full": 473473,
+          "base": 628826.0256313,
+          "fixed": 628763.14903275,
+          "mixed": 628449.96926124
+        },
+        "sign": {
+          "events": 776063,
+          "fallback": 302925,
+          "partial": 235350,
+          "full": 237788,
+          "base": 399495.32491023,
+          "fixed": 399406.43579807,
+          "mixed": 399375.77693071
+        },
+        "extension": {
+          "events": 37804,
+          "fallback": 37804,
+          "partial": 0,
+          "full": 0,
+          "base": 11181.26767991,
+          "fixed": 11181.26767991,
+          "mixed": 11181.26767991
+        }
+      },
+      "overhead_bytes": 108,
+      "allowance_bits": 647.6376037476393,
+      "predicted_bytes": 283354,
+      "ceiling_bytes": 283421,
+      "elapsed_s": 9.81109
+    },
+    "V2": {
+      "bytes": 287971,
+      "archive": "687e1ce1165573a2aa016554997704bc3704b14ee5e1b6154ed5bbfae0de6986",
+      "restored": "0755df91f9e1b96ae8b24acf8b211d937c102876fad1b3a6264398852690d4e9",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 3.222434,
+        "cpu": 3.216452
+      },
+      "decode": {
+        "wall": 3.237906,
+        "cpu": 3.226481
+      }
+    },
+    "V33": {
+      "bytes": 283359,
+      "archive": "df597c5a71f0b6d1954b56537f07dc4a1408462b14bdb2d6a0ff43e17df90d21",
+      "restored": "0755df91f9e1b96ae8b24acf8b211d937c102876fad1b3a6264398852690d4e9",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 10.240652,
+        "cpu": 10.245728
+      },
+      "decode": {
+        "wall": 9.688545,
+        "cpu": 9.679151
+      }
+    },
+    "V32": {
+      "bytes": 283443,
+      "archive": "afe426d5962ed682d34191b356b31097a8154b77feb37a27741622b9b2dc56b7",
+      "restored": "0755df91f9e1b96ae8b24acf8b211d937c102876fad1b3a6264398852690d4e9",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 7.699234,
+        "cpu": 7.698308
+      },
+      "decode": {
+        "wall": 7.889985,
+        "cpu": 7.884891
+      }
+    }
+  },
+  {
+    "id": "auld-LR",
+    "source": "auld",
+    "sha256": "47e0831d3a64ecfa27b88db44026e4e70e83d566dca18c78b01fc6c12089c6a6",
+    "bytes": 481114,
+    "modes": {
+      "LR": {
+        "lr": 1151
+      },
+      "L2": {
+        "lr": 1,
+        "ms": 1011,
+        "joint_without_ms": 139
+      },
+      "S2": {
+        "lr": 1150
+      }
+    },
+    "forecast": {
+      "sha256": "47e0831d3a64ecfa27b88db44026e4e70e83d566dca18c78b01fc6c12089c6a6",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3074999.589735468,
+      "ledger": {
+        "nonzero": {
+          "events": 1736343,
+          "fallback": 492582,
+          "partial": 216477,
+          "full": 1027284,
+          "base": 1181890.93781044,
+          "fixed": 1181126.18074665,
+          "mixed": 1181097.98727368
+        },
+        "threshold": {
+          "events": 1315441,
+          "fallback": 545284,
+          "partial": 181630,
+          "full": 588527,
+          "base": 942845.17975476,
+          "fixed": 942752.61127466,
+          "mixed": 942239.02874222
+        },
+        "sign": {
+          "events": 733974,
+          "fallback": 27068,
+          "partial": 31201,
+          "full": 675705,
+          "base": 615076.85296795,
+          "fixed": 613437.6760457,
+          "mixed": 613471.11114979
+        },
+        "extension": {
+          "events": 3176,
+          "fallback": 3176,
+          "partial": 0,
+          "full": 0,
+          "base": 3069.04603864,
+          "fixed": 3069.04603864,
+          "mixed": 3069.04603864
+        }
+      },
+      "overhead_bytes": 108,
+      "allowance_bits": 667.4946184306392,
+      "predicted_bytes": 384500,
+      "ceiling_bytes": 384568,
+      "elapsed_s": 11.2639
+    },
+    "V2": {
+      "bytes": 398853,
+      "archive": "5baa61bd0653b56cc13c7f1b8cee21e5fb48793422a745dd66cce42907fcbd5d",
+      "restored": "47e0831d3a64ecfa27b88db44026e4e70e83d566dca18c78b01fc6c12089c6a6",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 3.8526,
+        "cpu": 3.840776
+      },
+      "decode": {
+        "wall": 3.410579,
+        "cpu": 3.399805
+      }
+    },
+    "V33": {
+      "bytes": 384504,
+      "archive": "982d98740e817f5d29ab8c6f6b33fb94901b92f3f6b44722d4e2d8ac5f9b825e",
+      "restored": "47e0831d3a64ecfa27b88db44026e4e70e83d566dca18c78b01fc6c12089c6a6",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 10.464394,
+        "cpu": 10.462546
+      },
+      "decode": {
+        "wall": 10.014031,
+        "cpu": 9.97866
+      }
+    },
+    "V32": {
+      "bytes": 384880,
+      "archive": "a2a333b61a4e38ead5b492c3054d4a0530eb50978e4aeb2912e97258b2cac72c",
+      "restored": "47e0831d3a64ecfa27b88db44026e4e70e83d566dca18c78b01fc6c12089c6a6",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 8.454233,
+        "cpu": 8.447091
+      },
+      "decode": {
+        "wall": 7.53932,
+        "cpu": 7.518541
+      }
+    }
+  },
+  {
+    "id": "canon-LR",
+    "source": "canon",
+    "sha256": "fb08796d5d0430383217f0929af2fe370a6043cc8fdbed4f9ae1714b3edbe71d",
+    "bytes": 481114,
+    "modes": {
+      "LR": {
+        "lr": 1151
+      },
+      "L2": {
+        "lr": 1,
+        "ms": 779,
+        "joint_without_ms": 371
+      },
+      "S2": {
+        "lr": 1150
+      }
+    },
+    "forecast": {
+      "sha256": "fb08796d5d0430383217f0929af2fe370a6043cc8fdbed4f9ae1714b3edbe71d",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 3223214.2703867173,
+      "ledger": {
+        "nonzero": {
+          "events": 1718329,
+          "fallback": 666173,
+          "partial": 160618,
+          "full": 891538,
+          "base": 1265470.85430358,
+          "fixed": 1264950.81519845,
+          "mixed": 1264813.97681272
+        },
+        "threshold": {
+          "events": 1257981,
+          "fallback": 713403,
+          "partial": 142517,
+          "full": 402061,
+          "base": 911730.09215883,
+          "fixed": 912586.70772574,
+          "mixed": 911618.8018088
+        },
+        "sign": {
+          "events": 755034,
+          "fallback": 236486,
+          "partial": 62328,
+          "full": 456220,
+          "base": 707679.16006677,
+          "fixed": 706738.67641663,
+          "mixed": 706718.52617773
+        },
+        "extension": {
+          "events": 2578,
+          "fallback": 2578,
+          "partial": 0,
+          "full": 0,
+          "base": 2570.85214258,
+          "fixed": 2570.85214258,
+          "mixed": 2570.85214258
+        }
+      },
+      "overhead_bytes": 108,
+      "allowance_bits": 657.8026052694307,
+      "predicted_bytes": 403026,
+      "ceiling_bytes": 403094,
+      "elapsed_s": 10.12566
+    },
+    "V2": {
+      "bytes": 409438,
+      "archive": "675b265f864d5483b15191c27143b9dd071c95806d7b725bf48f7ca4bf9be26d",
+      "restored": "fb08796d5d0430383217f0929af2fe370a6043cc8fdbed4f9ae1714b3edbe71d",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 3.34264,
+        "cpu": 3.343647
+      },
+      "decode": {
+        "wall": 3.210004,
+        "cpu": 3.204443
+      }
+    },
+    "V33": {
+      "bytes": 403031,
+      "archive": "63580c4209949f85c041d419cfd396262eda05faf2da63f6492ef7bc8ca36f3b",
+      "restored": "fb08796d5d0430383217f0929af2fe370a6043cc8fdbed4f9ae1714b3edbe71d",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 10.168033,
+        "cpu": 10.154169
+      },
+      "decode": {
+        "wall": 9.94493,
+        "cpu": 9.887947
+      }
+    },
+    "V32": {
+      "bytes": 403247,
+      "archive": "9b686ea8c7133f236be0a3104bb8c2f3711f5b68cb85cb8896a92ea7c7bc2bc8",
+      "restored": "fb08796d5d0430383217f0929af2fe370a6043cc8fdbed4f9ae1714b3edbe71d",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 8.053831,
+        "cpu": 8.048645
+      },
+      "decode": {
+        "wall": 7.807686,
+        "cpu": 7.78855
+      }
+    }
+  },
+  {
+    "id": "magnificat-LR",
+    "source": "magnificat",
+    "sha256": "3fa82925f0274ee5e3c443b8869d576ef38d25387e1b09e705651f00edda6a93",
+    "bytes": 481114,
+    "modes": {
+      "LR": {
+        "lr": 1151
+      },
+      "L2": {
+        "lr": 1,
+        "ms": 1150
+      },
+      "S2": {
+        "lr": 1150
+      }
+    },
+    "forecast": {
+      "sha256": "3fa82925f0274ee5e3c443b8869d576ef38d25387e1b09e705651f00edda6a93",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 2211413.9441552022,
+      "ledger": {
+        "nonzero": {
+          "events": 1695616,
+          "fallback": 860345,
+          "partial": 409131,
+          "full": 426140,
+          "base": 903675.04709783,
+          "fixed": 903598.01237109,
+          "mixed": 903538.26506077
+        },
+        "threshold": {
+          "events": 1214661,
+          "fallback": 512789,
+          "partial": 228449,
+          "full": 473423,
+          "base": 578347.83177867,
+          "fixed": 578310.11358164,
+          "mixed": 577976.04904396
+        },
+        "sign": {
+          "events": 783423,
+          "fallback": 324077,
+          "partial": 208121,
+          "full": 251225,
+          "base": 405657.00875932,
+          "fixed": 405505.30755609,
+          "mixed": 405493.67264409
+        },
+        "extension": {
+          "events": 5334,
+          "fallback": 5334,
+          "partial": 0,
+          "full": 0,
+          "base": 1741.53014071,
+          "fixed": 1741.53014071,
+          "mixed": 1741.53014071
+        }
+      },
+      "overhead_bytes": 108,
+      "allowance_bits": 651.6476850251031,
+      "predicted_bytes": 276551,
+      "ceiling_bytes": 276618,
+      "elapsed_s": 10.05137
+    },
+    "V2": {
+      "bytes": 280408,
+      "archive": "addd778244a7a372181687e31a49a8fa112b00ecda46fb7c9bb79b4d367609c6",
+      "restored": "3fa82925f0274ee5e3c443b8869d576ef38d25387e1b09e705651f00edda6a93",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 3.178986,
+        "cpu": 3.149854
+      },
+      "decode": {
+        "wall": 3.302385,
+        "cpu": 3.288543
+      }
+    },
+    "V33": {
+      "bytes": 276556,
+      "archive": "474a96f6734e2a1b4cb69dbd96fc0b6930efef018b80e43263e2d720c4429642",
+      "restored": "3fa82925f0274ee5e3c443b8869d576ef38d25387e1b09e705651f00edda6a93",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 9.433687,
+        "cpu": 9.376806
+      },
+      "decode": {
+        "wall": 10.295242,
+        "cpu": 10.265529
+      }
+    },
+    "V32": {
+      "bytes": 276640,
+      "archive": "7fc2d5ef4ddef77405a93187df427b23f0562bc458e6d56df50171bd8da7dc61",
+      "restored": "3fa82925f0274ee5e3c443b8869d576ef38d25387e1b09e705651f00edda6a93",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 8.134367,
+        "cpu": 8.127295
+      },
+      "decode": {
+        "wall": 7.810423,
+        "cpu": 7.811208
+      }
+    }
+  },
+  {
+    "id": "andante-LR",
+    "source": "andante",
+    "sha256": "596e744c6697efd6817a254393f22ea5fa984b1c6ca8b39efc133fc29ab96264",
+    "bytes": 481114,
+    "modes": {
+      "LR": {
+        "lr": 1151
+      },
+      "L2": {
+        "lr": 1,
+        "joint_without_ms": 672,
+        "ms": 478
+      },
+      "S2": {
+        "lr": 1150
+      }
+    },
+    "forecast": {
+      "sha256": "596e744c6697efd6817a254393f22ea5fa984b1c6ca8b39efc133fc29ab96264",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 2865334.231647375,
+      "ledger": {
+        "nonzero": {
+          "events": 1907977,
+          "fallback": 588894,
+          "partial": 214577,
+          "full": 1104506,
+          "base": 1050324.92351501,
+          "fixed": 1049551.33668977,
+          "mixed": 1049433.79933459
+        },
+        "threshold": {
+          "events": 1156086,
+          "fallback": 469216,
+          "partial": 140883,
+          "full": 545987,
+          "base": 874587.70767046,
+          "fixed": 874592.19181261,
+          "mixed": 874063.74421832
+        },
+        "sign": {
+          "events": 673979,
+          "fallback": 130824,
+          "partial": 52176,
+          "full": 490979,
+          "base": 519439.06531261,
+          "fixed": 518323.49320386,
+          "mixed": 518342.03219166
+        },
+        "extension": {
+          "events": 4781,
+          "fallback": 4781,
+          "partial": 0,
+          "full": 0,
+          "base": 4754.6443503,
+          "fixed": 4754.6443503,
+          "mixed": 4754.6443503
+        }
+      },
+      "overhead_bytes": 108,
+      "allowance_bits": 659.3582928469312,
+      "predicted_bytes": 358291,
+      "ceiling_bytes": 358359,
+      "elapsed_s": 11.24045
+    },
+    "V2": {
+      "bytes": 369546,
+      "archive": "068c4c6cbab53130a11289acad97523043abf522eed2b573894096c56958e515",
+      "restored": "596e744c6697efd6817a254393f22ea5fa984b1c6ca8b39efc133fc29ab96264",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 3.289244,
+        "cpu": 3.257384
+      },
+      "decode": {
+        "wall": 3.601756,
+        "cpu": 3.584125
+      }
+    },
+    "V33": {
+      "bytes": 358296,
+      "archive": "bb98401b431bb93cc1e4e0ca2ef0c7f1f283434b118380de1c6ad5ef964c89cd",
+      "restored": "596e744c6697efd6817a254393f22ea5fa984b1c6ca8b39efc133fc29ab96264",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 10.446459,
+        "cpu": 10.411494
+      },
+      "decode": {
+        "wall": 10.113566,
+        "cpu": 10.092664
+      }
+    },
+    "V32": {
+      "bytes": 358609,
+      "archive": "6a359efe156b70894475a8e83d5cef125fd75342a5e851e9f50315d341112041",
+      "restored": "596e744c6697efd6817a254393f22ea5fa984b1c6ca8b39efc133fc29ab96264",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 8.493635,
+        "cpu": 8.471466
+      },
+      "decode": {
+        "wall": 7.762377,
+        "cpu": 7.752984
+      }
+    }
+  },
+  {
+    "id": "rondo-LR",
+    "source": "rondo",
+    "sha256": "60dba5510c7e97e45950dfdde833f376fb174d12fe94c7ad6b5277056c529739",
+    "bytes": 481114,
+    "modes": {
+      "LR": {
+        "lr": 1151
+      },
+      "L2": {
+        "lr": 1,
+        "ms": 1085,
+        "joint_without_ms": 65
+      },
+      "S2": {
+        "lr": 1150
+      }
+    },
+    "forecast": {
+      "sha256": "60dba5510c7e97e45950dfdde833f376fb174d12fe94c7ad6b5277056c529739",
+      "mask": 44,
+      "input_bytes": 481114,
+      "model_bits": 2759426.440972927,
+      "ledger": {
+        "nonzero": {
+          "events": 1907285,
+          "fallback": 983538,
+          "partial": 286241,
+          "full": 637506,
+          "base": 1135452.39011701,
+          "fixed": 1135302.80737336,
+          "mixed": 1135000.00258507
+        },
+        "threshold": {
+          "events": 1021885,
+          "fallback": 442445,
+          "partial": 173232,
+          "full": 406208,
+          "base": 741343.80714849,
+          "fixed": 741278.05164837,
+          "mixed": 741016.71972878
+        },
+        "sign": {
+          "events": 750023,
+          "fallback": 190101,
+          "partial": 70839,
+          "full": 489083,
+          "base": 506769.5058129,
+          "fixed": 505645.69923394,
+          "mixed": 505641.12632145
+        },
+        "extension": {
+          "events": 10805,
+          "fallback": 10805,
+          "partial": 0,
+          "full": 0,
+          "base": 10470.32227797,
+          "fixed": 10470.32227797,
+          "mixed": 10470.32227797
+        }
+      },
+      "overhead_bytes": 108,
+      "allowance_bits": 650.0660998581844,
+      "predicted_bytes": 345053,
+      "ceiling_bytes": 345119,
+      "elapsed_s": 10.25944
+    },
+    "V2": {
+      "bytes": 350925,
+      "archive": "98ee39a85f6a0d1d0402f649f9ce43e8bb5f7e6aff064edbad4b6a0edca77c93",
+      "restored": "60dba5510c7e97e45950dfdde833f376fb174d12fe94c7ad6b5277056c529739",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 3.38362,
+        "cpu": 3.382274
+      },
+      "decode": {
+        "wall": 3.185535,
+        "cpu": 3.180204
+      }
+    },
+    "V33": {
+      "bytes": 345057,
+      "archive": "e20bfba9e9f99de347b7b453b606e27749e161cd01e943ea414a72fcdcc3d84b",
+      "restored": "60dba5510c7e97e45950dfdde833f376fb174d12fe94c7ad6b5277056c529739",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 9.90717,
+        "cpu": 9.881495
+      },
+      "decode": {
+        "wall": 9.964527,
+        "cpu": 9.951386
+      }
+    },
+    "V32": {
+      "bytes": 345296,
+      "archive": "96ca5dfb17c1a7f7ccd984123fda045d538d7ce651edad1325c4eb0538cf8b73",
+      "restored": "60dba5510c7e97e45950dfdde833f376fb174d12fe94c7ad6b5277056c529739",
+      "length": 481114,
+      "different_bytes": 0,
+      "cmp": 0,
+      "encode": {
+        "wall": 8.265189,
+        "cpu": 8.247618
+      },
+      "decode": {
+        "wall": 7.497344,
+        "cpu": 7.471998
+      }
+    }
+  }
+]
