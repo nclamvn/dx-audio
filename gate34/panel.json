@@ -1,0 +1,270 @@
+[
+  {
+    "id": "comedy",
+    "path": "Comedy/Busybody.mp3",
+    "rank": 0,
+    "url": "https://raw.githubusercontent.com/0lhi/FreePD/cf011c7016595833b550a88ff127f089188b25f8/Comedy/Busybody.mp3",
+    "sha256": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98",
+    "bytes": 1730266,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "86.400000",
+    "bit_rate": "160000",
+    "modes": {
+      "lr": 151,
+      "ms": 3449
+    },
+    "bitrates": [
+      160
+    ],
+    "prefix": 2266,
+    "suffix": 0,
+    "frames_hash": "26727bb9567545403f287589371922b7b6e2c26c9115b1cda8a561e5b4e6a640",
+    "title": "Busybody",
+    "license": "CC0-1.0",
+    "primary": true
+  },
+  {
+    "id": "electronic",
+    "path": "Electronic/Backbeat.mp3",
+    "rank": 0,
+    "url": "https://raw.githubusercontent.com/0lhi/FreePD/cf011c7016595833b550a88ff127f089188b25f8/Electronic/Backbeat.mp3",
+    "sha256": "576aa0268ab27ce486f9238df3845ce104c3e05bad015ea08048ba79e88ac79a",
+    "bytes": 1922353,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "duration": "46.213800",
+    "bit_rate": "320000",
+    "modes": {
+      "lr": 1769
+    },
+    "bitrates": [
+      320
+    ],
+    "prefix": 73801,
+    "suffix": 128,
+    "frames_hash": "a371f62df732541cd14c4f6d82edd87d4ca38cf64c2b8152df1754967a40a4c4",
+    "title": "Backbeat",
+    "license": "CC0-1.0",
+    "primary": true
+  },
+  {
+    "id": "epic",
+    "path": "Epic/Battle Ready.mp3",
+    "rank": 0,
+    "url": "https://raw.githubusercontent.com/0lhi/FreePD/cf011c7016595833b550a88ff127f089188b25f8/Epic/Battle%20Ready.mp3",
+    "sha256": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+    "bytes": 1556365,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "77.712000",
+    "bit_rate": "160000",
+    "modes": {
+      "lr": 404,
+      "ms": 2834
+    },
+    "bitrates": [
+      160
+    ],
+    "prefix": 2125,
+    "suffix": 0,
+    "frames_hash": "ebdbb195a7e4a6e21f5530d1ba94bfefc7922deba15573951379eeadfca408ef",
+    "title": "Battle Ready",
+    "license": "CC0-1.0",
+    "primary": true
+  },
+  {
+    "id": "horror",
+    "path": "Horror/Nightmare.mp3",
+    "rank": 0,
+    "url": "https://raw.githubusercontent.com/0lhi/FreePD/cf011c7016595833b550a88ff127f089188b25f8/Horror/Nightmare.mp3",
+    "sha256": "f400e7ad6e0e310ab170c0090a9323809189e3a6023a928c78bb85f4c350fce2",
+    "bytes": 1741902,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "duration": "54.726531",
+    "bit_rate": "249842",
+    "modes": {
+      "lr": 2096
+    },
+    "bitrates": [
+      96,
+      112,
+      128,
+      192,
+      224,
+      256,
+      320
+    ],
+    "prefix": 32778,
+    "suffix": 0,
+    "frames_hash": "f491e5399d0acc7ddd40c7ada2206766c33e4ecfacbe30229887adf7c1bb29db",
+    "title": "Nightmare",
+    "license": "CC0-1.0",
+    "primary": true
+  },
+  {
+    "id": "miscellaneous",
+    "path": "Miscellaneous/Dark Hallway.mp3",
+    "rank": 0,
+    "url": "https://raw.githubusercontent.com/0lhi/FreePD/cf011c7016595833b550a88ff127f089188b25f8/Miscellaneous/Dark%20Hallway.mp3",
+    "sha256": "d9a3286a4a8d1fef02d9d1a400a88f8f321d28e01e6ab7dfe07afbd4578c0c60",
+    "bytes": 1951631,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "duration": "46.942050",
+    "bit_rate": "320000",
+    "modes": {
+      "lr": 626,
+      "ms": 1171
+    },
+    "bitrates": [
+      320
+    ],
+    "prefix": 73949,
+    "suffix": 0,
+    "frames_hash": "848f24ab0854737cacc5e1b7d24131eb8574defa43d738cdb826abdc83ed2d9a",
+    "title": "Dark Hallway",
+    "license": "CC0-1.0",
+    "primary": true
+  },
+  {
+    "id": "romance",
+    "path": "Romance/Amazing Grace.mp3",
+    "rank": 0,
+    "url": "https://raw.githubusercontent.com/0lhi/FreePD/cf011c7016595833b550a88ff127f089188b25f8/Romance/Amazing%20Grace.mp3",
+    "sha256": "5e480f8a825f9edd49637ca492ce833f72c20ca787bf3fb74b53b5bf116b1fcf",
+    "bytes": 1833601,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "duration": "114.468625",
+    "bit_rate": "128000",
+    "modes": {
+      "lr": 1865,
+      "ms": 2517
+    },
+    "bitrates": [
+      128
+    ],
+    "prefix": 2103,
+    "suffix": 0,
+    "frames_hash": "ff7b02db93ebf8d1c03dc6f0beb349f255b13c8e4a7b6d544deccf28e3ad3301",
+    "title": "Amazing Grace",
+    "license": "CC0-1.0",
+    "primary": true
+  },
+  {
+    "id": "scoring",
+    "path": "Scoring/City Run.mp3",
+    "rank": 0,
+    "url": "https://raw.githubusercontent.com/0lhi/FreePD/cf011c7016595833b550a88ff127f089188b25f8/Scoring/City%20Run.mp3",
+    "sha256": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+    "bytes": 1484800,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "duration": "37.120000",
+    "bit_rate": "320000",
+    "modes": {
+      "lr": 1421
+    },
+    "bitrates": [
+      320
+    ],
+    "prefix": 0,
+    "suffix": 0,
+    "frames_hash": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+    "title": "City Run",
+    "license": "CC0-1.0",
+    "primary": true
+  },
+  {
+    "id": "upbeat",
+    "path": "Upbeat/And Just Like That.mp3",
+    "rank": 0,
+    "url": "https://raw.githubusercontent.com/0lhi/FreePD/cf011c7016595833b550a88ff127f089188b25f8/Upbeat/And%20Just%20Like%20That.mp3",
+    "sha256": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+    "bytes": 2287556,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "114.264000",
+    "bit_rate": "160000",
+    "modes": {
+      "lr": 400,
+      "ms": 4361
+    },
+    "bitrates": [
+      160
+    ],
+    "prefix": 2276,
+    "suffix": 0,
+    "frames_hash": "7450201d1655ba069d40faa5ae06901b9029674cf1633c0de6f0990ef195f34a",
+    "title": "And Just Like That",
+    "license": "CC0-1.0",
+    "primary": true
+  },
+  {
+    "id": "world",
+    "path": "World/Le Baguette.mp3",
+    "rank": 0,
+    "url": "https://raw.githubusercontent.com/0lhi/FreePD/cf011c7016595833b550a88ff127f089188b25f8/World/Le%20Baguette.mp3",
+    "sha256": "35962cd9dc3aaae76581f689b2fee70f52800d5919e34ce2d9a25c3bdbc02f73",
+    "bytes": 1931390,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "duration": "54.047347",
+    "bit_rate": "264660",
+    "modes": {
+      "ms": 373,
+      "lr": 1697
+    },
+    "bitrates": [
+      32,
+      128,
+      160,
+      192,
+      224,
+      256,
+      320
+    ],
+    "prefix": 143370,
+    "suffix": 0,
+    "frames_hash": "30cf31f01620254c0157564f575546aa77452dae2e2cec35e6f0f315e5785922",
+    "title": "Le Baguette",
+    "license": "CC0-1.0",
+    "primary": true
+  },
+  {
+    "id": "zoned",
+    "path": "Zoned/Strange-down-complex.mp3",
+    "rank": 0,
+    "url": "https://raw.githubusercontent.com/0lhi/FreePD/cf011c7016595833b550a88ff127f089188b25f8/Zoned/Strange-down-complex.mp3",
+    "sha256": "8887babdb8277fe66cb95029a01b8eef8fa632846607b6cc93e61a2e32399b64",
+    "bytes": 1419014,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "duration": "56.058792",
+    "bit_rate": "192000",
+    "modes": {
+      "lr": 2146
+    },
+    "bitrates": [
+      192
+    ],
+    "prefix": 73603,
+    "suffix": 0,
+    "frames_hash": "f60de2578682bbe3c865d316b0031e6d24208d7aadd9fe4090243666b9f896f5",
+    "title": "Strange-down-complex",
+    "license": "CC0-1.0",
+    "primary": true
+  }
+]
