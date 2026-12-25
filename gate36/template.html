@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DX-Audio · Nghiệm thu tiền kiểm V3.6</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f4;color:#142c28;font:16px/1.5 -apple-system,system-ui,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1040px;margin:auto;padding:30px 32px 65px}
+.row,header,footer,.tabs,.presets,.keys{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+header,footer,.row{justify-content:space-between}
+header{border-bottom:1px solid #cbd5ce;padding-bottom:18px}header span,footer,.mini,.metrics span,.keys{color:#476059;font-size:14px}
+header strong{font-size:17px;letter-spacing:-.02em}a,summary,output{color:#065d4b;text-underline-offset:3px}
+h1,h2,p{margin:0}h1{font-size:clamp(35px,4.6vw,52px);letter-spacing:-.05em;font-weight:640;line-height:1.09;margin:14px 0 18px;max-width:880px}
+h2{font-size:22px;letter-spacing:-.03em;line-height:1.26}p{max-width:865px;margin:12px 0}
+.hero{padding:32px 0 12px}.hero p{font-size:17px}.label{text-transform:uppercase;font-size:12px;letter-spacing:.08em;font-weight:680;color:#14614f}
+section{border:1px solid #d7e0d9;background:white;border-radius:17px;margin-top:17px;padding:25px 28px}
+section>:last-child{margin-bottom:0}.pill{color:#075641;background:#e6f4ed;padding:6px 10px;font-size:14px;border-radius:8px;font-weight:600}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.metrics div{border-top:1px solid #d1dad3;padding:12px 0 3px}
+.metrics strong{font-weight:620;display:block;font-size:clamp(24px,3.1vw,33px);letter-spacing:-.045em;line-height:1.24}
+.metrics div:first-child strong,.result b{color:#00604b}
+.radio{position:absolute;opacity:0}.tabs,.presets{gap:7px}
+button,.tabs label{background:transparent;font:inherit;font-weight:540;font-size:14px;border:1px solid #b2c5bb;padding:8px 15px;cursor:pointer;border-radius:30px;color:#103932}
+button{font-size:13px;padding:6px 12px}
+#main:checked~.tabs [for=main],#other:checked~.tabs [for=other]{background:#104b41;color:white;border-color:#104b41}
+#main:focus-visible~.tabs [for=main],#other:focus-visible~.tabs [for=other],button:focus-visible,summary:focus-visible{outline:3px solid #d88b3a}
+#main:checked~#p8,#other:checked~#p10{display:none}
+.experiment label{font-size:14px;color:#344d46}.experiment .row{margin-top:18px}output{font-size:20px;font-weight:650}
+input[type=range]{width:100%;cursor:pointer;accent-color:#075c4d;margin:4px 0 15px}
+.gauge,.track{position:relative;display:flex;background:#eef2ee;border-radius:3px;height:17px}
+.gauge{margin:26px 0 14px}.gauge div:first-child,.track div{background:#0c7160}.elastic,.track .tag{background:#b66d27}.gauge i,.track i{width:1px;background:#132b26;position:absolute;top:-5px;bottom:-5px}
+.keys span:before{content:"";width:10px;height:10px;display:inline-block;background:#0c7160;margin-right:6px}
+.keys span:nth-child(2):before{background:#b66d27}.keys span:last-child:before{background:#132b26;width:2px}
+.result{border-top:1px solid #e0e5df;padding-top:14px}.result b{font-size:24px;letter-spacing:-.025em}em{font-style:normal;font-weight:600;color:#086954}em.short{color:#933b16}
+.barrow{display:grid;grid-template-columns:265px 1fr 92px;gap:16px;font-size:15px;align-items:center;padding:10px 0;border-bottom:1px solid #edf0ed}.barrow b{text-align:right;font-weight:630}.track{height:12px}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600;font-size:15px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;font-size:14px;margin-top:12px}td,th{padding:9px 8px;border-bottom:1px solid #edf0ed}th{color:#536962}td:first-child,th:first-child{text-align:left;padding-left:0}
+footer{margin-top:26px;padding:10px 0}
+@media(max-width:740px){main{padding:16px 14px 48px}header span{font-size:12px}header{gap:6px}.hero{padding-top:23px}.hero p,body{font-size:15px}.tabs label{font-size:14px;padding:8px 13px}section{padding:19px 15px}.metrics{grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.metrics span,.mini{font-size:13px}.metrics strong{font-size:25px}h2{font-size:20px}.pill{font-size:12px}button{font-size:12px;padding:6px 9px}.presets{gap:5px}.keys{font-size:12px;gap:9px}.barrow{grid-template-columns:1fr 79px;gap:6px;font-size:14px}.track{grid-row:2;grid-column:1/-1;height:9px}.barrow b{grid-row:1;grid-column:2}.result{gap:6px}table{font-size:13px}footer{display:grid}}
+@media print{#p10,#p8{display:block!important}.tabs,.presets,.radio,input{display:none}body{background:white}section{break-inside:avoid}*{print-color-adjust:exact}}
+</style></head>
+<body><main>
+<header><strong>DX-Audio / V3.6</strong><span>Tiền kiểm &nbsp; · &nbsp; 25.12.2026</span></header>
+<div class="hero"><div class="label">Mốc V3.3 &nbsp; / &nbsp; MP3 nguyên tệp</div>
+<h1>Ước tính tiết kiệm thêm 1,40 triệu bit trên 10 bản thu</h1>
+<p>Ước lượng vượt mục tiêu 1.032.944 bit ở nhóm chính. Nhóm đối chiếu cũng vượt ngưỡng theo tỷ lệ. Cả hai nhóm đều cần một phần lợi ích từ dữ liệu đầu và cuối tệp.</p>
+<p class="mini">Chưa viết bộ nén V3.6. Dung lượng và tốc độ thực tế cần được kiểm chứng ở bước tiếp theo.</p></div>
+<input class="radio" type="radio" id="main" name="view" checked><input class="radio" type="radio" id="other" name="view">
+<div class="tabs"><label for="main">10 bài chính</label><label for="other">8 bài đối chiếu</label></div>
+<!--panels-->
+<section><h2>Phạm vi nghiệm thu</h2>
+<p>Giữ nguyên phần hệ số có dấu giới hạn độ lớn ở 15. Đo riêng 32 trường còn lại, kể cả bit mở rộng. Mỗi tệp bắt đầu với lịch sử trống. Mô hình chỉ dùng thông tin sẵn có trước quyết định tiếp theo.</p>
+<p>18 kho V3.3 tái lập khớp từng byte. Đã giải nén và đối chiếu 28.601.795 byte MP3 gốc. Phép tính tuần tự khớp tất cả 576 dòng số liệu với sai lệch dưới 0,000001 bit mỗi dòng.</p>
+<p class="mini">Cả hai nhóm đều thuộc kho FreePD và đã được dùng trong V3.5. Chưa kiểm tra khả năng khái quát sang nguồn mới. Tệp Dance of the Tuba Plum Fairy được giữ nguyên dù FFmpeg từng cảnh báo khi đọc.</p>
+</section>
+<footer><a href="https://github.com/nclamvn/dx-audio/tree/research/gate-v3.6/gate36">Mã nguồn và biên bản</a><a href="https://github.com/nclamvn/dx-audio/blob/research/gate-v3.6/gate36/LOCK.md">Cách đo</a><a href="https://github.com/nclamvn/dx-audio/blob/research/gate-v3.6/gate36/scores.csv">576 dòng kết quả</a></footer>
+</main>
+<script>
+const fmt=(v,d=0)=>new Intl.NumberFormat("vi-VN",{maximumFractionDigits:d}).format(v);
+for(const box of document.querySelectorAll(".experiment")){
+ const slider=box.querySelector("input"),base=Number(box.dataset.base),tags=Number(box.dataset.tag),goal=Number(box.dataset.goal);
+ function show(){
+ const w=Number(slider.value),net=base+tags*w/100,extra=net-goal,notice=box.querySelector("em");
+ box.querySelector("output").textContent=fmt(w,1)+"%";
+ box.querySelector(".elastic").style.width=(tags*w/(base+tags))+"%";
+ box.querySelector(".result b").textContent=fmt(net)+" bit";
+ notice.classList.toggle("short",extra<0);
+ notice.textContent=(extra<0?"Thiếu ":"Dư ")+fmt(Math.abs(extra))+" bit";
+ }
+ slider.addEventListener("input",show);
+ for(const btn of box.querySelectorAll("button"))btn.addEventListener("click",()=>{slider.value=btn.dataset.set;show();});
+ show();
+}
+</script>
+</body></html>
