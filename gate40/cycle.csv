@@ -1,0 +1,3 @@
+sample,input_bytes,causal_gain_bits,estimated_net_bits,screen,trial_bytes,chosen_bytes,wrong_bytes,rejected_damage
+cycle,16384,131054.64608240525,130926.64608240525,try,22,22,0,3
+xorshift32,16384,-3.4513473001402279,-131.45134730014024,keep,16617,16384,0,3

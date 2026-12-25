@@ -1,0 +1,119 @@
+{
+  "gate": "4.0",
+  "scope": "regression",
+  "reference_manifest": "20a1080d7a910d341f764b0e3bb81781bd7db831f5c8fdbf44f32b040677b5c8",
+  "files": 18,
+  "original_bytes": 28601795,
+  "differing_bytes": 0,
+  "verified_trace_digests": 18,
+  "observed_sha256": "8c05feb026bcfd5bf1f31e7935de3ab6d6e35d29c9730a131d869e2031be2b78",
+  "symbols": 24747209,
+  "rows": 576,
+  "scores_sha256": "99820a2a34e57fdbe64178e481cce33e45e169fa10d9f475b36049e494370b4e",
+  "csv_identical": true,
+  "max_cell_error_bits": 0.0,
+  "primary": {
+    "symbols": 17199330,
+    "estimated_net_bits": 1399455.1498473678,
+    "error_bits": 0.0,
+    "files": [
+      {
+        "id": "comedy",
+        "estimated_net_bits": 85045.64898249148,
+        "error_bits": 0.0
+      },
+      {
+        "id": "electronic",
+        "estimated_net_bits": 247628.16581538247,
+        "error_bits": 0.0
+      },
+      {
+        "id": "epic",
+        "estimated_net_bits": 97154.33236646716,
+        "error_bits": 0.0
+      },
+      {
+        "id": "horror",
+        "estimated_net_bits": 130492.58463685922,
+        "error_bits": 0.0
+      },
+      {
+        "id": "miscellaneous",
+        "estimated_net_bits": 194732.70881408599,
+        "error_bits": 0.0
+      },
+      {
+        "id": "romance",
+        "estimated_net_bits": 141368.03722354208,
+        "error_bits": 0.0
+      },
+      {
+        "id": "scoring",
+        "estimated_net_bits": 37276.816142014206,
+        "error_bits": 0.0
+      },
+      {
+        "id": "upbeat",
+        "estimated_net_bits": 134019.47883477082,
+        "error_bits": 0.0
+      },
+      {
+        "id": "world",
+        "estimated_net_bits": 95901.80266678012,
+        "error_bits": 0.0
+      },
+      {
+        "id": "zoned",
+        "estimated_net_bits": 235835.5743649743,
+        "error_bits": 0.0
+      }
+    ]
+  },
+  "secondary": {
+    "symbols": 7547879,
+    "estimated_net_bits": 716817.4939744454,
+    "error_bits": 0.0,
+    "files": [
+      {
+        "id": "new-comedy",
+        "estimated_net_bits": 87520.99756786643,
+        "error_bits": 0.0
+      },
+      {
+        "id": "new-epic",
+        "estimated_net_bits": 135798.48084454917,
+        "error_bits": 0.0
+      },
+      {
+        "id": "new-horror",
+        "estimated_net_bits": 51364.0226353656,
+        "error_bits": 0.0
+      },
+      {
+        "id": "new-miscellaneous",
+        "estimated_net_bits": 77293.40708538768,
+        "error_bits": 0.0
+      },
+      {
+        "id": "new-romance",
+        "estimated_net_bits": 164390.55220149164,
+        "error_bits": 0.0
+      },
+      {
+        "id": "new-scoring",
+        "estimated_net_bits": 64665.60323321496,
+        "error_bits": 0.0
+      },
+      {
+        "id": "new-world",
+        "estimated_net_bits": 55908.8268446192,
+        "error_bits": 0.0
+      },
+      {
+        "id": "new-zoned",
+        "estimated_net_bits": 79875.60356195076,
+        "error_bits": 0.0
+      }
+    ]
+  }
+}
