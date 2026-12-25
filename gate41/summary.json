@@ -1,0 +1,117 @@
+{
+  "gate": "4.1",
+  "locked_files": 39,
+  "byte_mismatches": 0,
+  "kodak": {
+    "files": 24,
+    "supported": 24,
+    "original": 2190039,
+    "pack": 1740942,
+    "flat": 1839988,
+    "jxl": 1874675,
+    "zstd": 2185273,
+    "zstd_before_bypass": 2185458,
+    "saved_bytes": 449097,
+    "saved_pct": 20.506347,
+    "gain_vs_jxl_pct": 7.133663,
+    "wins_vs_jxl": 24,
+    "spatial_gain_bytes": 99046,
+    "spatial_gain_pct": 5.38297,
+    "original_scan": 2175039,
+    "coded_scan": 1728702,
+    "scan_saving": 446337,
+    "saved_outside_scan": 2760,
+    "coverage_pass": true,
+    "value_pass": true,
+    "competitive_pass": true
+  },
+  "exif": {
+    "files": 15,
+    "supported": 15,
+    "original": 1332937,
+    "pack": 1050082,
+    "flat": 1113804,
+    "jxl": 1131225,
+    "zstd": 1306366,
+    "zstd_before_bypass": 1306366,
+    "saved_bytes": 282855,
+    "saved_pct": 21.220433,
+    "gain_vs_jxl_pct": 7.17302,
+    "wins_vs_jxl": 15,
+    "spatial_gain_bytes": 63722,
+    "spatial_gain_pct": 5.721114,
+    "original_scan": 1188537,
+    "coded_scan": 930142,
+    "scan_saving": 258395,
+    "saved_outside_scan": 24460,
+    "coverage_pass": true,
+    "value_pass": true,
+    "competitive_pass": true
+  },
+  "all": {
+    "files": 39,
+    "supported": 39,
+    "original": 3522976,
+    "pack": 2791024,
+    "flat": 2953792,
+    "jxl": 3005900,
+    "zstd": 3491639,
+    "zstd_before_bypass": 3491824,
+    "saved_bytes": 731952,
+    "saved_pct": 20.776525,
+    "gain_vs_jxl_pct": 7.148475,
+    "wins_vs_jxl": 39,
+    "spatial_gain_bytes": 162768,
+    "spatial_gain_pct": 5.510476,
+    "original_scan": 3363576,
+    "coded_scan": 2658844,
+    "scan_saving": 704732,
+    "saved_outside_scan": 27220,
+    "coverage_pass": true,
+    "value_pass": true,
+    "competitive_pass": true
+  },
+  "exploratory": {
+    "files": 6,
+    "original": 1140197,
+    "pack": 915520,
+    "jxl": 973563,
+    "saved_pct": 19.705104,
+    "gain_vs_jxl_pct": 5.961915
+  },
+  "native_cpu_s": [
+    {
+      "pack_enc": 25.078172,
+      "pack_dec": 23.647473,
+      "jxl_enc": 17.607037,
+      "jxl_dec": 0.764492
+    },
+    {
+      "pack_enc": 23.587583,
+      "pack_dec": 21.700643,
+      "jxl_enc": 16.095518,
+      "jxl_dec": 0.739821
+    },
+    {
+      "pack_enc": 22.9488,
+      "pack_dec": 21.366623,
+      "jxl_enc": 16.077105,
+      "jxl_dec": 0.716368
+    }
+  ],
+  "median_cpu_s": {
+    "pack_enc": 23.587583,
+    "pack_dec": 21.700643,
+    "jxl_enc": 16.095518,
+    "jxl_dec": 0.739821
+  },
+  "ratio_to_jxl": {
+    "enc": 1.4655,
+    "dec": 29.3323
+  },
+  "decisions": {
+    "coverage_pass": true,
+    "value_pass": true,
+    "competitive_pass": true
+  }
+}
