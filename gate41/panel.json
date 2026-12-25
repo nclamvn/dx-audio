@@ -1,0 +1,314 @@
+[
+  {
+    "id": "kodak-01",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/01.png",
+    "input_sha256": "a56e27cbf5f843c048b6af1d6e090760e9c92fadba88b7dee0205918a37523bd",
+    "jpeg_sha256": "2e130eb47a1559cfa0dadba5c81da108aecc2ad345026f4485fff8f526a5aa95",
+    "size": 124262
+  },
+  {
+    "id": "kodak-02",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/02.png",
+    "input_sha256": "4f4b74a79237e311d72cad958237b5f7088d8bce1c82305ebefe1a70e3022dfd",
+    "jpeg_sha256": "ff0d24fe98a2176be3d2bee4033b404223d35c170d8c28d85895abe595e65701",
+    "size": 76931
+  },
+  {
+    "id": "kodak-03",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/03.png",
+    "input_sha256": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db",
+    "jpeg_sha256": "781495e0ee5b3c2d6b504259a2638510ca6064f05addee2538090109c375eb40",
+    "size": 61911
+  },
+  {
+    "id": "kodak-04",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/04.png",
+    "input_sha256": "e3b946107c5d3441c022f678d0c3caf1e224d81b1604ba840a4f88e562de61aa",
+    "jpeg_sha256": "bb30e9eee5fd259da7544e38dba8d00c4f363b0388293238d879bf877c7cadd9",
+    "size": 79245
+  },
+  {
+    "id": "kodak-05",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/05.png",
+    "input_sha256": "10349e963c5c813d327852f82c1795fa4148d69fedffc4c589bee458e3ac3d53",
+    "jpeg_sha256": "5ddb325c28c4ea92c78c8e15b8bee595277252ab07ade01ac18c733c58f6d51d",
+    "size": 132857
+  },
+  {
+    "id": "kodak-06",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/06.png",
+    "input_sha256": "363510303b715d4cbc384e1ce227e466b613a09e1b71ae985882bf8e7fbd9b18",
+    "jpeg_sha256": "6c3051fcdc3c5d90a91911176ce46d2cf8dce367a8f59117db086b339e9087d4",
+    "size": 99303
+  },
+  {
+    "id": "kodak-07",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/07.png",
+    "input_sha256": "b77d3f006f42414bb242222e0482e750c0fb9e5ee8d4bed2f6f11c5605fe54a4",
+    "jpeg_sha256": "993fab7975dab908769591f0c4d2d9cd87c8fcf8699f4247dcf603af5f6a8cd9",
+    "size": 73035
+  },
+  {
+    "id": "kodak-08",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/08.png",
+    "input_sha256": "ba23983c76b4832ee0e8af0592664756841a16779acd69f792e268fb6d13d6e7",
+    "jpeg_sha256": "a8b32e655ef7ce357351ae27262c641d2be0cad45e190e0badaf453798f1797b",
+    "size": 134244
+  },
+  {
+    "id": "kodak-09",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/09.png",
+    "input_sha256": "6a4361c2fc194feb4edaa9f9a4a0620fb9943e460ac7fdf037fb0f6dd6607a7d",
+    "jpeg_sha256": "fa4dcbadf35323fad9a669075d8b203707eb70329252ec81a08aa857a9c83741",
+    "size": 66294
+  },
+  {
+    "id": "kodak-10",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/10.png",
+    "input_sha256": "9dfb70f5867c29ff9ed6313683f19b3d867849e40fbc0c4c54a4a89df341cf23",
+    "jpeg_sha256": "a4b6a9ad059b335d392c292ff1c7f588f34cb7e4c5ce8558f9199cbb00bdd932",
+    "size": 72631
+  },
+  {
+    "id": "kodak-11",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/11.png",
+    "input_sha256": "7936814b58b5387fce2e4e2488b4ec830dadd95fa9520f358ddb30990b50f2b6",
+    "jpeg_sha256": "820d212df7610d4c8902ed50a3d13738d163ed5f075e1e298638329fd877f31b",
+    "size": 93249
+  },
+  {
+    "id": "kodak-12",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/12.png",
+    "input_sha256": "d78c37c2f04f23761ed2367dd77e2db584ddd4c3950833fecf89f199a8126980",
+    "jpeg_sha256": "97854983bb7fa7d08c24408aa1b0b799a531d395a8f14e5bd7598f6eaaa61650",
+    "size": 68378
+  },
+  {
+    "id": "kodak-13",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/13.png",
+    "input_sha256": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08",
+    "jpeg_sha256": "c8f4d8df78edf034c101416d95f9c2e4f553b00918aa24b97a0d9ef3a3a0c28e",
+    "size": 152661
+  },
+  {
+    "id": "kodak-14",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/14.png",
+    "input_sha256": "55a94550ff18f3246c4074fd32b77b0c74447c26b6ad274d564d999c0450ba6e",
+    "jpeg_sha256": "ec52f9558f6ec0274e70a081c1256c57f7626697ab43d0e482af338ff4178cdd",
+    "size": 113875
+  },
+  {
+    "id": "kodak-15",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/15.png",
+    "input_sha256": "7538cbb80cb9103606c48b806eae57d56c885c7f90b9b3be70a41160f9cbb683",
+    "jpeg_sha256": "6b4606c7d70b3d6003265d0a8b6e62dfddbf4cf0b65f65d663e22dfea334ad16",
+    "size": 72273
+  },
+  {
+    "id": "kodak-16",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/16.png",
+    "input_sha256": "a89c7268ccd4718ba424a99fc4643c572cf692ca6eae887185ceb4e9f11d2e54",
+    "jpeg_sha256": "ccc630fec3a2716cabebd37795540e774a051524f4d0a8b345ac1e24b184109b",
+    "size": 77646
+  },
+  {
+    "id": "kodak-17",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/17.png",
+    "input_sha256": "37afcc89fbdcb76d9518e04b2fc011027e2f4cd14b3b2f83cefd721641a47c5b",
+    "jpeg_sha256": "61a4870158839f6e2e149b7d34c04c0d1a2d583b87c92765dec004095d6bd5d5",
+    "size": 77670
+  },
+  {
+    "id": "kodak-18",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/18.png",
+    "input_sha256": "1a9258c365988961d87a0598725b609139c303ad48a5aad6c503c3b1a87849aa",
+    "jpeg_sha256": "d0ce9130de613e8e0a09bcbc01357f860b38fe9d2e18b4eb8f829e5a9896a0e0",
+    "size": 112155
+  },
+  {
+    "id": "kodak-19",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/19.png",
+    "input_sha256": "b7450b264b1b0a411390d8931b112c27905a992520fc90569dc4b920aa32bbdc",
+    "jpeg_sha256": "2a25e1b2775d6494cd05fd09558bc93d67a15f3e21f985c2447f997d14f007fa",
+    "size": 88936
+  },
+  {
+    "id": "kodak-20",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/20.png",
+    "input_sha256": "3b46c71e3b92a563820ba32936be8330c586c41f938efd94be938386aae4328a",
+    "jpeg_sha256": "0f69dc939b8afa338453b4940241a27180d95be0b6cefb7b5de849ed1a85da8c",
+    "size": 61591
+  },
+  {
+    "id": "kodak-21",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/21.png",
+    "input_sha256": "ac958597c82073f6bb65129c68f72b651db5b9efd82e11547d07350214bc268b",
+    "jpeg_sha256": "ce003f227da46076dfcf5d095eda0e80e322fc5a5c0f6c5c553444fa4397bffe",
+    "size": 90579
+  },
+  {
+    "id": "kodak-22",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/22.png",
+    "input_sha256": "1cee58eb1f2d9c7ebb254d208a03c783ce6cf2c4d8c2cf45e235dd23b4ce1b29",
+    "jpeg_sha256": "b4eadad740469effd4c2cf9dc6e53f1a703c37e1f44e0d96d8cf43636c518812",
+    "size": 93383
+  },
+  {
+    "id": "kodak-23",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/23.png",
+    "input_sha256": "e3111a2fd4da24af15d6459ef9eacfe54106b38e27b4a21821b75c3f5d2d5baf",
+    "jpeg_sha256": "da79a384acb7c5c574e417190691f5ed3b91dfee42d5d26d495fc79592853385",
+    "size": 58733
+  },
+  {
+    "id": "kodak-24",
+    "panel": "kodak",
+    "path": "PhotoCD_PCD0992/24.png",
+    "input_sha256": "1071c68372cc5a01435c2c225a5cf7d4bb803846ec08bb6b3d6721b156d7cb96",
+    "jpeg_sha256": "8063299d1cb10994a8cdb32c209b601a07f2fb93b1f801f1dbe528873fc576a9",
+    "size": 108197
+  },
+  {
+    "id": "exif-canon-ixus",
+    "panel": "exif",
+    "path": "jpg/exif-org/canon-ixus.jpg",
+    "input_sha256": "b2d085bdb261cb2c56d8ba10d79175e38c0acd0d429afe19a4610eddee3b06fe",
+    "jpeg_sha256": "b2d085bdb261cb2c56d8ba10d79175e38c0acd0d429afe19a4610eddee3b06fe",
+    "size": 128037
+  },
+  {
+    "id": "exif-fujifilm-dx10",
+    "panel": "exif",
+    "path": "jpg/exif-org/fujifilm-dx10.jpg",
+    "input_sha256": "7d6f8f7450f12bd768384a9cae66a9cc0f626cea023431614d967f34150def0d",
+    "jpeg_sha256": "7d6f8f7450f12bd768384a9cae66a9cc0f626cea023431614d967f34150def0d",
+    "size": 133074
+  },
+  {
+    "id": "exif-fujifilm-finepix40i",
+    "panel": "exif",
+    "path": "jpg/exif-org/fujifilm-finepix40i.jpg",
+    "input_sha256": "722fa6b893b01d5970d9b0761df6ee97bcee28fcd5b8e78d761738058c6b7822",
+    "jpeg_sha256": "722fa6b893b01d5970d9b0761df6ee97bcee28fcd5b8e78d761738058c6b7822",
+    "size": 43183
+  },
+  {
+    "id": "exif-fujifilm-mx1700",
+    "panel": "exif",
+    "path": "jpg/exif-org/fujifilm-mx1700.jpg",
+    "input_sha256": "f45a5d2c1c5f3ae55254239c02b569c01dd3926a64e08d4a141ce4dbff637856",
+    "jpeg_sha256": "f45a5d2c1c5f3ae55254239c02b569c01dd3926a64e08d4a141ce4dbff637856",
+    "size": 100227
+  },
+  {
+    "id": "exif-kodak-dc210",
+    "panel": "exif",
+    "path": "jpg/exif-org/kodak-dc210.jpg",
+    "input_sha256": "6da5cfdcbd2d462220da5ac1c4e0df32c61f078efe92c777036cf629fe791ad5",
+    "jpeg_sha256": "6da5cfdcbd2d462220da5ac1c4e0df32c61f078efe92c777036cf629fe791ad5",
+    "size": 79837
+  },
+  {
+    "id": "exif-kodak-dc240",
+    "panel": "exif",
+    "path": "jpg/exif-org/kodak-dc240.jpg",
+    "input_sha256": "6dcac4b77b55a9f5e5c0486c1f28b8b2eb65b292d3c43499cdde47ef11d367a4",
+    "jpeg_sha256": "6dcac4b77b55a9f5e5c0486c1f28b8b2eb65b292d3c43499cdde47ef11d367a4",
+    "size": 81901
+  },
+  {
+    "id": "exif-nikon-e950",
+    "panel": "exif",
+    "path": "jpg/exif-org/nikon-e950.jpg",
+    "input_sha256": "7920518dec63a63074ca8e1861b61f69be687b3dd0caa3eb65cdaac4c4f43fd0",
+    "jpeg_sha256": "7920518dec63a63074ca8e1861b61f69be687b3dd0caa3eb65cdaac4c4f43fd0",
+    "size": 164151
+  },
+  {
+    "id": "exif-olympus-c960",
+    "panel": "exif",
+    "path": "jpg/exif-org/olympus-c960.jpg",
+    "input_sha256": "325671969a8059d2ad0036e2db8476262592add0ca5174c260fa03e9e455809d",
+    "jpeg_sha256": "325671969a8059d2ad0036e2db8476262592add0ca5174c260fa03e9e455809d",
+    "size": 87599
+  },
+  {
+    "id": "exif-olympus-d320l",
+    "panel": "exif",
+    "path": "jpg/exif-org/olympus-d320l.jpg",
+    "input_sha256": "6a41599dc31c73e8a9c896e2669ecfb2b03a74be04fac0dd9371ed457e50a762",
+    "jpeg_sha256": "6a41599dc31c73e8a9c896e2669ecfb2b03a74be04fac0dd9371ed457e50a762",
+    "size": 61264
+  },
+  {
+    "id": "exif-ricoh-rdc5300",
+    "panel": "exif",
+    "path": "jpg/exif-org/ricoh-rdc5300.jpg",
+    "input_sha256": "16182006e2f82e60f11e0bad3964cac539bba4e58d14a3152bfe5aeb1907ab19",
+    "jpeg_sha256": "16182006e2f82e60f11e0bad3964cac539bba4e58d14a3152bfe5aeb1907ab19",
+    "size": 87626
+  },
+  {
+    "id": "exif-sanyo-vpcg250",
+    "panel": "exif",
+    "path": "jpg/exif-org/sanyo-vpcg250.jpg",
+    "input_sha256": "4723c892d4d3c200074f3a8a437b0d3e62e631e140b68e2386a54c45f0da2566",
+    "jpeg_sha256": "4723c892d4d3c200074f3a8a437b0d3e62e631e140b68e2386a54c45f0da2566",
+    "size": 62096
+  },
+  {
+    "id": "exif-sanyo-vpcsx550",
+    "panel": "exif",
+    "path": "jpg/exif-org/sanyo-vpcsx550.jpg",
+    "input_sha256": "74401cc6e0b6bdb03b7d3a1c99a0ba3b4dd5b3ac9b7728a38f6fb3607f3360ea",
+    "jpeg_sha256": "74401cc6e0b6bdb03b7d3a1c99a0ba3b4dd5b3ac9b7728a38f6fb3607f3360ea",
+    "size": 102448
+  },
+  {
+    "id": "exif-sony-cybershot",
+    "panel": "exif",
+    "path": "jpg/exif-org/sony-cybershot.jpg",
+    "input_sha256": "0e69b12f261907dc9fcfb89082a6a61948db849d836673017a7e972d49184404",
+    "jpeg_sha256": "0e69b12f261907dc9fcfb89082a6a61948db849d836673017a7e972d49184404",
+    "size": 63643
+  },
+  {
+    "id": "exif-sony-d700",
+    "panel": "exif",
+    "path": "jpg/exif-org/sony-d700.jpg",
+    "input_sha256": "8ff0028190b36a6c4af79989b248dd5e949d289d32c5f0e005be2db45d363c98",
+    "jpeg_sha256": "8ff0028190b36a6c4af79989b248dd5e949d289d32c5f0e005be2db45d363c98",
+    "size": 79446
+  },
+  {
+    "id": "exif-sony-powershota5",
+    "panel": "exif",
+    "path": "jpg/exif-org/sony-powershota5.jpg",
+    "input_sha256": "608c6c0a57205c42ca4169b5574823ed1c05e4e636a038cda64b6ef18ae5d274",
+    "jpeg_sha256": "608c6c0a57205c42ca4169b5574823ed1c05e4e636a038cda64b6ef18ae5d274",
+    "size": 58405
+  }
+]
