@@ -1,0 +1,3242 @@
+[
+  {
+    "id": "comedy",
+    "input": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98",
+    "archive": "a48751f46b43327d95d4a6b9bc4324347ecb0310ea83715f2f1ed9a4c5a37462",
+    "restored": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "eed11cf1dcbe0adc55c7ea4dd400c740614d80583406dc6cc4dc7a3d15d92c67",
+    "steps": 14590782,
+    "bits": 11183313.95375138,
+    "peak": 65536,
+    "scales": 897281889616,
+    "fields": {
+      "core": {
+        "symbols": 13669616,
+        "steps": 13669616,
+        "bits": 9922233.504676335
+      },
+      "id3_head": {
+        "symbols": 2267,
+        "steps": 2325,
+        "bits": 3399.079072302582
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "switching_run": {
+        "symbols": 749,
+        "steps": 846,
+        "bits": 1232.611550397489
+      },
+      "block_type": {
+        "symbols": 608,
+        "steps": 615,
+        "bits": 46.538028515988
+      },
+      "global_gain": {
+        "symbols": 14400,
+        "steps": 14448,
+        "bits": 53434.1282354878
+      },
+      "slength": {
+        "symbols": 14400,
+        "steps": 14910,
+        "bits": 11683.818841831619
+      },
+      "stereo_ms": {
+        "symbols": 3600,
+        "steps": 3600,
+        "bits": 855.574071529727
+      },
+      "big_pairs": {
+        "symbols": 14400,
+        "steps": 14781,
+        "bits": 94007.64167745016
+      },
+      "region0": {
+        "symbols": 13184,
+        "steps": 13300,
+        "bits": 1396.112566939801
+      },
+      "region1": {
+        "symbols": 13184,
+        "steps": 13236,
+        "bits": 865.504125063072
+      },
+      "huff0": {
+        "symbols": 14400,
+        "steps": 15148,
+        "bits": 25984.720977559617
+      },
+      "huff1": {
+        "symbols": 14400,
+        "steps": 14883,
+        "bits": 26182.90969580417
+      },
+      "huff2": {
+        "symbols": 13184,
+        "steps": 13969,
+        "bits": 42911.47811698966
+      },
+      "count1_table": {
+        "symbols": 14400,
+        "steps": 14400,
+        "bits": 9356.418934624468
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 14400,
+        "steps": 14400,
+        "bits": 138.427070612069
+      },
+      "coarse_sf": {
+        "symbols": 14400,
+        "steps": 14400,
+        "bits": 4484.661305377197
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 115324,
+        "steps": 117371,
+        "bits": 112172.79170306005
+      },
+      "sf_short": {
+        "symbols": 3546,
+        "steps": 4136,
+        "bits": 4447.464116626412
+      },
+      "sv_bound": {
+        "symbols": 14400,
+        "steps": 16583,
+        "bits": 57108.90028241367
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 146433,
+        "steps": 147649,
+        "bits": 369494.1673322837
+      },
+      "ext_tail": {
+        "symbols": 436306,
+        "steps": 436306,
+        "bits": 430526.42215933226
+      },
+      "ancillary_bit": {
+        "symbols": 4,
+        "steps": 4,
+        "bits": 4.0
+      },
+      "stuff_length": {
+        "symbols": 14400,
+        "steps": 14402,
+        "bits": 67.47736051922
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 3599,
+        "steps": 3603,
+        "bits": 45.190056648287
+      },
+      "predict_aux": {
+        "symbols": 3600,
+        "steps": 3600,
+        "bits": 30.124201414274
+      },
+      "ext_cross": {
+        "symbols": 12251,
+        "steps": 12251,
+        "bits": 11204.287592859435
+      }
+    }
+  },
+  {
+    "id": "electronic",
+    "input": "576aa0268ab27ce486f9238df3845ce104c3e05bad015ea08048ba79e88ac79a",
+    "archive": "db05a7dee5a81582dc1518ae7e4597a64433d834ed2a130d4373e8d71acc5669",
+    "restored": "576aa0268ab27ce486f9238df3845ce104c3e05bad015ea08048ba79e88ac79a",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "587d6a4a31fffdf1262872e0680c9ae7d0b6410523460271bea4951255a125c2",
+    "steps": 16280520,
+    "bits": 6745772.136285394,
+    "peak": 65536,
+    "scales": 707460348950,
+    "fields": {
+      "core": {
+        "symbols": 10563119,
+        "steps": 10563119,
+        "bits": 5587816.772444177
+      },
+      "id3_head": {
+        "symbols": 73802,
+        "steps": 74367,
+        "bits": 401330.83900183527
+      },
+      "id3_tail": {
+        "symbols": 129,
+        "steps": 149,
+        "bits": 428.962164377505
+      },
+      "padding_run": {
+        "symbols": 363,
+        "steps": 375,
+        "bits": 200.571703227553
+      },
+      "switching_run": {
+        "symbols": 309,
+        "steps": 379,
+        "bits": 681.884698361741
+      },
+      "block_type": {
+        "symbols": 286,
+        "steps": 292,
+        "bits": 26.27038202429
+      },
+      "global_gain": {
+        "symbols": 7076,
+        "steps": 7103,
+        "bits": 20927.132716984892
+      },
+      "slength": {
+        "symbols": 7076,
+        "steps": 7331,
+        "bits": 6773.056788116618
+      },
+      "stereo_ms": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "big_pairs": {
+        "symbols": 7076,
+        "steps": 7552,
+        "bits": 47762.38497873221
+      },
+      "region0": {
+        "symbols": 6504,
+        "steps": 6628,
+        "bits": 1170.505289764419
+      },
+      "region1": {
+        "symbols": 6504,
+        "steps": 6557,
+        "bits": 761.164222906024
+      },
+      "huff0": {
+        "symbols": 7076,
+        "steps": 7447,
+        "bits": 12831.228433434248
+      },
+      "huff1": {
+        "symbols": 7076,
+        "steps": 7394,
+        "bits": 14298.260667876375
+      },
+      "huff2": {
+        "symbols": 6504,
+        "steps": 6971,
+        "bits": 17711.751205301123
+      },
+      "count1_table": {
+        "symbols": 7076,
+        "steps": 7076,
+        "bits": 7074.627861529172
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 7076,
+        "steps": 7076,
+        "bits": 1366.620653977176
+      },
+      "coarse_sf": {
+        "symbols": 7076,
+        "steps": 7076,
+        "bits": 2583.504242842481
+      },
+      "subblock_gain": {
+        "symbols": 1716,
+        "steps": 1721,
+        "bits": 30.583036374896
+      },
+      "sf_long": {
+        "symbols": 143724,
+        "steps": 148365,
+        "bits": 193935.97559711852
+      },
+      "sf_short": {
+        "symbols": 8208,
+        "steps": 12260,
+        "bits": 26402.34160687032
+      },
+      "sv_bound": {
+        "symbols": 7076,
+        "steps": 7757,
+        "bits": 22824.093666317047
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 56395,
+        "steps": 56840,
+        "bits": 135130.194754684
+      },
+      "ext_tail": {
+        "symbols": 95985,
+        "steps": 95985,
+        "bits": 93636.2015603531
+      },
+      "ancillary_bit": {
+        "symbols": 2,
+        "steps": 2,
+        "bits": 2.0
+      },
+      "stuff_length": {
+        "symbols": 320787,
+        "steps": 323302,
+        "bits": 41089.75999821052
+      },
+      "stuff_bit": {
+        "symbols": 4723898,
+        "steps": 4723898,
+        "bits": 18515.92141648054
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "predict_aux": {
+        "symbols": 1769,
+        "steps": 1769,
+        "bits": 22.947820875346
+      },
+      "ext_cross": {
+        "symbols": 191729,
+        "steps": 191729,
+        "bits": 90436.5793776474
+      }
+    }
+  },
+  {
+    "id": "epic",
+    "input": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+    "archive": "3710fa206979b7242d01524689b0b3ff5f5143a8f23e7b63581423ffa272c719",
+    "restored": "b836e4de121d86f04d9817907490888374648d21ee9ffb0bc2086a4c39306eb6",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "38d4e1e1015c6691fd12ce1bc9f51395e55f4238ea6f51e63b678d0e4d4d05b3",
+    "steps": 12946233,
+    "bits": 10077655.458825856,
+    "peak": 65536,
+    "scales": 787616788052,
+    "fields": {
+      "core": {
+        "symbols": 11907992,
+        "steps": 11907992,
+        "bits": 8690658.759861704
+      },
+      "id3_head": {
+        "symbols": 2126,
+        "steps": 2173,
+        "bits": 2359.134268407807
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "switching_run": {
+        "symbols": 749,
+        "steps": 933,
+        "bits": 2398.341319196084
+      },
+      "block_type": {
+        "symbols": 1039,
+        "steps": 1046,
+        "bits": 162.8013660905
+      },
+      "global_gain": {
+        "symbols": 12952,
+        "steps": 13006,
+        "bits": 52540.65821569854
+      },
+      "slength": {
+        "symbols": 12952,
+        "steps": 13798,
+        "bits": 15101.465615034658
+      },
+      "stereo_ms": {
+        "symbols": 3238,
+        "steps": 3238,
+        "bits": 902.942623925876
+      },
+      "big_pairs": {
+        "symbols": 12952,
+        "steps": 13350,
+        "bits": 89046.96970810439
+      },
+      "region0": {
+        "symbols": 10874,
+        "steps": 11022,
+        "bits": 1268.324701819521
+      },
+      "region1": {
+        "symbols": 10874,
+        "steps": 10930,
+        "bits": 695.4936837432
+      },
+      "huff0": {
+        "symbols": 12952,
+        "steps": 14310,
+        "bits": 30165.44403679521
+      },
+      "huff1": {
+        "symbols": 12952,
+        "steps": 13522,
+        "bits": 28265.733469274208
+      },
+      "huff2": {
+        "symbols": 10874,
+        "steps": 11567,
+        "bits": 26032.671934044785
+      },
+      "count1_table": {
+        "symbols": 12952,
+        "steps": 12952,
+        "bits": 10423.422953832824
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 12952,
+        "steps": 12952,
+        "bits": 1458.989450935337
+      },
+      "coarse_sf": {
+        "symbols": 12952,
+        "steps": 12952,
+        "bits": 2731.63910563373
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 114989,
+        "steps": 117597,
+        "bits": 131654.90595972908
+      },
+      "sf_short": {
+        "symbols": 14814,
+        "steps": 16343,
+        "bits": 24974.77265348846
+      },
+      "sv_bound": {
+        "symbols": 12952,
+        "steps": 15285,
+        "bits": 50334.932586074916
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 135920,
+        "steps": 137536,
+        "bits": 354653.13746998616
+      },
+      "ext_tail": {
+        "symbols": 480129,
+        "steps": 480129,
+        "bits": 475569.2998679223
+      },
+      "ancillary_bit": {
+        "symbols": 3264,
+        "steps": 3264,
+        "bits": 27.815721330424
+      },
+      "stuff_length": {
+        "symbols": 12952,
+        "steps": 12959,
+        "bits": 82.099462276018
+      },
+      "stuff_bit": {
+        "symbols": 5,
+        "steps": 5,
+        "bits": 5.0
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 3237,
+        "steps": 3244,
+        "bits": 65.879396656054
+      },
+      "predict_aux": {
+        "symbols": 3238,
+        "steps": 3238,
+        "bits": 28.752185673574
+      },
+      "ext_cross": {
+        "symbols": 100890,
+        "steps": 100890,
+        "bits": 86046.07121555478
+      }
+    }
+  },
+  {
+    "id": "horror",
+    "input": "f400e7ad6e0e310ab170c0090a9323809189e3a6023a928c78bb85f4c350fce2",
+    "archive": "cb8b077ed8ad1194a050f3daee0d850ab3479bd0334478682c076c4f968f4ad7",
+    "restored": "f400e7ad6e0e310ab170c0090a9323809189e3a6023a928c78bb85f4c350fce2",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "689399d628accdc71c9606af31bf1902d4c14456c46ff801541bcbe8034bd968",
+    "steps": 15020796,
+    "bits": 12183396.534731615,
+    "peak": 65536,
+    "scales": 934651825158,
+    "fields": {
+      "core": {
+        "symbols": 13963248,
+        "steps": 13963248,
+        "bits": 10543056.54170948
+      },
+      "id3_head": {
+        "symbols": 32779,
+        "steps": 33134,
+        "bits": 239416.31801868824
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "switching_run": {
+        "symbols": 285,
+        "steps": 331,
+        "bits": 285.773305435081
+      },
+      "block_type": {
+        "symbols": 57,
+        "steps": 63,
+        "bits": 19.228818690496
+      },
+      "global_gain": {
+        "symbols": 8384,
+        "steps": 8428,
+        "bits": 31163.769034463923
+      },
+      "slength": {
+        "symbols": 8384,
+        "steps": 9527,
+        "bits": 15628.811869900428
+      },
+      "stereo_ms": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "big_pairs": {
+        "symbols": 8384,
+        "steps": 8874,
+        "bits": 37125.61874821803
+      },
+      "region0": {
+        "symbols": 8270,
+        "steps": 8918,
+        "bits": 28383.286838569886
+      },
+      "region1": {
+        "symbols": 8270,
+        "steps": 8581,
+        "bits": 17768.07568240181
+      },
+      "huff0": {
+        "symbols": 8384,
+        "steps": 8868,
+        "bits": 13935.54213655129
+      },
+      "huff1": {
+        "symbols": 8384,
+        "steps": 8985,
+        "bits": 14639.495015125729
+      },
+      "huff2": {
+        "symbols": 8270,
+        "steps": 8676,
+        "bits": 15894.047239755537
+      },
+      "count1_table": {
+        "symbols": 8384,
+        "steps": 8384,
+        "bits": 7865.109680885351
+      },
+      "sharing": {
+        "symbols": 4192,
+        "steps": 5413,
+        "bits": 3723.21811100508
+      },
+      "preemphasis": {
+        "symbols": 8384,
+        "steps": 8384,
+        "bits": 3264.797740178512
+      },
+      "coarse_sf": {
+        "symbols": 8384,
+        "steps": 8384,
+        "bits": 675.901741953541
+      },
+      "subblock_gain": {
+        "symbols": 342,
+        "steps": 353,
+        "bits": 244.93514042694
+      },
+      "sf_long": {
+        "symbols": 160491,
+        "steps": 170651,
+        "bits": 314628.27493462403
+      },
+      "sf_short": {
+        "symbols": 1782,
+        "steps": 3130,
+        "bits": 5319.05784236361
+      },
+      "sv_bound": {
+        "symbols": 8384,
+        "steps": 9341,
+        "bits": 14854.189699891938
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 125030,
+        "steps": 125598,
+        "bits": 320439.3465960455
+      },
+      "ext_tail": {
+        "symbols": 301923,
+        "steps": 301923,
+        "bits": 295562.28946371
+      },
+      "ancillary_bit": {
+        "symbols": 7027,
+        "steps": 7027,
+        "bits": 1355.797311415527
+      },
+      "stuff_length": {
+        "symbols": 8384,
+        "steps": 8386,
+        "bits": 43.894962288499
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 2096,
+        "steps": 2121,
+        "bits": 2062.166680989434
+      },
+      "aux_size": {
+        "symbols": 2096,
+        "steps": 2103,
+        "bits": 52.651477608221
+      },
+      "predict_aux": {
+        "symbols": 2096,
+        "steps": 2096,
+        "bits": 32.510883805468
+      },
+      "ext_cross": {
+        "symbols": 289869,
+        "steps": 289869,
+        "bits": 255955.88404979894
+      }
+    }
+  },
+  {
+    "id": "miscellaneous",
+    "input": "d9a3286a4a8d1fef02d9d1a400a88f8f321d28e01e6ab7dfe07afbd4578c0c60",
+    "archive": "e9f0c7184fc0b22d24f98ea487a52cbc6e24b0e0e14c6c06055ede160e21063d",
+    "restored": "d9a3286a4a8d1fef02d9d1a400a88f8f321d28e01e6ab7dfe07afbd4578c0c60",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "5081a071eea1055016e9ec8fcdccc9f252d73972ad85dea1196cd70ad62c765a",
+    "steps": 14983452,
+    "bits": 11403097.606572326,
+    "peak": 65536,
+    "scales": 825913545934,
+    "fields": {
+      "core": {
+        "symbols": 12030665,
+        "steps": 12030665,
+        "bits": 7553268.143377126
+      },
+      "id3_head": {
+        "symbols": 73950,
+        "steps": 74515,
+        "bits": 403179.2124465475
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 368,
+        "steps": 380,
+        "bits": 209.634712421844
+      },
+      "switching_run": {
+        "symbols": 283,
+        "steps": 378,
+        "bits": 760.728875715662
+      },
+      "block_type": {
+        "symbols": 225,
+        "steps": 231,
+        "bits": 25.271418572209
+      },
+      "global_gain": {
+        "symbols": 7188,
+        "steps": 7225,
+        "bits": 24075.19424020134
+      },
+      "slength": {
+        "symbols": 7188,
+        "steps": 7389,
+        "bits": 8402.52159596588
+      },
+      "stereo_ms": {
+        "symbols": 1797,
+        "steps": 1797,
+        "bits": 1492.316006340879
+      },
+      "big_pairs": {
+        "symbols": 7188,
+        "steps": 7695,
+        "bits": 52010.9609289685
+      },
+      "region0": {
+        "symbols": 6738,
+        "steps": 6808,
+        "bits": 508.099867149206
+      },
+      "region1": {
+        "symbols": 6738,
+        "steps": 6782,
+        "bits": 349.223513824279
+      },
+      "huff0": {
+        "symbols": 7188,
+        "steps": 7506,
+        "bits": 8321.44722559875
+      },
+      "huff1": {
+        "symbols": 7188,
+        "steps": 7354,
+        "bits": 13070.570642145747
+      },
+      "huff2": {
+        "symbols": 6738,
+        "steps": 7195,
+        "bits": 24382.967605295253
+      },
+      "count1_table": {
+        "symbols": 7188,
+        "steps": 7188,
+        "bits": 6221.794144202246
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "coarse_sf": {
+        "symbols": 7188,
+        "steps": 7188,
+        "bits": 1638.951415127822
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 28490,
+        "steps": 29309,
+        "bits": 18996.695383179656
+      },
+      "sf_short": {
+        "symbols": 1854,
+        "steps": 2240,
+        "bits": 2401.245839962958
+      },
+      "sv_bound": {
+        "symbols": 7188,
+        "steps": 7947,
+        "bits": 21661.982828162567
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 373880,
+        "steps": 375859,
+        "bits": 997136.4427560815
+      },
+      "ext_tail": {
+        "symbols": 1837261,
+        "steps": 1837261,
+        "bits": 1823650.948828535
+      },
+      "ancillary_bit": {
+        "symbols": 4533,
+        "steps": 4533,
+        "bits": 32.79340955485
+      },
+      "stuff_length": {
+        "symbols": 7188,
+        "steps": 7190,
+        "bits": 39.184827646905
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "predict_aux": {
+        "symbols": 1797,
+        "steps": 1797,
+        "bits": 23.044862261042
+      },
+      "ext_cross": {
+        "symbols": 537020,
+        "steps": 537020,
+        "bits": 441238.2298348827
+      }
+    }
+  },
+  {
+    "id": "romance",
+    "input": "5e480f8a825f9edd49637ca492ce833f72c20ca787bf3fb74b53b5bf116b1fcf",
+    "archive": "6ca9118e97f3385990e141162f85c7b11bf8ecb3b3997ce6092ddf96afb1b944",
+    "restored": "5e480f8a825f9edd49637ca492ce833f72c20ca787bf3fb74b53b5bf116b1fcf",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "b483a671a600fbd233f03836d976a9debadf0e9ea3b609e601e7a6032d2815c1",
+    "steps": 15262074,
+    "bits": 9805420.033095192,
+    "peak": 65536,
+    "scales": 926948661310,
+    "fields": {
+      "core": {
+        "symbols": 13757127,
+        "steps": 13757127,
+        "bits": 7932699.474874257
+      },
+      "id3_head": {
+        "symbols": 2104,
+        "steps": 2171,
+        "bits": 3506.795976257329
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 358,
+        "steps": 370,
+        "bits": 257.240035937687
+      },
+      "switching_run": {
+        "symbols": 623,
+        "steps": 737,
+        "bits": 970.161586601118
+      },
+      "block_type": {
+        "symbols": 243,
+        "steps": 250,
+        "bits": 45.259936084818
+      },
+      "global_gain": {
+        "symbols": 17528,
+        "steps": 17587,
+        "bits": 59821.404158179146
+      },
+      "slength": {
+        "symbols": 17528,
+        "steps": 17871,
+        "bits": 8417.977182282528
+      },
+      "stereo_ms": {
+        "symbols": 4382,
+        "steps": 4382,
+        "bits": 3580.554834475725
+      },
+      "big_pairs": {
+        "symbols": 17528,
+        "steps": 17931,
+        "bits": 113530.17521032861
+      },
+      "region0": {
+        "symbols": 17042,
+        "steps": 17158,
+        "bits": 2559.478873925149
+      },
+      "region1": {
+        "symbols": 17042,
+        "steps": 17096,
+        "bits": 771.700199167602
+      },
+      "huff0": {
+        "symbols": 17528,
+        "steps": 18417,
+        "bits": 28884.033140303585
+      },
+      "huff1": {
+        "symbols": 17528,
+        "steps": 18100,
+        "bits": 35288.65038971379
+      },
+      "huff2": {
+        "symbols": 17042,
+        "steps": 18047,
+        "bits": 57393.57171208096
+      },
+      "count1_table": {
+        "symbols": 17528,
+        "steps": 17528,
+        "bits": 5607.238480884033
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 17528,
+        "steps": 17528,
+        "bits": 234.348999680642
+      },
+      "coarse_sf": {
+        "symbols": 17528,
+        "steps": 17528,
+        "bits": 1461.924814898134
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 51689,
+        "steps": 53021,
+        "bits": 67617.12362703103
+      },
+      "sf_short": {
+        "symbols": 1404,
+        "steps": 1979,
+        "bits": 2947.761410170553
+      },
+      "sv_bound": {
+        "symbols": 17528,
+        "steps": 21224,
+        "bits": 92393.30148822679
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 192188,
+        "steps": 193465,
+        "bits": 468098.3791878819
+      },
+      "ext_tail": {
+        "symbols": 630147,
+        "steps": 630147,
+        "bits": 622562.195004054
+      },
+      "ancillary_bit": {
+        "symbols": 2024,
+        "steps": 2024,
+        "bits": 22.926849348243
+      },
+      "stuff_length": {
+        "symbols": 17528,
+        "steps": 17530,
+        "bits": 79.743933804954
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 4381,
+        "steps": 4383,
+        "bits": 32.200034814312
+      },
+      "predict_aux": {
+        "symbols": 4382,
+        "steps": 4382,
+        "bits": 33.205088042039
+      },
+      "ext_cross": {
+        "symbols": 374091,
+        "steps": 374091,
+        "bits": 296603.2060766298
+      }
+    }
+  },
+  {
+    "id": "scoring",
+    "input": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+    "archive": "2f846b134b56ed5f1efabdf0437eec7657ce3fb8c5554c18e15e67422914ee7e",
+    "restored": "69a845f45d876c4d4e7fa08eca576ee667f3fef5022b3a569b3d33a4faeefe7f",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "e1accd0140b364b74713dfa6bed4887a4f9254c46d339df8760b5ff493275ca5",
+    "steps": 13058923,
+    "bits": 9768237.443671009,
+    "peak": 65536,
+    "scales": 821902233328,
+    "fields": {
+      "core": {
+        "symbols": 12151619,
+        "steps": 12151619,
+        "bits": 8707315.051289199
+      },
+      "id3_head": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 292,
+        "steps": 303,
+        "bits": 172.946273336948
+      },
+      "switching_run": {
+        "symbols": 606,
+        "steps": 738,
+        "bits": 1663.664047056427
+      },
+      "block_type": {
+        "symbols": 1037,
+        "steps": 1045,
+        "bits": 91.294150069376
+      },
+      "global_gain": {
+        "symbols": 5684,
+        "steps": 5742,
+        "bits": 21266.024800833897
+      },
+      "slength": {
+        "symbols": 5684,
+        "steps": 5902,
+        "bits": 2675.508452955548
+      },
+      "stereo_ms": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "big_pairs": {
+        "symbols": 5684,
+        "steps": 6059,
+        "bits": 35004.76628119765
+      },
+      "region0": {
+        "symbols": 4647,
+        "steps": 4675,
+        "bits": 314.50154644805
+      },
+      "region1": {
+        "symbols": 4647,
+        "steps": 4670,
+        "bits": 96.857587107982
+      },
+      "huff0": {
+        "symbols": 5684,
+        "steps": 6273,
+        "bits": 11258.470563348503
+      },
+      "huff1": {
+        "symbols": 5684,
+        "steps": 5847,
+        "bits": 10512.46719079951
+      },
+      "huff2": {
+        "symbols": 4647,
+        "steps": 4874,
+        "bits": 6164.734693281342
+      },
+      "count1_table": {
+        "symbols": 5684,
+        "steps": 5684,
+        "bits": 5249.790557462563
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 5684,
+        "steps": 5684,
+        "bits": 406.725862537483
+      },
+      "coarse_sf": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 2523,
+        "steps": 2951,
+        "bits": 2163.450213117524
+      },
+      "sf_short": {
+        "symbols": 3096,
+        "steps": 3401,
+        "bits": 2269.559521259351
+      },
+      "sv_bound": {
+        "symbols": 5684,
+        "steps": 6573,
+        "bits": 22997.103655675113
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 122357,
+        "steps": 123208,
+        "bits": 316319.92385517183
+      },
+      "ext_tail": {
+        "symbols": 318464,
+        "steps": 318464,
+        "bits": 314051.7663841591
+      },
+      "ancillary_bit": {
+        "symbols": 4229,
+        "steps": 4229,
+        "bits": 31.619819489217
+      },
+      "stuff_length": {
+        "symbols": 5684,
+        "steps": 5686,
+        "bits": 33.326133466349
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "predict_aux": {
+        "symbols": 1421,
+        "steps": 1421,
+        "bits": 21.644299373458
+      },
+      "ext_cross": {
+        "symbols": 383875,
+        "steps": 383875,
+        "bits": 308156.2464964785
+      }
+    }
+  },
+  {
+    "id": "upbeat",
+    "input": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+    "archive": "530fe4834d3f5583dc3693750ebbe8c05c6a610fa5ff5422889ccb6df95bb8dc",
+    "restored": "75e6438a8d6d1dcb54dd42cc02f4944b484e73dac48502eb78514c438cada914",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "eb965f01d17a3170aaad4ff2c643399bbefbfa4fc789581ed76ff9de6b5463f0",
+    "steps": 18030835,
+    "bits": 14117452.81093085,
+    "peak": 65536,
+    "scales": 1127614016375,
+    "fields": {
+      "core": {
+        "symbols": 17192003,
+        "steps": 17192003,
+        "bits": 12768032.81910521
+      },
+      "id3_head": {
+        "symbols": 2277,
+        "steps": 2337,
+        "bits": 3498.811092124844
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "switching_run": {
+        "symbols": 1473,
+        "steps": 1585,
+        "bits": 3436.202531852073
+      },
+      "block_type": {
+        "symbols": 2270,
+        "steps": 2277,
+        "bits": 240.246571078308
+      },
+      "global_gain": {
+        "symbols": 19044,
+        "steps": 19099,
+        "bits": 78741.9311734273
+      },
+      "slength": {
+        "symbols": 19044,
+        "steps": 21054,
+        "bits": 46578.98913967647
+      },
+      "stereo_ms": {
+        "symbols": 4761,
+        "steps": 4761,
+        "bits": 1078.561354360673
+      },
+      "big_pairs": {
+        "symbols": 19044,
+        "steps": 19587,
+        "bits": 122748.55906382325
+      },
+      "region0": {
+        "symbols": 14504,
+        "steps": 14715,
+        "bits": 1252.259377813602
+      },
+      "region1": {
+        "symbols": 14504,
+        "steps": 14579,
+        "bits": 764.34783621157
+      },
+      "huff0": {
+        "symbols": 19044,
+        "steps": 21170,
+        "bits": 47476.455747738626
+      },
+      "huff1": {
+        "symbols": 19044,
+        "steps": 20175,
+        "bits": 56786.872544191436
+      },
+      "huff2": {
+        "symbols": 14504,
+        "steps": 16181,
+        "bits": 37933.01671820624
+      },
+      "count1_table": {
+        "symbols": 19044,
+        "steps": 19044,
+        "bits": 14128.18220446684
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 19044,
+        "steps": 19044,
+        "bits": 7692.042776648459
+      },
+      "coarse_sf": {
+        "symbols": 19044,
+        "steps": 19044,
+        "bits": 3241.876300479328
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 226632,
+        "steps": 232773,
+        "bits": 386198.1985420043
+      },
+      "sf_short": {
+        "symbols": 30528,
+        "steps": 32526,
+        "bits": 43523.426149046696
+      },
+      "sv_bound": {
+        "symbols": 19044,
+        "steps": 20774,
+        "bits": 76794.37924936088
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 78767,
+        "steps": 79656,
+        "bits": 194220.44585369655
+      },
+      "ext_tail": {
+        "symbols": 220316,
+        "steps": 220316,
+        "bits": 216879.42396966054
+      },
+      "ancillary_bit": {
+        "symbols": 3264,
+        "steps": 3264,
+        "bits": 27.815721330424
+      },
+      "stuff_length": {
+        "symbols": 19045,
+        "steps": 19078,
+        "bits": 291.508437251816
+      },
+      "stuff_bit": {
+        "symbols": 74,
+        "steps": 74,
+        "bits": 10.149747119505
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 4760,
+        "steps": 4767,
+        "bits": 78.243240795732
+      },
+      "predict_aux": {
+        "symbols": 4761,
+        "steps": 4761,
+        "bits": 34.723999782281
+      },
+      "ext_cross": {
+        "symbols": 6191,
+        "steps": 6191,
+        "bits": 5763.322485308208
+      }
+    }
+  },
+  {
+    "id": "world",
+    "input": "35962cd9dc3aaae76581f689b2fee70f52800d5919e34ce2d9a25c3bdbc02f73",
+    "archive": "3d88f6f0ff7beb8bf92c17bf7cf8730b7623690a4003d50bf0d2883d61f88e79",
+    "restored": "35962cd9dc3aaae76581f689b2fee70f52800d5919e34ce2d9a25c3bdbc02f73",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "e94fcddcefeada06b238f11303465b61de45b09fbaa4092c118f81ed8a08a669",
+    "steps": 15592189,
+    "bits": 12203853.869511643,
+    "peak": 65536,
+    "scales": 958411104603,
+    "fields": {
+      "core": {
+        "symbols": 14182218,
+        "steps": 14182218,
+        "bits": 9325278.069457948
+      },
+      "id3_head": {
+        "symbols": 143371,
+        "steps": 143628,
+        "bits": 1145524.059283637
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "switching_run": {
+        "symbols": 303,
+        "steps": 347,
+        "bits": 381.741088101038
+      },
+      "block_type": {
+        "symbols": 137,
+        "steps": 143,
+        "bits": 23.061708704661
+      },
+      "global_gain": {
+        "symbols": 8280,
+        "steps": 8329,
+        "bits": 33532.346457479965
+      },
+      "slength": {
+        "symbols": 8280,
+        "steps": 9877,
+        "bits": 19888.099101371492
+      },
+      "stereo_ms": {
+        "symbols": 2070,
+        "steps": 2070,
+        "bits": 1182.828077615396
+      },
+      "big_pairs": {
+        "symbols": 8280,
+        "steps": 8852,
+        "bits": 40603.962458697846
+      },
+      "region0": {
+        "symbols": 8006,
+        "steps": 8690,
+        "bits": 27217.154734183932
+      },
+      "region1": {
+        "symbols": 8006,
+        "steps": 8339,
+        "bits": 15664.92023724697
+      },
+      "huff0": {
+        "symbols": 8280,
+        "steps": 8950,
+        "bits": 13809.596635667458
+      },
+      "huff1": {
+        "symbols": 8280,
+        "steps": 9190,
+        "bits": 18925.52354038302
+      },
+      "huff2": {
+        "symbols": 8006,
+        "steps": 8805,
+        "bits": 19662.62637883473
+      },
+      "count1_table": {
+        "symbols": 8280,
+        "steps": 8280,
+        "bits": 7148.992479862358
+      },
+      "sharing": {
+        "symbols": 4140,
+        "steps": 6028,
+        "bits": 5052.772558995746
+      },
+      "preemphasis": {
+        "symbols": 8280,
+        "steps": 8280,
+        "bits": 5217.137693592817
+      },
+      "coarse_sf": {
+        "symbols": 8280,
+        "steps": 8280,
+        "bits": 1193.436738234206
+      },
+      "subblock_gain": {
+        "symbols": 822,
+        "steps": 837,
+        "bits": 697.575661734898
+      },
+      "sf_long": {
+        "symbols": 154870,
+        "steps": 171378,
+        "bits": 338612.0528918209
+      },
+      "sf_short": {
+        "symbols": 4104,
+        "steps": 6961,
+        "bits": 13995.63684675961
+      },
+      "sv_bound": {
+        "symbols": 8280,
+        "steps": 9510,
+        "bits": 34473.532822312525
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 159441,
+        "steps": 160649,
+        "bits": 409725.135838152
+      },
+      "ext_tail": {
+        "symbols": 428753,
+        "steps": 428753,
+        "bits": 421107.34745382366
+      },
+      "ancillary_bit": {
+        "symbols": 7357,
+        "steps": 7357,
+        "bits": 1440.299787387535
+      },
+      "stuff_length": {
+        "symbols": 8280,
+        "steps": 8282,
+        "bits": 43.513872121144
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 2070,
+        "steps": 2093,
+        "bits": 2136.201574545917
+      },
+      "aux_size": {
+        "symbols": 2070,
+        "steps": 2079,
+        "bits": 70.187133898249
+      },
+      "predict_aux": {
+        "symbols": 2070,
+        "steps": 2070,
+        "bits": 39.360990004102
+      },
+      "ext_cross": {
+        "symbols": 361914,
+        "steps": 361914,
+        "bits": 301206.69601316476
+      }
+    }
+  },
+  {
+    "id": "zoned",
+    "input": "8887babdb8277fe66cb95029a01b8eef8fa632846607b6cc93e61a2e32399b64",
+    "archive": "35c672ef513c34c8326e92b92b1cbdc6e88135dac292191ee33cb2bc8229064b",
+    "restored": "8887babdb8277fe66cb95029a01b8eef8fa632846607b6cc93e61a2e32399b64",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "38566c9a2b385067a47f1b10230e2dc0be4788196d5f013b5385b761c22d6a0a",
+    "steps": 11174633,
+    "bits": 5842629.682196965,
+    "peak": 65536,
+    "scales": 679689849028,
+    "fields": {
+      "core": {
+        "symbols": 10194474,
+        "steps": 10194474,
+        "bits": 4947212.540328669
+      },
+      "id3_head": {
+        "symbols": 73604,
+        "steps": 74169,
+        "bits": 400980.2725216694
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 264,
+        "steps": 278,
+        "bits": 206.31647054722
+      },
+      "switching_run": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "block_type": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "global_gain": {
+        "symbols": 8584,
+        "steps": 8613,
+        "bits": 15978.710954469916
+      },
+      "slength": {
+        "symbols": 8584,
+        "steps": 8653,
+        "bits": 4087.149380713723
+      },
+      "stereo_ms": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "big_pairs": {
+        "symbols": 8584,
+        "steps": 8795,
+        "bits": 46712.92819366365
+      },
+      "region0": {
+        "symbols": 8584,
+        "steps": 8629,
+        "bits": 1003.155016480436
+      },
+      "region1": {
+        "symbols": 8584,
+        "steps": 8609,
+        "bits": 3207.836611641905
+      },
+      "huff0": {
+        "symbols": 8584,
+        "steps": 8773,
+        "bits": 12550.22536630516
+      },
+      "huff1": {
+        "symbols": 8584,
+        "steps": 8654,
+        "bits": 7196.338053872578
+      },
+      "huff2": {
+        "symbols": 8584,
+        "steps": 8790,
+        "bits": 9724.092934900853
+      },
+      "count1_table": {
+        "symbols": 8584,
+        "steps": 8584,
+        "bits": 8446.805162321314
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 8584,
+        "steps": 8584,
+        "bits": 51.954499894118
+      },
+      "coarse_sf": {
+        "symbols": 8584,
+        "steps": 8584,
+        "bits": 92.685397554294
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 174090,
+        "steps": 175689,
+        "bits": 204211.16574002896
+      },
+      "sf_short": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sv_bound": {
+        "symbols": 8584,
+        "steps": 8697,
+        "bits": 15944.389744322454
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 38528,
+        "steps": 38812,
+        "bits": 89307.02727652369
+      },
+      "ext_tail": {
+        "symbols": 63399,
+        "steps": 63399,
+        "bits": 61507.13024077136
+      },
+      "ancillary_bit": {
+        "symbols": 7,
+        "steps": 7,
+        "bits": 7.0
+      },
+      "stuff_length": {
+        "symbols": 30203,
+        "steps": 30363,
+        "bits": 1975.945008017332
+      },
+      "stuff_bit": {
+        "symbols": 325353,
+        "steps": 325353,
+        "bits": 1285.511062439745
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 2145,
+        "steps": 2147,
+        "bits": 23.483306681822
+      },
+      "predict_aux": {
+        "symbols": 2146,
+        "steps": 2146,
+        "bits": 24.487387858634
+      },
+      "ext_cross": {
+        "symbols": 163831,
+        "steps": 163831,
+        "bits": 10892.531593441056
+      }
+    }
+  },
+  {
+    "id": "new-comedy",
+    "input": "7a3edc322288d1eca3196e41d7f3ee4d9b303c60bb399e4bb0b748894902ff7d",
+    "archive": "919bbaa4b056dbcc55efbe129429a577e5a47d4ac9a31f99c237e7f978ecb90a",
+    "restored": "7a3edc322288d1eca3196e41d7f3ee4d9b303c60bb399e4bb0b748894902ff7d",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "13056757e2e4066a3bd8705d505fa2aefe7e12014ee6da622f2250f077e4ab75",
+    "steps": 9079665,
+    "bits": 7218975.370521164,
+    "peak": 65536,
+    "scales": 558914235191,
+    "fields": {
+      "core": {
+        "symbols": 8027014,
+        "steps": 8027014,
+        "bits": 5215687.799846542
+      },
+      "id3_head": {
+        "symbols": 134719,
+        "steps": 135074,
+        "bits": 976922.8811459626
+      },
+      "id3_tail": {
+        "symbols": 711,
+        "steps": 942,
+        "bits": 7827.167046282606
+      },
+      "padding_run": {
+        "symbols": 224,
+        "steps": 236,
+        "bits": 155.236399799233
+      },
+      "switching_run": {
+        "symbols": 215,
+        "steps": 306,
+        "bits": 635.172574223795
+      },
+      "block_type": {
+        "symbols": 219,
+        "steps": 226,
+        "bits": 53.654403349709
+      },
+      "global_gain": {
+        "symbols": 4372,
+        "steps": 4401,
+        "bits": 12544.131928310366
+      },
+      "slength": {
+        "symbols": 4372,
+        "steps": 4584,
+        "bits": 1823.593420273395
+      },
+      "stereo_ms": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "big_pairs": {
+        "symbols": 4372,
+        "steps": 4691,
+        "bits": 25727.780961004268
+      },
+      "region0": {
+        "symbols": 3934,
+        "steps": 3965,
+        "bits": 413.604698012552
+      },
+      "region1": {
+        "symbols": 3934,
+        "steps": 3952,
+        "bits": 87.866674999898
+      },
+      "huff0": {
+        "symbols": 4372,
+        "steps": 4929,
+        "bits": 7465.732871875226
+      },
+      "huff1": {
+        "symbols": 4372,
+        "steps": 4629,
+        "bits": 9987.086690209424
+      },
+      "huff2": {
+        "symbols": 3934,
+        "steps": 4449,
+        "bits": 9517.994587035548
+      },
+      "count1_table": {
+        "symbols": 4372,
+        "steps": 4372,
+        "bits": 3588.250144278813
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "coarse_sf": {
+        "symbols": 4372,
+        "steps": 4372,
+        "bits": 301.595756116473
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 1677,
+        "steps": 2184,
+        "bits": 1508.214963644204
+      },
+      "sf_short": {
+        "symbols": 1872,
+        "steps": 2206,
+        "bits": 1536.69847350222
+      },
+      "sv_bound": {
+        "symbols": 4372,
+        "steps": 4866,
+        "bits": 15434.119730287712
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 92052,
+        "steps": 92926,
+        "bits": 239791.324048495
+      },
+      "ext_tail": {
+        "symbols": 305670,
+        "steps": 305670,
+        "bits": 302141.4127553063
+      },
+      "ancillary_bit": {
+        "symbols": 8072,
+        "steps": 8072,
+        "bits": 46.673495957945
+      },
+      "stuff_length": {
+        "symbols": 4372,
+        "steps": 4374,
+        "bits": 28.153741162038
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "predict_aux": {
+        "symbols": 1093,
+        "steps": 1093,
+        "bits": 20.352774040152
+      },
+      "ext_cross": {
+        "symbols": 450132,
+        "steps": 450132,
+        "bits": 385728.87138974527
+      }
+    }
+  },
+  {
+    "id": "new-epic",
+    "input": "a421f09f685b4c31e8d68b3b976804e05a51dd2807c727db7a0d5cedeee2c6c4",
+    "archive": "4867def2b0790ea0849cd451a27b1abc3192b978cd13c861a4f7ed8dbc88a135",
+    "restored": "a421f09f685b4c31e8d68b3b976804e05a51dd2807c727db7a0d5cedeee2c6c4",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "aaa69cef30649108da66ddbc78381df09a709a46d77bd7b0cdc06fea5d871ad6",
+    "steps": 16074878,
+    "bits": 12331644.73107877,
+    "peak": 65536,
+    "scales": 959244583816,
+    "fields": {
+      "core": {
+        "symbols": 13363475,
+        "steps": 13363475,
+        "bits": 8530812.921563389
+      },
+      "id3_head": {
+        "symbols": 135784,
+        "steps": 136249,
+        "bits": 979229.7036140456
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 344,
+        "steps": 352,
+        "bits": 174.187554054689
+      },
+      "switching_run": {
+        "symbols": 219,
+        "steps": 239,
+        "bits": 110.843196930949
+      },
+      "block_type": {
+        "symbols": 14,
+        "steps": 20,
+        "bits": 13.169925001442
+      },
+      "global_gain": {
+        "symbols": 6744,
+        "steps": 6780,
+        "bits": 26013.71360032538
+      },
+      "slength": {
+        "symbols": 6744,
+        "steps": 7621,
+        "bits": 12161.53868887991
+      },
+      "stereo_ms": {
+        "symbols": 1686,
+        "steps": 1686,
+        "bits": 22.348351121845
+      },
+      "big_pairs": {
+        "symbols": 6744,
+        "steps": 7066,
+        "bits": 41127.68423095481
+      },
+      "region0": {
+        "symbols": 6716,
+        "steps": 6742,
+        "bits": 1157.063676277932
+      },
+      "region1": {
+        "symbols": 6716,
+        "steps": 6735,
+        "bits": 514.923504918685
+      },
+      "huff0": {
+        "symbols": 6744,
+        "steps": 7075,
+        "bits": 8963.895575078246
+      },
+      "huff1": {
+        "symbols": 6744,
+        "steps": 6859,
+        "bits": 12132.379569015091
+      },
+      "huff2": {
+        "symbols": 6716,
+        "steps": 7060,
+        "bits": 14005.953488639829
+      },
+      "count1_table": {
+        "symbols": 6744,
+        "steps": 6744,
+        "bits": 5276.975632607813
+      },
+      "sharing": {
+        "symbols": 3372,
+        "steps": 4737,
+        "bits": 4735.504482930706
+      },
+      "preemphasis": {
+        "symbols": 6744,
+        "steps": 6744,
+        "bits": 364.050948663134
+      },
+      "coarse_sf": {
+        "symbols": 6744,
+        "steps": 6744,
+        "bits": 2367.175644037727
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 64185,
+        "steps": 67721,
+        "bits": 84510.4217649271
+      },
+      "sf_short": {
+        "symbols": 342,
+        "steps": 668,
+        "bits": 628.980925875871
+      },
+      "sv_bound": {
+        "symbols": 6744,
+        "steps": 7755,
+        "bits": 25745.70036193715
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 242071,
+        "steps": 243022,
+        "bits": 640327.6383671578
+      },
+      "ext_tail": {
+        "symbols": 920059,
+        "steps": 920059,
+        "bits": 912107.0939479498
+      },
+      "ancillary_bit": {
+        "symbols": 30788,
+        "steps": 30788,
+        "bits": 4318.342525676796
+      },
+      "stuff_length": {
+        "symbols": 6744,
+        "steps": 6746,
+        "bits": 37.496915856671
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 1686,
+        "steps": 1875,
+        "bits": 2528.3890444119
+      },
+      "predict_aux": {
+        "symbols": 1686,
+        "steps": 1686,
+        "bits": 876.899960550386
+      },
+      "ext_cross": {
+        "symbols": 1211630,
+        "steps": 1211630,
+        "bits": 1021379.7340239215
+      }
+    }
+  },
+  {
+    "id": "new-horror",
+    "input": "686bed81a911e502a2a9f87b87ec087d5073b6753977ecb4fd9ffbb3b73c6db4",
+    "archive": "86864fc7bd14c39e8ee92b2ce7205e5577585c68225ea5f7348ebfac9f488007",
+    "restored": "686bed81a911e502a2a9f87b87ec087d5073b6753977ecb4fd9ffbb3b73c6db4",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "d1ea2827ea543c244c29aa8b468aa505f40192e7d4057dc30b40c738524c0f55",
+    "steps": 11941170,
+    "bits": 9544986.924165016,
+    "peak": 107857,
+    "scales": 750307843672,
+    "fields": {
+      "core": {
+        "symbols": 10934779,
+        "steps": 10934779,
+        "bits": 7272498.91219031
+      },
+      "id3_head": {
+        "symbols": 162678,
+        "steps": 162967,
+        "bits": 1274673.7953549759
+      },
+      "id3_tail": {
+        "symbols": 129,
+        "steps": 157,
+        "bits": 688.530397809329
+      },
+      "padding_run": {
+        "symbols": 258,
+        "steps": 268,
+        "bits": 177.330771115386
+      },
+      "switching_run": {
+        "symbols": 1076,
+        "steps": 1316,
+        "bits": 3803.760960254303
+      },
+      "block_type": {
+        "symbols": 1809,
+        "steps": 1816,
+        "bits": 311.445850910906
+      },
+      "global_gain": {
+        "symbols": 8424,
+        "steps": 8475,
+        "bits": 20864.206921559005
+      },
+      "slength": {
+        "symbols": 8424,
+        "steps": 8442,
+        "bits": 159.805079437374
+      },
+      "stereo_ms": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "big_pairs": {
+        "symbols": 8424,
+        "steps": 9056,
+        "bits": 53829.380025864426
+      },
+      "region0": {
+        "symbols": 6615,
+        "steps": 6681,
+        "bits": 389.151181165723
+      },
+      "region1": {
+        "symbols": 6615,
+        "steps": 6646,
+        "bits": 204.304364272301
+      },
+      "huff0": {
+        "symbols": 8424,
+        "steps": 8884,
+        "bits": 13793.487433547729
+      },
+      "huff1": {
+        "symbols": 8424,
+        "steps": 8740,
+        "bits": 19674.459033556777
+      },
+      "huff2": {
+        "symbols": 6615,
+        "steps": 7040,
+        "bits": 17744.083489869463
+      },
+      "count1_table": {
+        "symbols": 8424,
+        "steps": 8424,
+        "bits": 7294.773931836221
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "coarse_sf": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_short": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sv_bound": {
+        "symbols": 8424,
+        "steps": 8739,
+        "bits": 16933.38254925841
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 90511,
+        "steps": 91184,
+        "bits": 236973.61415117743
+      },
+      "ext_tail": {
+        "symbols": 287261,
+        "steps": 287261,
+        "bits": 283612.3234654159
+      },
+      "ancillary_bit": {
+        "symbols": 8394,
+        "steps": 8394,
+        "bits": 5632.715801230379
+      },
+      "stuff_length": {
+        "symbols": 8424,
+        "steps": 8426,
+        "bits": 44.018344704005
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 2105,
+        "steps": 2107,
+        "bits": 23.309801155484
+      },
+      "predict_aux": {
+        "symbols": 2106,
+        "steps": 2106,
+        "bits": 2099.472512404979
+      },
+      "ext_cross": {
+        "symbols": 359262,
+        "steps": 359262,
+        "bits": 313560.6605552193
+      }
+    }
+  },
+  {
+    "id": "new-miscellaneous",
+    "input": "e431ea5e36c8b355585e6b71823b6ebd6c73ec0a8f4a1d6687d9373eaa700e66",
+    "archive": "e19161af058bb0f4bf5a6d56aac4d6eb3852099d497345399b4f253583412e2f",
+    "restored": "e431ea5e36c8b355585e6b71823b6ebd6c73ec0a8f4a1d6687d9373eaa700e66",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "f56fb9785915f541775f3fe067e24791f66b9ff10f43058cc345d69180f82163",
+    "steps": 6504275,
+    "bits": 2712954.9675932466,
+    "peak": 65536,
+    "scales": 409700608673,
+    "fields": {
+      "core": {
+        "symbols": 6232746,
+        "steps": 6232746,
+        "bits": 2396409.930003332
+      },
+      "id3_head": {
+        "symbols": 4097,
+        "steps": 4147,
+        "bits": 1523.934411368863
+      },
+      "id3_tail": {
+        "symbols": 290,
+        "steps": 302,
+        "bits": 224.356392094298
+      },
+      "padding_run": {
+        "symbols": 159,
+        "steps": 169,
+        "bits": 136.633618674293
+      },
+      "switching_run": {
+        "symbols": 287,
+        "steps": 348,
+        "bits": 495.094663895734
+      },
+      "block_type": {
+        "symbols": 148,
+        "steps": 154,
+        "bits": 23.455327220305
+      },
+      "global_gain": {
+        "symbols": 7744,
+        "steps": 7805,
+        "bits": 25332.645355836292
+      },
+      "slength": {
+        "symbols": 7744,
+        "steps": 9185,
+        "bits": 15899.7988312509
+      },
+      "stereo_ms": {
+        "symbols": 1936,
+        "steps": 1936,
+        "bits": 378.154193010182
+      },
+      "big_pairs": {
+        "symbols": 7744,
+        "steps": 8211,
+        "bits": 40591.52906808293
+      },
+      "region0": {
+        "symbols": 7448,
+        "steps": 7572,
+        "bits": 600.785154940073
+      },
+      "region1": {
+        "symbols": 7448,
+        "steps": 7505,
+        "bits": 279.879455414342
+      },
+      "huff0": {
+        "symbols": 7744,
+        "steps": 9081,
+        "bits": 16487.72723282513
+      },
+      "huff1": {
+        "symbols": 7744,
+        "steps": 8399,
+        "bits": 19717.90756705564
+      },
+      "huff2": {
+        "symbols": 7448,
+        "steps": 8268,
+        "bits": 13491.970301015037
+      },
+      "count1_table": {
+        "symbols": 7744,
+        "steps": 7744,
+        "bits": 6311.024355066161
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 7744,
+        "steps": 7744,
+        "bits": 3309.501725066165
+      },
+      "coarse_sf": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 121975,
+        "steps": 129368,
+        "bits": 126264.53095540439
+      },
+      "sf_short": {
+        "symbols": 2124,
+        "steps": 2542,
+        "bits": 2053.564822323029
+      },
+      "sv_bound": {
+        "symbols": 7744,
+        "steps": 7797,
+        "bits": 9153.155342848175
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 5133,
+        "steps": 5406,
+        "bits": 10578.84993362121
+      },
+      "ext_tail": {
+        "symbols": 8764,
+        "steps": 8764,
+        "bits": 8555.039576051104
+      },
+      "ancillary_bit": {
+        "symbols": 5,
+        "steps": 5,
+        "bits": 5.0
+      },
+      "stuff_length": {
+        "symbols": 7744,
+        "steps": 7746,
+        "bits": 41.403883373172
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 1935,
+        "steps": 1937,
+        "bits": 22.657201200695
+      },
+      "predict_aux": {
+        "symbols": 1936,
+        "steps": 1936,
+        "bits": 23.660812454247
+      },
+      "ext_cross": {
+        "symbols": 17458,
+        "steps": 17458,
+        "bits": 15042.777408870745
+      }
+    }
+  },
+  {
+    "id": "new-romance",
+    "input": "2ccf89173ff9a8bd057d200c5b9e81728556dbb06ac5f64546c262f0e438698b",
+    "archive": "77ddca4bb58b5e2b4b40bb9627e3514bd215959442129ee39b26be8781e2f058",
+    "restored": "2ccf89173ff9a8bd057d200c5b9e81728556dbb06ac5f64546c262f0e438698b",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "681d368994381446807c1bd0de70eb28613b678fa24395de75fc6b8ea5a6d349",
+    "steps": 11509815,
+    "bits": 9509065.608420484,
+    "peak": 65536,
+    "scales": 692446144135,
+    "fields": {
+      "core": {
+        "symbols": 10179055,
+        "steps": 10179055,
+        "bits": 6988677.0930255465
+      },
+      "id3_head": {
+        "symbols": 135157,
+        "steps": 135619,
+        "bits": 979197.2299114772
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "switching_run": {
+        "symbols": 425,
+        "steps": 518,
+        "bits": 674.866728976264
+      },
+      "block_type": {
+        "symbols": 170,
+        "steps": 176,
+        "bits": 24.001957897216
+      },
+      "global_gain": {
+        "symbols": 11948,
+        "steps": 12009,
+        "bits": 39462.87185897779
+      },
+      "slength": {
+        "symbols": 11948,
+        "steps": 12589,
+        "bits": 19128.90458034166
+      },
+      "stereo_ms": {
+        "symbols": 2987,
+        "steps": 2987,
+        "bits": 169.996855287824
+      },
+      "big_pairs": {
+        "symbols": 11948,
+        "steps": 12495,
+        "bits": 86190.12746855816
+      },
+      "region0": {
+        "symbols": 11608,
+        "steps": 11729,
+        "bits": 1555.022764645153
+      },
+      "region1": {
+        "symbols": 11608,
+        "steps": 11677,
+        "bits": 1552.0262896701
+      },
+      "huff0": {
+        "symbols": 11948,
+        "steps": 12675,
+        "bits": 20070.77300868063
+      },
+      "huff1": {
+        "symbols": 11948,
+        "steps": 12422,
+        "bits": 25540.57301640798
+      },
+      "huff2": {
+        "symbols": 11608,
+        "steps": 12541,
+        "bits": 31966.597745232866
+      },
+      "count1_table": {
+        "symbols": 11948,
+        "steps": 11948,
+        "bits": 11069.639441139256
+      },
+      "sharing": {
+        "symbols": 5974,
+        "steps": 6984,
+        "bits": 7916.674081320351
+      },
+      "preemphasis": {
+        "symbols": 11948,
+        "steps": 11948,
+        "bits": 1007.359064802611
+      },
+      "coarse_sf": {
+        "symbols": 11948,
+        "steps": 11948,
+        "bits": 341.062861246938
+      },
+      "subblock_gain": {
+        "symbols": 1020,
+        "steps": 1036,
+        "bits": 615.897139329351
+      },
+      "sf_long": {
+        "symbols": 210588,
+        "steps": 221385,
+        "bits": 358300.2853390774
+      },
+      "sf_short": {
+        "symbols": 4878,
+        "steps": 6788,
+        "bits": 11461.379315818198
+      },
+      "sv_bound": {
+        "symbols": 11948,
+        "steps": 13451,
+        "bits": 38983.33896211399
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 114199,
+        "steps": 115005,
+        "bits": 287508.77225752315
+      },
+      "ext_tail": {
+        "symbols": 311100,
+        "steps": 311100,
+        "bits": 306267.14661529876
+      },
+      "ancillary_bit": {
+        "symbols": 27870,
+        "steps": 27870,
+        "bits": 2364.568362418787
+      },
+      "stuff_length": {
+        "symbols": 11948,
+        "steps": 11950,
+        "bits": 57.868638969946
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 2987,
+        "steps": 3040,
+        "bits": 3025.045950120806
+      },
+      "aux_size": {
+        "symbols": 2986,
+        "steps": 3128,
+        "bits": 849.11462782966
+      },
+      "predict_aux": {
+        "symbols": 2987,
+        "steps": 2987,
+        "bits": 352.62103384887
+      },
+      "ext_cross": {
+        "symbols": 332755,
+        "steps": 332755,
+        "bits": 284734.7495220145
+      }
+    }
+  },
+  {
+    "id": "new-scoring",
+    "input": "d49752e0c86a2e7aa4a770fec41209f28f562180101647fe9fcd936036435593",
+    "archive": "d0a93bbc71d15c9b7238f632b05919549a3599a98fc2ee8113fd6d42ba88cded",
+    "restored": "d49752e0c86a2e7aa4a770fec41209f28f562180101647fe9fcd936036435593",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "338c12fce9465266884ea97990228ff8b5a860f82ee690968342540a900c2f0b",
+    "steps": 10823343,
+    "bits": 8583096.512667976,
+    "peak": 65536,
+    "scales": 678468280476,
+    "fields": {
+      "core": {
+        "symbols": 10337206,
+        "steps": 10337206,
+        "bits": 7892123.237559583
+      },
+      "id3_head": {
+        "symbols": 2276,
+        "steps": 2335,
+        "bits": 3475.493804824962
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "switching_run": {
+        "symbols": 549,
+        "steps": 627,
+        "bits": 1084.921946984399
+      },
+      "block_type": {
+        "symbols": 638,
+        "steps": 645,
+        "bits": 107.805708695177
+      },
+      "global_gain": {
+        "symbols": 11688,
+        "steps": 11733,
+        "bits": 43405.25889082964
+      },
+      "slength": {
+        "symbols": 11688,
+        "steps": 12645,
+        "bits": 17865.79268770379
+      },
+      "stereo_ms": {
+        "symbols": 2922,
+        "steps": 2922,
+        "bits": 866.338010732213
+      },
+      "big_pairs": {
+        "symbols": 11688,
+        "steps": 12261,
+        "bits": 76264.60005594337
+      },
+      "region0": {
+        "symbols": 10412,
+        "steps": 10575,
+        "bits": 894.645108431915
+      },
+      "region1": {
+        "symbols": 10412,
+        "steps": 10485,
+        "bits": 659.471317623509
+      },
+      "huff0": {
+        "symbols": 11688,
+        "steps": 12731,
+        "bits": 22318.070862634777
+      },
+      "huff1": {
+        "symbols": 11688,
+        "steps": 12420,
+        "bits": 37587.45092084722
+      },
+      "huff2": {
+        "symbols": 10412,
+        "steps": 11603,
+        "bits": 24283.126727999756
+      },
+      "count1_table": {
+        "symbols": 11688,
+        "steps": 11688,
+        "bits": 10621.129961889308
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 11688,
+        "steps": 11688,
+        "bits": 2727.488163240953
+      },
+      "coarse_sf": {
+        "symbols": 11688,
+        "steps": 11688,
+        "bits": 2604.881432361163
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 114861,
+        "steps": 117597,
+        "bits": 140091.73028825273
+      },
+      "sf_short": {
+        "symbols": 4932,
+        "steps": 5620,
+        "bits": 5674.05354179369
+      },
+      "sv_bound": {
+        "symbols": 11688,
+        "steps": 12697,
+        "bits": 33766.32373140024
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 52156,
+        "steps": 53272,
+        "bits": 126382.82418608906
+      },
+      "ext_tail": {
+        "symbols": 132036,
+        "steps": 132036,
+        "bits": 130051.34671573149
+      },
+      "ancillary_bit": {
+        "symbols": 7,
+        "steps": 7,
+        "bits": 7.0
+      },
+      "stuff_length": {
+        "symbols": 11688,
+        "steps": 11690,
+        "bits": 56.852266394029
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 2921,
+        "steps": 2926,
+        "bits": 52.052689636164
+      },
+      "predict_aux": {
+        "symbols": 2922,
+        "steps": 2922,
+        "bits": 27.528106327871
+      },
+      "ext_cross": {
+        "symbols": 11324,
+        "steps": 11324,
+        "bits": 10097.087977927165
+      }
+    }
+  },
+  {
+    "id": "new-world",
+    "input": "d0daa7fdfd629e8dc2b9efcde93dbc2fb4c7cc1c05bf501f523b729582a46b06",
+    "archive": "1aa3b75ff55940af2c60aacb0ca49e664a6e81deb10c405de29bec9af4f42aae",
+    "restored": "d0daa7fdfd629e8dc2b9efcde93dbc2fb4c7cc1c05bf501f523b729582a46b06",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "bdf7c2982d0e8f79dfe5b5c3d579740cf9ed4a69c03c918e89fe51b5927371cf",
+    "steps": 14284431,
+    "bits": 9919920.080213126,
+    "peak": 65536,
+    "scales": 915888802277,
+    "fields": {
+      "core": {
+        "symbols": 13766863,
+        "steps": 13766863,
+        "bits": 9334593.946491418
+      },
+      "id3_head": {
+        "symbols": 2131,
+        "steps": 2197,
+        "bits": 3851.151165483664
+      },
+      "id3_tail": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "padding_run": {
+        "symbols": 332,
+        "steps": 344,
+        "bits": 212.148159071897
+      },
+      "switching_run": {
+        "symbols": 543,
+        "steps": 711,
+        "bits": 1945.756163026255
+      },
+      "block_type": {
+        "symbols": 865,
+        "steps": 872,
+        "bits": 143.085906089173
+      },
+      "global_gain": {
+        "symbols": 8120,
+        "steps": 8146,
+        "bits": 21514.190903370803
+      },
+      "slength": {
+        "symbols": 8120,
+        "steps": 8651,
+        "bits": 8814.906255248678
+      },
+      "stereo_ms": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "big_pairs": {
+        "symbols": 8120,
+        "steps": 8439,
+        "bits": 49835.628908342165
+      },
+      "region0": {
+        "symbols": 6390,
+        "steps": 6420,
+        "bits": 249.498079501227
+      },
+      "region1": {
+        "symbols": 6390,
+        "steps": 6407,
+        "bits": 75.660910929652
+      },
+      "huff0": {
+        "symbols": 8120,
+        "steps": 8704,
+        "bits": 15470.35911268467
+      },
+      "huff1": {
+        "symbols": 8120,
+        "steps": 8355,
+        "bits": 19247.516464234206
+      },
+      "huff2": {
+        "symbols": 6390,
+        "steps": 6815,
+        "bits": 16551.85131303835
+      },
+      "count1_table": {
+        "symbols": 8120,
+        "steps": 8120,
+        "bits": 7413.832100533828
+      },
+      "sharing": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "preemphasis": {
+        "symbols": 8120,
+        "steps": 8120,
+        "bits": 51.734898698319
+      },
+      "coarse_sf": {
+        "symbols": 8120,
+        "steps": 8120,
+        "bits": 1926.078587950689
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 18375,
+        "steps": 19181,
+        "bits": 9002.797297468564
+      },
+      "sf_short": {
+        "symbols": 3960,
+        "steps": 4312,
+        "bits": 2704.332679834048
+      },
+      "sv_bound": {
+        "symbols": 8120,
+        "steps": 8412,
+        "bits": 19648.06604489167
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 42705,
+        "steps": 43273,
+        "bits": 108196.68250326572
+      },
+      "ext_tail": {
+        "symbols": 133024,
+        "steps": 133024,
+        "bits": 131143.83859227822
+      },
+      "ancillary_bit": {
+        "symbols": 294,
+        "steps": 294,
+        "bits": 16.164906926676
+      },
+      "stuff_length": {
+        "symbols": 8120,
+        "steps": 8122,
+        "bits": 42.866141035888
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 2030,
+        "steps": 2759,
+        "bits": 9771.094760559738
+      },
+      "predict_aux": {
+        "symbols": 2030,
+        "steps": 2030,
+        "bits": 23.965323496057
+      },
+      "ext_cross": {
+        "symbols": 205740,
+        "steps": 205740,
+        "bits": 157472.92654604424
+      }
+    }
+  },
+  {
+    "id": "new-zoned",
+    "input": "87de1551638415fdf1ee9a9634fc4b210eed7fd8ad6b7b4ec1168c0a04757909",
+    "archive": "3f0ab7f9a10c1ff37ae70394b3b82b28053a8f46a1cad002ff04e4e8f97c35fd",
+    "restored": "87de1551638415fdf1ee9a9634fc4b210eed7fd8ad6b7b4ec1168c0a04757909",
+    "cmp": 0,
+    "different_bytes": 0,
+    "trace": "afd52d630bc36131cd40b6a5a748343d71613aa7699efdaad9460634ac16c050",
+    "steps": 4964695,
+    "bits": 2860509.0653214627,
+    "peak": 65536,
+    "scales": 308732686660,
+    "fields": {
+      "core": {
+        "symbols": 4700563,
+        "steps": 4700563,
+        "bits": 2254867.3214176362
+      },
+      "id3_head": {
+        "symbols": 14464,
+        "steps": 14721,
+        "bits": 104083.79089397506
+      },
+      "id3_tail": {
+        "symbols": 129,
+        "steps": 164,
+        "bits": 925.932160607047
+      },
+      "padding_run": {
+        "symbols": 116,
+        "steps": 128,
+        "bits": 128.820381610827
+      },
+      "switching_run": {
+        "symbols": 247,
+        "steps": 337,
+        "bits": 627.648100595539
+      },
+      "block_type": {
+        "symbols": 213,
+        "steps": 219,
+        "bits": 24.98246584357
+      },
+      "global_gain": {
+        "symbols": 5660,
+        "steps": 5708,
+        "bits": 24480.36858646088
+      },
+      "slength": {
+        "symbols": 5660,
+        "steps": 6088,
+        "bits": 8266.211914716143
+      },
+      "stereo_ms": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "big_pairs": {
+        "symbols": 5660,
+        "steps": 6065,
+        "bits": 30209.631857249897
+      },
+      "region0": {
+        "symbols": 5234,
+        "steps": 6346,
+        "bits": 19978.044758304477
+      },
+      "region1": {
+        "symbols": 5234,
+        "steps": 5813,
+        "bits": 14028.94367376376
+      },
+      "huff0": {
+        "symbols": 5660,
+        "steps": 6633,
+        "bits": 12235.207478060503
+      },
+      "huff1": {
+        "symbols": 5660,
+        "steps": 6639,
+        "bits": 16111.41101529025
+      },
+      "huff2": {
+        "symbols": 5234,
+        "steps": 6011,
+        "bits": 11501.04399263142
+      },
+      "count1_table": {
+        "symbols": 5660,
+        "steps": 5660,
+        "bits": 918.849710117848
+      },
+      "sharing": {
+        "symbols": 2830,
+        "steps": 3165,
+        "bits": 1583.96282585665
+      },
+      "preemphasis": {
+        "symbols": 5660,
+        "steps": 5660,
+        "bits": 1302.851426289757
+      },
+      "coarse_sf": {
+        "symbols": 5660,
+        "steps": 5660,
+        "bits": 4970.871824114409
+      },
+      "subblock_gain": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "sf_long": {
+        "symbols": 113490,
+        "steps": 128296,
+        "bits": 291941.8372224481
+      },
+      "sf_short": {
+        "symbols": 6156,
+        "steps": 9495,
+        "bits": 18522.08528640664
+      },
+      "sv_bound": {
+        "symbols": 5660,
+        "steps": 6282,
+        "bits": 18674.438519887724
+      },
+      "bound_fix": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "ext_length": {
+        "symbols": 4484,
+        "steps": 4744,
+        "bits": 10058.906590041333
+      },
+      "ext_tail": {
+        "symbols": 6714,
+        "steps": 6714,
+        "bits": 6554.608456638899
+      },
+      "ancillary_bit": {
+        "symbols": 6880,
+        "steps": 6880,
+        "bits": 1332.758997752214
+      },
+      "stuff_length": {
+        "symbols": 5660,
+        "steps": 5662,
+        "bits": 33.209094045159
+      },
+      "stuff_bit": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "bitrate": {
+        "symbols": 0,
+        "steps": 0,
+        "bits": 0.0
+      },
+      "aux_size": {
+        "symbols": 1415,
+        "steps": 1422,
+        "bits": 50.009292641412
+      },
+      "predict_aux": {
+        "symbols": 1415,
+        "steps": 1415,
+        "bits": 30.229659287372
+      },
+      "ext_cross": {
+        "symbols": 8205,
+        "steps": 8205,
+        "bits": 7065.087719297857
+      }
+    }
+  }
+]
