@@ -1,0 +1,61 @@
+{
+  "bins": [
+    {
+      "min_bytes": 0,
+      "files": 162,
+      "dxj": 3968255,
+      "jxl": 4235470,
+      "advantage_pct": 6.308981,
+      "distance_bytes": -55441.5
+    },
+    {
+      "min_bytes": 50000,
+      "files": 526,
+      "dxj": 31721085,
+      "jxl": 33246011,
+      "advantage_pct": 4.586794,
+      "distance_bytes": 137374.55
+    },
+    {
+      "min_bytes": 100000,
+      "files": 271,
+      "dxj": 30000750,
+      "jxl": 30960983,
+      "advantage_pct": 3.101429,
+      "distance_bytes": 587816.15
+    },
+    {
+      "min_bytes": 200000,
+      "files": 39,
+      "dxj": 9552727,
+      "jxl": 9841609,
+      "advantage_pct": 2.935313,
+      "distance_bytes": 203198.45
+    }
+  ],
+  "losses": 35,
+  "total_lost_bytes": 100391,
+  "gap_after_matching_losses": 772557,
+  "gap_share_over_100k_pct": 90.61,
+  "sample": {
+    "files": 100,
+    "old": 7939949,
+    "new": 7998130,
+    "jxl": 8309683,
+    "old_gain_pct": 4.449436,
+    "new_gain_pct": 3.749277,
+    "serial_cpu": {
+      "dxj": [
+        7.290144,
+        7.305251,
+        7.487781
+      ],
+      "jxl": [
+        2.035333,
+        2.111494,
+        2.168485
+      ]
+    },
+    "ratio": 3.459755
+  }
+}

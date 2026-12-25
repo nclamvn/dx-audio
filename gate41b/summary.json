@@ -1,0 +1,269 @@
+{
+  "gate": "4.1b",
+  "verdict": "FAIL",
+  "decisions": {
+    "independent_inputs": true,
+    "comparators": true,
+    "space": false,
+    "decode_cpu": true,
+    "exact_and_coverage": true
+  },
+  "overall": {
+    "count": 1000,
+    "input_bytes": 93256242,
+    "coded": 1000,
+    "dxj": {
+      "verified": 1000,
+      "raw_bytes_accepted": 75517615,
+      "kept": 75517615,
+      "saved_pct": 19.021383,
+      "original_retained": 0,
+      "rejected": [],
+      "enc_s": 146.699248,
+      "dec_s": 157.231805
+    },
+    "jxl": {
+      "verified": 998,
+      "raw_bytes_accepted": 78284073,
+      "kept": 78611925,
+      "saved_pct": 15.70331,
+      "original_retained": 2,
+      "rejected": [
+        "0611",
+        "0877"
+      ],
+      "enc_s": 535.980556,
+      "dec_s": 20.781041,
+      "dx_smaller": 963,
+      "ties": 0,
+      "common_n": 998,
+      "common_dx": 75242817,
+      "common_ref": 78284073,
+      "common_advantage_pct": 3.884898,
+      "advantage_pct": 3.936184
+    },
+    "lepton": {
+      "verified": 1000,
+      "raw_bytes_accepted": 77446376,
+      "kept": 77446376,
+      "saved_pct": 16.953145,
+      "original_retained": 0,
+      "rejected": [],
+      "enc_s": 80.927595,
+      "dec_s": 38.915212,
+      "dx_smaller": 978,
+      "ties": 0,
+      "common_n": 1000,
+      "common_dx": 75517615,
+      "common_ref": 77446376,
+      "common_advantage_pct": 2.490447,
+      "advantage_pct": 2.490447
+    },
+    "brunsli": {
+      "verified": 1000,
+      "raw_bytes_accepted": 77200934,
+      "kept": 77200934,
+      "saved_pct": 17.216336,
+      "original_retained": 0,
+      "rejected": [],
+      "enc_s": 26.929794,
+      "dec_s": 20.402547,
+      "dx_smaller": 964,
+      "ties": 0,
+      "common_n": 1000,
+      "common_dx": 75517615,
+      "common_ref": 77200934,
+      "common_advantage_pct": 2.180439,
+      "advantage_pct": 2.180439
+    },
+    "paired_n": 998,
+    "dec_cpu_s": {
+      "dxj": [
+        164.066602,
+        161.301252,
+        163.299167
+      ],
+      "jxl": [
+        42.503305,
+        42.722201,
+        42.739531
+      ]
+    },
+    "median_s": {
+      "dxj": 163.299167,
+      "jxl": 42.722201
+    },
+    "ratio": 3.822349
+  },
+  "bsds": {
+    "count": 500,
+    "input_bytes": 36991351,
+    "coded": 500,
+    "dxj": {
+      "verified": 500,
+      "raw_bytes_accepted": 29402440,
+      "kept": 29402440,
+      "saved_pct": 20.515366,
+      "original_retained": 0,
+      "rejected": [],
+      "enc_s": 59.860759,
+      "dec_s": 64.009476
+    },
+    "jxl": {
+      "verified": 500,
+      "raw_bytes_accepted": 30779268,
+      "kept": 30779268,
+      "saved_pct": 16.793339,
+      "original_retained": 0,
+      "rejected": [],
+      "enc_s": 225.644592,
+      "dec_s": 9.665294,
+      "dx_smaller": 500,
+      "ties": 0,
+      "common_n": 500,
+      "common_dx": 29402440,
+      "common_ref": 30779268,
+      "common_advantage_pct": 4.473232,
+      "advantage_pct": 4.473232
+    },
+    "lepton": {
+      "verified": 500,
+      "raw_bytes_accepted": 30246045,
+      "kept": 30246045,
+      "saved_pct": 18.234819,
+      "original_retained": 0,
+      "rejected": [],
+      "enc_s": 31.563997,
+      "dec_s": 15.440865,
+      "dx_smaller": 499,
+      "ties": 0,
+      "common_n": 500,
+      "common_dx": 29402440,
+      "common_ref": 30246045,
+      "common_advantage_pct": 2.789142,
+      "advantage_pct": 2.789142
+    },
+    "brunsli": {
+      "verified": 500,
+      "raw_bytes_accepted": 29977676,
+      "kept": 29977676,
+      "saved_pct": 18.96031,
+      "original_retained": 0,
+      "rejected": [],
+      "enc_s": 10.619454,
+      "dec_s": 7.857465,
+      "dx_smaller": 498,
+      "ties": 0,
+      "common_n": 500,
+      "common_dx": 29402440,
+      "common_ref": 29977676,
+      "common_advantage_pct": 1.918881,
+      "advantage_pct": 1.918881
+    },
+    "paired_n": 500,
+    "dec_cpu_s": {
+      "dxj": [
+        57.319247,
+        56.814179,
+        57.922835
+      ],
+      "jxl": [
+        16.622129,
+        16.566433,
+        16.488992
+      ]
+    },
+    "median_s": {
+      "dxj": 57.319247,
+      "jxl": 16.566433
+    },
+    "ratio": 3.459963
+  },
+  "inet": {
+    "count": 500,
+    "input_bytes": 56264891,
+    "coded": 500,
+    "dxj": {
+      "verified": 500,
+      "raw_bytes_accepted": 46115175,
+      "kept": 46115175,
+      "saved_pct": 18.039164,
+      "original_retained": 0,
+      "rejected": [],
+      "enc_s": 86.838489,
+      "dec_s": 93.222329
+    },
+    "jxl": {
+      "verified": 498,
+      "raw_bytes_accepted": 47504805,
+      "kept": 47832657,
+      "saved_pct": 14.986671,
+      "original_retained": 2,
+      "rejected": [
+        "0611",
+        "0877"
+      ],
+      "enc_s": 310.335964,
+      "dec_s": 11.115747,
+      "dx_smaller": 463,
+      "ties": 0,
+      "common_n": 498,
+      "common_dx": 45840377,
+      "common_ref": 47504805,
+      "common_advantage_pct": 3.503705,
+      "advantage_pct": 3.590605
+    },
+    "lepton": {
+      "verified": 500,
+      "raw_bytes_accepted": 47200331,
+      "kept": 47200331,
+      "saved_pct": 16.110508,
+      "original_retained": 0,
+      "rejected": [],
+      "enc_s": 49.363598,
+      "dec_s": 23.474347,
+      "dx_smaller": 479,
+      "ties": 0,
+      "common_n": 500,
+      "common_dx": 46115175,
+      "common_ref": 47200331,
+      "common_advantage_pct": 2.299043,
+      "advantage_pct": 2.299043
+    },
+    "brunsli": {
+      "verified": 500,
+      "raw_bytes_accepted": 47223258,
+      "kept": 47223258,
+      "saved_pct": 16.06976,
+      "original_retained": 0,
+      "rejected": [],
+      "enc_s": 16.31034,
+      "dec_s": 12.545082,
+      "dx_smaller": 466,
+      "ties": 0,
+      "common_n": 500,
+      "common_dx": 46115175,
+      "common_ref": 47223258,
+      "common_advantage_pct": 2.346477,
+      "advantage_pct": 2.346477
+    },
+    "paired_n": 498,
+    "dec_cpu_s": {
+      "dxj": [
+        106.747355,
+        104.487073,
+        105.376332
+      ],
+      "jxl": [
+        25.881176,
+        26.155768,
+        26.250539
+      ]
+    },
+    "median_s": {
+      "dxj": 105.376332,
+      "jxl": 26.155768
+    },
+    "ratio": 4.028799
+  }
+}
