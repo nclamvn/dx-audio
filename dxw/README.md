@@ -1,6 +1,6 @@
 # DXW 6.3 · Lossless BF16 inference on CPU
 
-[Tiếng Việt](README.vi.md) · [How the codec works](METHOD.md) · [Reproduce](REPRODUCE.md) · [Eight long runs](benchmark/extended.csv) · [Research archive](HISTORY.md)
+[Tiếng Việt](README.vi.md) · [How the codec works](METHOD.md) · [Reproduce](REPRODUCE.md) · [Eight long runs](benchmark/extended.csv) · [Research archive](HISTORY.md) · [47 run groups on Hugging Face](https://huggingface.co/datasets/nclam/DXW-6.3-CPU-Benchmark)
 
 Can we move fewer bytes from memory and still reconstruct the exact weights in time to generate the next token? DXW tests this on **Qwen2.5-3B-Instruct**. It stores a reversible representation of the BF16 words and decodes blocks in the CPU matrix–vector kernel. The original model is downloaded separately.
 

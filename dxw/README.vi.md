@@ -1,6 +1,6 @@
 # DXW 6.3 · Nén nguyên vẹn trọng số BF16 trên CPU
 
-[English](README.md) · [Phương pháp](METHOD.md) · [Hướng dẫn chạy](docs/runner.vi.md) · [Số liệu từng cặp](benchmark/extended.csv) · [Lịch sử dự án](HISTORY.md)
+[English](README.md) · [Phương pháp](METHOD.md) · [Hướng dẫn chạy](docs/runner.vi.md) · [Số liệu từng cặp](benchmark/extended.csv) · [Lịch sử dự án](HISTORY.md) · [47 nhóm đo trên Hugging Face](https://huggingface.co/datasets/nclam/DXW-6.3-CPU-Benchmark)
 
 Nếu mỗi lần sinh một token phải đọc hàng tỷ trọng số, liệu có thể đọc ít byte hơn mà vẫn kịp khôi phục từng trọng số để tính toán?
 
