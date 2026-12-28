@@ -1,0 +1,21 @@
+{
+ "parts": [
+  {
+   "name": "model-00002-of-00002.safetensors",
+   "sha256": "a40d941d0e7e0b966ad8b62bb6d6b7c88cce1299197b599d9d0a4ce59aabfc1d",
+   "bytes": 2203268048,
+   "tensors": 170
+  },
+  {
+   "name": "model-00001-of-00002.safetensors",
+   "sha256": "67347b23fb4165b652eb6611f5e1f2a06dfcddba8e909df1b2b0b1857bee06c2",
+   "bytes": 3968658944,
+   "tensors": 264
+  }
+ ],
+ "tensors": 434,
+ "vectors": 181,
+ "matrices": 253,
+ "blocks": 49460,
+ "word_plans": 4
+}

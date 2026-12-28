@@ -1,0 +1,11 @@
+{
+ "file_bytes": 4081415874,
+ "sha256": "1a5ae3d77807b71d918a8cd468c60d3a7f01d06a9ca73b14948b47bb26846aea",
+ "file_bpw": 10.580679103887627,
+ "parameters": 3085938688,
+ "matrix_bytes": 4079167728,
+ "matrix_params": 3085697024,
+ "matrix_bpw": 10.575679196688366,
+ "payload_bpw": 10.576103982529935,
+ "vs_BF16_pct": 33.87075560070233
+}

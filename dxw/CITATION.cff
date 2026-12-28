@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite this research software and the exact Git commit used."
+title: "DXW 6.3: Lossless BF16 inference on CPU"
+authors:
+  - family-names: "Nguyễn"
+    given-names: "Cảnh Lâm"
+    alias: "nclamvn"
+version: "6.3"
+date-released: "2026-12-28"
+repository-code: "https://github.com/nclamvn/dx-audio"
+url: "https://github.com/nclamvn/dx-audio/tree/main/dxw"
+type: software

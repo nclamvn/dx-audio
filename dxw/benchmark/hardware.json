@@ -1,0 +1,18 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "memory": "MemTotal:       10206444 kB",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "flags": "FLAGS = -O3 -DNDEBUG -std=gnu11 -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wdouble-promotion -march=native -fopenmp",
+  "sources": {
+    "url": "https://files.pythonhosted.org/packages/6c/50/e3eba8a25c3927659da15d80bdc3f5ce8692f4f7cda16eeabde5185e1164/llama_cpp_python-0.3.38.tar.gz",
+    "hash": "0570c9736b5e2a239b651da18687238eeba7fc2369dcdfd8cbb009dc1321e23f"
+  },
+  "artifacts": {
+    "lab/prev/clean/ggml-cpu.c": "96b330bd3214bf8d6cb26d42bb667b392f80193e9bb9875579ed4246f90451a3",
+    "lab/prev/clean/libggml-cpu.a": "a636e69b61dcc8dadc3242747abe9cadd6055cb69fe25525b44cb9abbe5cb3dd",
+    "lab/prev/clean/libllama.a": "9a6229deb11d20bac685e6a7324d9cabaa2c09e0cd0ab0785e7e393e0ff9bec4",
+    "lab/prev/ref/ggml/src/ggml-cpu/vec.cpp": "2422d2ab0ce6f9c1b78f478656bc1a2864d1374f8a339de127584c7349a4a869",
+    "lab/prev/ref/ggml/src/ggml-cpu/ggml-cpu.c": "a2cc6e99b9bb6a66fc6860c351dbeb97b95d07993a56e96b58beeee51ff6caba",
+    "lab/prev/build/ggml/src/libggml-cpu.a": "3163c5c11432b5a995489a4135f2cbbeb1a3e859c91eb3369188bab18930c79b"
+  }
+}

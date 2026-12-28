@@ -1,5 +1,7 @@
 # DX-Audio
 
+**Related research** · [DXW 6.3 · Lossless BF16 inference on CPU](dxw/) · [Method](dxw/METHOD.md) · [Reproduce the benchmark](dxw/REPRODUCE.md)
+
 Experimental lossless recompression of MPEG-1 Layer III files. DX-Audio uses the MP3 parser and arithmetic coding engine from [packMP3 1.0g](https://github.com/packjpg/packMP3/tree/e61c11941552f4ffe6e219a847f441d9520d2e50/source). It models quantized spectral coefficients and restores the original MP3 byte for byte, including its tags.
 
 **[Tiếng Việt](README.vi.md)** · [Method and format](METHOD.md) · [Results](benchmark/results.csv) · [Track sources](benchmark/tracks.json)

@@ -1,5 +1,7 @@
 # DX-Audio
 
+**Cùng dự án** · [DXW 6.3 · Nén nguyên vẹn trọng số BF16 trên CPU](dxw/README.vi.md) · [Phương pháp](dxw/METHOD.md) · [Dữ liệu và mã kiểm chứng](dxw/REPRODUCE.md)
+
 DX-Audio nén lại tệp MP3 và phục hồi nguyên vẹn từng byte, bao gồm thẻ thông tin và ảnh bìa nếu có. Dự án phát triển từ [packMP3 1.0g](https://github.com/packjpg/packMP3/tree/e61c11941552f4ffe6e219a847f441d9520d2e50/source) của Matthias Stirner. Bộ giải chỉ khôi phục những gì đã có trong tệp MP3 đầu vào.
 
 ## Kết quả trên 10 bản CC0

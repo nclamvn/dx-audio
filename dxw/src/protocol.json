@@ -1,0 +1,9 @@
+{
+ "platform":"Xeon Platinum 8573C, cloud, 8 threads numbered 1..8, one sequence, 4096 context, F32 KV, greedy fixed steps incl. after EOS",
+ "primary_long":{"order":"SD","q":1,"steps":2048,"qualification":"First long trace. One pair is exploratory. Repeated windows of the same trace do not count as independent trials."},
+ "paired_repeats":{"pairs":30,"steps":16,"order":"SD DS DS SD DS SD repeated 5 times","questions":[0,1,2,0,1,2],"note":"Short independent process repetitions. Re-use of prompts limits generalisation."},
+ "long_extension":{"pairs":30,"steps":2048,"order":"SD DS DS SD DS SD repeated 5 times","note":"Separate from short measurements, use a larger dedicated cloud host for the full model suite."},
+ "cold":{"order":["DS","SD","SD","DS"],"q":0,"steps":1},
+ "stat":"Pool decode steps excluding prefill over elapsed decode time. Pair bootstrap 20000 draws, 95% percentile. Report all runs. Count matches by id and SHA256 of full logits, record I/O and HWM.",
+ "success":"Exact weights, compressed weight representation 10.58 bpw to 2 decimals, speedup at least 25% over native BF16. Require independent long-run evidence before claiming generalisation."
+}

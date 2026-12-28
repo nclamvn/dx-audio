@@ -1,0 +1,10 @@
+/work/
+/scratch/
+__pycache__/
+*.py[cod]
+*.dx63
+*.dx62
+*.gguf
+*.safetensors
+.env*
+!archives/*.zip

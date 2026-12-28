@@ -1,0 +1,28 @@
+{
+  "repo": "Qwen/Qwen2.5-3B-Instruct",
+  "rev": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "files": [
+    {
+      "name": "config.json",
+      "blobId": "51b83fbd4e2d363b60235b9c8d494046a83c1cbf",
+      "size": 661
+    },
+    {
+      "name": "tokenizer.json",
+      "blobId": "443909a61d429dff23010e5bddd28ff530edda00",
+      "size": 7031645
+    },
+    {
+      "name": "model-00002-of-00002.safetensors",
+      "blobId": "02754809bbcaf9c3f1a667c1ca0c3b153d6d72ac",
+      "size": 2203268048,
+      "sha256": "a40d941d0e7e0b966ad8b62bb6d6b7c88cce1299197b599d9d0a4ce59aabfc1d"
+    },
+    {
+      "name": "model-00001-of-00002.safetensors",
+      "blobId": "023b91070b9cfb1f9ab22fe215519bd786db6906",
+      "size": 3968658944,
+      "sha256": "67347b23fb4165b652eb6611f5e1f2a06dfcddba8e909df1b2b0b1857bee06c2"
+    }
+  ]
+}
