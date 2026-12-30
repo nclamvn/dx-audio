@@ -26,6 +26,21 @@ Read [V1 mixer](v1/mixer.hpp), [V2 mixer](v2/mixer.hpp) and [V2 integration](v2/
 
 The CLI checks the inner digest before invoking the native decoder and the original length and digest before writing output. The stored size includes all 76 header bytes. Shared decoder software and documentation are excluded.
 
+## V2 compatibility
+
+The last group of four small coefficients can start at position 574. The original V2 build stored the two extra positions (576 and 577) over the first four bytes of the left-channel match history. This was an out-of-bounds access that made the stream depend on compiler layout. The fix maps those positions to two little-endian words in that history explicitly. Giving them independent storage changes the published Glowsphere stream.
+
+Thanks to [@olbboy](https://github.com/nclamvn/dx-audio/issues/1) for reporting the bug, testing old archives and proposing the shared-state fix. The compatibility reference is the [original V2 archive sizes and SHA-256 digests](https://github.com/nclamvn/dx-audio/blob/72e1768a1fb0cc8e98fdd375c3c388077df403e8/benchmark/results.csv). Earlier builds that produced different streams may still require their original decoder.
+
+With a C++ compiler, the offline tests check the shared bytes and decode a small silent fixture packed by the original V2 code. To also run both affected tracks, put the exact files `cave-explorer.mp3` and `glowsphere.mp3` in `inputs/` and run from the repository root with a compiler that supports AddressSanitizer and UndefinedBehaviorSanitizer.
+
+```bash
+DX_AUDIO_INPUTS=inputs DX_AUDIO_SANITIZE=1 CXX=clang++ \
+  python3 -B -m unittest discover -s tests -v
+```
+
+The test builds a separate codec, checks input and archive hashes, then compares the recovered bytes with each input. The published benchmark data stays unchanged.
+
 ## Evaluation
 
 The benchmark consists of ten different MP3 files listed as CC0 by their contributors on OpenGameArt. No benchmark audio is embedded in this repository. Source hashes in [V1.sha256](V1.sha256) are relative to v1. Entries in [V2.sha256](V2.sha256) are relative to the repository root. These manifests support local integrity checks.

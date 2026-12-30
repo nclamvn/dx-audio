@@ -33,6 +33,10 @@ cmp input.mp3 restored.mp3
 
 Use separate output paths that do not yet exist. For V1, use `bash v1/make.sh` and `python3 v1/dx.py` with the same subcommands. Each archive needs its matching decoder. Unpack before playing the recovered MP3. Losslessness applies to the input file. Audio discarded during earlier MP3 encoding cannot be recovered.
 
+**Updating V2**
+
+Run `bash v2/make.sh` again after updating the source. The CLI reuses an existing executable. The [compatibility fix for #1](METHOD.md#v2-compatibility) preserves the published DXV2 streams. Keep the original archives and verify recovered files before replacing anything.
+
 **Research software.** Keep your original files. Use trusted inputs only. The native decoder has not been hardened for hostile data. The digests detect corruption and do not authenticate who sent the file.
 
 ## Reproduce

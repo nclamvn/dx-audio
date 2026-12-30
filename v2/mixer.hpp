@@ -1,6 +1,8 @@
 // DX-Audio V2, 24 Dec 2026. Additional context model for packMP3, LGPL-3.0-or-later.
 // All inference is integer-only, even when encoding an entirely new input.
 #include <stdint.h>
+#include <stdio.h>
+#include <stdlib.h>
 #include "tables.hpp"
 namespace dx {
 static inline int cap(int x,int v){return x<0?0:x>v?v:x;}
@@ -50,7 +52,34 @@ struct Match {
  }
 };
 static Match matches[2];
-static unsigned short leftExtra[576];
+static const unsigned extraCount = 576;
+static uint16_t leftExtra[extraCount];
+
+// A final count1 group can cover positions 574..577. In the published
+// V2 build, the last two words overlapped the start of the match history.
+// Model that shared state explicitly in both directions (issue #1).
+static inline unsigned char *extraTail(unsigned p) {
+    if (p != extraCount && p != extraCount + 1) {
+        fputs("DX-Audio V2: invalid coefficient position\n", stderr);
+        exit(EXIT_FAILURE);
+    }
+    return matches[0].buffer + 2 * (p - extraCount);
+}
+static inline int getExtra(unsigned p) {
+    if (p < extraCount) return leftExtra[p];
+    const unsigned char *b = extraTail(p);
+    return b[0] | (int(b[1]) << 8);
+}
+static inline void setExtra(unsigned p, uint16_t value) {
+    if (p < extraCount) {
+        leftExtra[p] = value;
+        return;
+    }
+    unsigned char *b = extraTail(p);
+    b[0] = value & 255;
+    b[1] = value >> 8;
+}
+
 struct Mixer {
  int valmag,look,confidence,ms,rough,ratio,L,expect,confidenceBand;
  unsigned ctx[N];int scale,base,gain,band,kind,pos,curr,near1,near2,other,avg,ca,channel,bl,ind,relative;
@@ -60,7 +89,7 @@ struct Mixer {
             mp3Frame* frame,int gr,unsigned char **sfs,int sr,bool sign){
     channel=c;valmag=mag;
     if(!sign){
-       if(!c)leftExtra[p]=0;
+       if(!c)setExtra(p,0);
        look=matches[c].next();int r=matches[c].run;
        confidence=r<2?r:r<5?2:r<10?3:r<24?4:r<64?5:6;
     }
@@ -201,7 +230,7 @@ struct Mixer {
 
  // Encode right-channel escape coefficients by their distance from the gain-scaled left coefficient.
  template<bool enc> inline int extension(aricoder *ar,int value,int bits){
-    int pred=cap(((15+int(leftExtra[pos]))*ratio+128)/256-15,(1<<bits)-1);
+    int pred=cap(((15+getExtra(pos))*ratio+128)/256-15,(1<<bits)-1);
     int magbits=0;for(int i=pred;i;i>>=1)magbits++;
     base=6;ca=group(rough);ind=band/3;confidenceBand=cap(magbits,9);
     int out=0;

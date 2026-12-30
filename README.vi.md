@@ -31,6 +31,8 @@ cmp input.mp3 restored.mp3
 
 Với V1, thay lệnh biên dịch bằng `bash v1/make.sh` và dùng `python3 v1/dx.py`. Mỗi phiên bản có bộ giải riêng.
 
+**Khi cập nhật V2**, hãy chạy lại `bash v2/make.sh` vì chương trình sẽ dùng lại tệp thực thi cũ nếu có. [Bản sửa lỗi #1](METHOD.md#v2-compatibility) giữ nguyên các luồng DXV2 đã công bố. Giữ tệp nén cũ và kiểm tra bản giải nén trước khi thay thế bất kỳ tệp nào.
+
 ## Tái lập phép đo
 
 Hai lệnh đầu kiểm tra mã nguồn và số liệu lưu sẵn. Lệnh cuối biên dịch cả ba bộ nén rồi đo lại từ các tệp MP3. Lưu từng tệp CC0 theo đường dẫn trong danh mục với tên `inputs/<id>.mp3`. Giữ nguyên cả nội dung lẫn metadata.
