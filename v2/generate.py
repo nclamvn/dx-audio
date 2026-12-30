@@ -29,5 +29,5 @@ for enc in [True,False]:
     old=z[i:end]
     assert ('encode_ari' if enc else 'decode_ari') in old
     act='mixer.extension<true>(enc,lbt[p],linbits);' if enc else 'lbt[p]=mixer.extension<false>(dec,0,linbits); len[p]=BITLEN8192P(lbt[p]);'
-    z=z[:i]+'if(ch && !mixer.ms && mixer.L==15){'+act+'}else{\n'+old+'\n} if(!ch)dx::leftExtra[p]=lbt[p];'+z[end:]
+    z=z[:i]+'if(ch && !mixer.ms && mixer.L==15){'+act+'}else{\n'+old+'\n} if(!ch)dx::setExtra(p,lbt[p]);'+z[end:]
 Path('dx.cpp').write_bytes(('// DX-Audio V2: changed entropy model and stream signature, 24 Dec 2026. LGPL-3.0-or-later.\n'+z).encode('latin1'))
